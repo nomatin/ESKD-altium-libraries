@@ -47,7 +47,18 @@ See [footprint and release rules](FOOTPRINT_RULES.md) for geometry, drawing veri
    cd ESKD-altium-libraries
    ```
 
-   This clones the main branch; choose `dev` instead of `main` to review the development branch. Use the appropriate tag or commit for a particular revision. Keep a clean Git checkout separate from your working Altium installation.
+   This is an example of cloning the published main branch; choose `dev` for the published development branch. **The following setup applies to the revision containing this README**: published branches may not include the new utilities and QA.
+
+   To use the local audited revision delivered as a Git bundle, start with a separate clean clone of `dev` containing base commit `91531bd`. Run the following in that clone, replacing the path with the actual downloaded bundle path:
+
+   ```sh
+   git bundle verify "/path/to/audit.bundle"
+   git fetch "/path/to/audit.bundle" audit-fixes-20261226:audit-fixes-20261226
+   git switch audit-fixes-20261226
+   git log -1 --oneline
+   ```
+
+   These commands do not push to GitHub. Do not force-update an existing local branch. Verify that `utils/prepare_local_catalog.py` exists and that the latest commit matches the delivered report before continuing. Keep the clean Git checkout separate from the working Altium installation.
 
 3. Copy the complete library tree (excluding `.git`) into a separate Windows directory. Prepare both DbLib/XLSX pairs for the actual installation path with the [local-catalog preparation utility](utils/README.md#prepare-a-local-installation). It preserves formula caches. After manual workbook edits in Excel, press **Ctrl+Alt+F9**, save and close them.
 4. Open each DbLib, verify the connection and install it via **Preferences → Data Management → File-based Libraries**. Install both DbLib files to access both symbol styles. In **Components**, select the appropriate database table and find the part by ID or MPN.
@@ -60,11 +71,13 @@ For a convenient component selection view, use the setup utility in [utils](util
 
 ## Updating
 
-Close Excel and any library files open in Altium before updating. Run this command in the **clean Git checkout**, not the locally configured installation.
+Close Excel and any library files open in Altium before updating. For a published branch with a configured upstream, run this command in the **clean Git checkout**, not the locally configured installation.
 
 ```sh
 git pull --ff-only
 ```
+
+For the local audit branch without an upstream, import a new bundle into a separate clean clone as above; `git pull` cannot retrieve unpublished commits.
 
 Review the updated revision, make a new working copy, prepare the absolute paths again, verify the connection and install the new DbLibs instead of the old ones. Keep the previous installation for rollback; do not overwrite local edits or update placed components automatically. Content and QA status may differ between branches.
 
