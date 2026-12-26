@@ -1,0 +1,72 @@
+{
+  "engine": "external ngspice CLI",
+  "method": "same historical stimulus, finer 5ps step; source current/threshold criteria; Vishay uses 6V drive rather than fixed IRpeak",
+  "checks": 7,
+  "passed": 7,
+  "failed": [],
+  "results": [
+    {
+      "signal": "i(VSVD0001j1)",
+      "trr_ns": 3.999923579756275,
+      "limit_ns": 4,
+      "IF_A": 0.010000003175169025,
+      "IRpeak_A": 0.06922773539948412,
+      "source_fixture_pass": true,
+      "passed": true
+    },
+    {
+      "signal": "i(VSVD0002j1)",
+      "trr_ns": 3.999923579756275,
+      "limit_ns": 4,
+      "IF_A": 0.010000003175169025,
+      "IRpeak_A": 0.06922773539948412,
+      "source_fixture_pass": true,
+      "passed": true
+    },
+    {
+      "signal": "i(VSVD0003j1)",
+      "trr_ns": 3.999917620828735,
+      "limit_ns": 4,
+      "IF_A": 0.01000000262027756,
+      "IRpeak_A": 0.010000009801397036,
+      "source_fixture_pass": true,
+      "passed": true
+    },
+    {
+      "signal": "i(VSVD0004j1)",
+      "trr_ns": 3.9999176208287484,
+      "limit_ns": 4,
+      "IF_A": 0.010000002620277615,
+      "IRpeak_A": 0.010000009801397092,
+      "source_fixture_pass": true,
+      "passed": true
+    },
+    {
+      "signal": "i(VSVD0004j2)",
+      "trr_ns": 3.9999176208287484,
+      "limit_ns": 4,
+      "IF_A": 0.010000002620277615,
+      "IRpeak_A": 0.010000009801397092,
+      "source_fixture_pass": true,
+      "passed": true
+    },
+    {
+      "signal": "i(VSVD0005j1)",
+      "trr_ns": 3.9999176208287484,
+      "limit_ns": 4,
+      "IF_A": 0.010000002620277577,
+      "IRpeak_A": 0.01000000980139704,
+      "source_fixture_pass": true,
+      "passed": true
+    },
+    {
+      "signal": "i(VSVD0005j2)",
+      "trr_ns": 3.999917620828735,
+      "limit_ns": 4,
+      "IF_A": 0.010000002620277573,
+      "IRpeak_A": 0.010000009801397017,
+      "source_fixture_pass": true,
+      "passed": true
+    }
+  ]
+}

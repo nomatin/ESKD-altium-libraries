@@ -1,0 +1,2174 @@
+{
+  "engine": "external ngspice CLI, PSpice compatibility mode",
+  "method": "actual catalog instance macros; source table/pre-existing graph digitization; fixed junction model temperature, not physical LED thermal model",
+  "workbook_sha256": {
+    "MY_LIB.xlsx": "76d02baeca0f0c6a9784a32169396ffb76471ff73b1b2884cf150f88ef3649e1",
+    "MY_LIB_IEC.xlsx": "c8ecbd5803e001a9e28740e3ff18e8c8b88a725eeb07402dcb071b38919a8301"
+  },
+  "model_sha256": "d925cd9a144322d23b0b0de4404abc558416e43e611ae6d4888c0083caa29bb3",
+  "checks": 240,
+  "passed": 240,
+  "failed": [],
+  "results": [
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0001",
+      "case": "graph_or_typical_0.02",
+      "value": 3.1999989138976517,
+      "min": 3.1990000000000003,
+      "max": 3.201,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0001",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0001",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0001",
+      "case": "source_reverse_limit",
+      "value": 5.000000000018007e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0002",
+      "case": "graph_or_typical_0.02",
+      "value": 2.899999015719832,
+      "min": 2.899,
+      "max": 2.901,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0002",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.899999015719832,
+      "min": 2.898999015719832,
+      "max": 2.9009990157198318,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0002",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.899999015719832,
+      "min": 2.898999015719832,
+      "max": 2.9009990157198318,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0002",
+      "case": "source_reverse_limit",
+      "value": 5.0000000061795384e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.001",
+      "value": 1.859354858223925,
+      "min": 1.82,
+      "max": 1.9000000000000001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.005",
+      "value": 2.0018664024019692,
+      "min": 1.96,
+      "max": 2.04,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.01",
+      "value": 2.100004627718868,
+      "min": 2.06,
+      "max": 2.14,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.015",
+      "value": 2.1806894660409823,
+      "min": 2.14,
+      "max": 2.22,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.02",
+      "value": 2.2542285240042674,
+      "min": 2.2199999999999998,
+      "max": 2.3,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.025",
+      "value": 2.323852093679294,
+      "min": 2.28,
+      "max": 2.36,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.003",
+      "value": 1.9484408483130014,
+      "min": 1.91,
+      "max": 2.01,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.007",
+      "value": 2.0447141088211565,
+      "min": 1.99,
+      "max": 2.09,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.012",
+      "value": 2.1335001647530927,
+      "min": 2.08,
+      "max": 2.1799999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.017",
+      "value": 2.210717258601795,
+      "min": 2.16,
+      "max": 2.26,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.022",
+      "value": 2.282445166797258,
+      "min": 2.23,
+      "max": 2.3299999999999996,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "source_table_20mA",
+      "value": 2.2542285240042674,
+      "min": 1.8,
+      "max": 2.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.2542285240042674,
+      "min": 2.2532285240042675,
+      "max": 2.2552285240042673,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.2542285240042674,
+      "min": 2.2532285240042675,
+      "max": 2.2552285240042673,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0003",
+      "case": "source_reverse_limit",
+      "value": 5.551115123125783e-17,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0004",
+      "case": "graph_or_typical_0.02",
+      "value": 1.9999993211860576,
+      "min": 1.999,
+      "max": 2.001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0004",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0004",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0004",
+      "case": "source_reverse_limit",
+      "value": 5.249764379506024e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0007",
+      "case": "graph_or_typical_0.02",
+      "value": 1.9999993211860576,
+      "min": 1.999,
+      "max": 2.001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0007",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0007",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0007",
+      "case": "source_reverse_limit",
+      "value": 5.249764379506024e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0008",
+      "case": "graph_or_typical_0.02",
+      "value": 3.1999989138976517,
+      "min": 3.1990000000000003,
+      "max": 3.201,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0008",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0008",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0008",
+      "case": "source_reverse_limit",
+      "value": 5.000000000018007e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.003",
+      "value": 2.8542287819217624,
+      "min": 2.822,
+      "max": 2.902,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.007",
+      "value": 2.9299423517190766,
+      "min": 2.891,
+      "max": 2.971,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.012",
+      "value": 3.011220944596405,
+      "min": 2.96,
+      "max": 3.04,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.017",
+      "value": 3.0876002261962094,
+      "min": 3.046,
+      "max": 3.126,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.022",
+      "value": 3.1616549060746593,
+      "min": 3.117,
+      "max": 3.197,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.027",
+      "value": 3.2343469882764415,
+      "min": 3.203,
+      "max": 3.283,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.005",
+      "value": 2.894325360174215,
+      "min": 2.85,
+      "max": 2.9499999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.01",
+      "value": 2.9795644802281767,
+      "min": 2.9200000000000004,
+      "max": 3.02,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.015",
+      "value": 3.0574123083996563,
+      "min": 3.0,
+      "max": 3.0999999999999996,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.02",
+      "value": 3.132233987637217,
+      "min": 3.08,
+      "max": 3.1799999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.025",
+      "value": 3.2053975063736195,
+      "min": 3.16,
+      "max": 3.26,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "source_table_20mA",
+      "value": 3.132233987637217,
+      "min": 2.8,
+      "max": 3.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.132233987637217,
+      "min": 3.1312339876372173,
+      "max": 3.133233987637217,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.132233987637217,
+      "min": 3.1312339876372173,
+      "max": 3.133233987637217,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0009",
+      "case": "source_reverse_limit",
+      "value": 0.0,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.003",
+      "value": 1.9094496030286723,
+      "min": 1.867,
+      "max": 1.947,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.007",
+      "value": 1.9574398837279456,
+      "min": 1.924,
+      "max": 2.004,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.012",
+      "value": 2.0026477931390856,
+      "min": 1.9609999999999999,
+      "max": 2.041,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.017",
+      "value": 2.0424370441237265,
+      "min": 1.999,
+      "max": 2.079,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.022",
+      "value": 2.079655276052715,
+      "min": 2.037,
+      "max": 2.117,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.027",
+      "value": 2.1153664693456284,
+      "min": 2.079,
+      "max": 2.1590000000000003,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.005",
+      "value": 1.9359219640179526,
+      "min": 1.89,
+      "max": 1.99,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.01",
+      "value": 1.9855102327847232,
+      "min": 1.935,
+      "max": 2.035,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.015",
+      "value": 2.02692370232057,
+      "min": 1.9749999999999999,
+      "max": 2.0749999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.02",
+      "value": 2.064990238692949,
+      "min": 2.012,
+      "max": 2.1119999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.025",
+      "value": 2.1012228427336535,
+      "min": 2.0500000000000003,
+      "max": 2.15,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.064990238692949,
+      "min": 2.063990238692949,
+      "max": 2.0659902386929487,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.064990238692949,
+      "min": 2.063990238692949,
+      "max": 2.0659902386929487,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0010",
+      "case": "source_reverse_limit",
+      "value": 0.0,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0014",
+      "case": "graph_or_typical_0.02",
+      "value": 1.8999993551266798,
+      "min": 1.899,
+      "max": 1.9009999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0014",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.8999993551266798,
+      "min": 1.89899935512668,
+      "max": 1.9009993551266797,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0014",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.8999993551266798,
+      "min": 1.89899935512668,
+      "max": 1.9009993551266797,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0014",
+      "case": "source_reverse_limit",
+      "value": 6.748660274528405e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0011",
+      "case": "graph_or_typical_0.02",
+      "value": 1.9999993211860576,
+      "min": 1.999,
+      "max": 2.001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0011",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0011",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0011",
+      "case": "source_reverse_limit",
+      "value": 5.249764379506024e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.002",
+      "value": 2.676939367943374,
+      "min": 2.6478,
+      "max": 2.7077999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.005",
+      "value": 2.8018974837921338,
+      "min": 2.7688,
+      "max": 2.8287999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.01",
+      "value": 2.937263177020483,
+      "min": 2.91,
+      "max": 2.9699999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.015",
+      "value": 3.047483428809778,
+      "min": 3.0209,
+      "max": 3.0808999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.02",
+      "value": 3.1474086128540106,
+      "min": 3.1117000000000004,
+      "max": 3.1717,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.025",
+      "value": 3.241692675116565,
+      "min": 3.2126,
+      "max": 3.2725999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.03",
+      "value": 3.3324086072442096,
+      "min": 3.3033,
+      "max": 3.3632999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.007",
+      "value": 2.86121942661645,
+      "min": 2.8293000000000004,
+      "max": 2.8893,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.012",
+      "value": 2.9831112635862205,
+      "min": 2.9604000000000004,
+      "max": 3.0204,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.018000000000000002",
+      "value": 3.1082874638961995,
+      "min": 3.0714,
+      "max": 3.1313999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.023",
+      "value": 3.204492637570888,
+      "min": 3.1722,
+      "max": 3.2321999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.028",
+      "value": 3.296466246799777,
+      "min": 3.2630000000000003,
+      "max": 3.323,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "source_table_20mA",
+      "value": 3.1474086128540106,
+      "min": 2.8,
+      "max": 3.5,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.1474086128540106,
+      "min": 3.1464086128540107,
+      "max": 3.1484086128540105,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.1474086128540106,
+      "min": 3.1464086128540107,
+      "max": 3.1484086128540105,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0015",
+      "case": "reverse_blocking_engineering_window_unit_ambiguous",
+      "value": 1.1102230246251565e-16,
+      "min": 0,
+      "max": 1e-06,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.003",
+      "value": 1.842595111664014,
+      "min": 1.8106,
+      "max": 1.8706,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.005",
+      "value": 1.8866939159011609,
+      "min": 1.8599999999999999,
+      "max": 1.92,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.01",
+      "value": 1.9557000221889398,
+      "min": 1.9235,
+      "max": 1.9835,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.015",
+      "value": 2.0043877077390095,
+      "min": 1.9799,
+      "max": 2.0399,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.02",
+      "value": 2.044756608410215,
+      "min": 2.0081,
+      "max": 2.0681,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.025",
+      "value": 2.080567279869935,
+      "min": 2.0504000000000002,
+      "max": 2.1104,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.03",
+      "value": 2.113494773893724,
+      "min": 2.0857,
+      "max": 2.1456999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.004",
+      "value": 1.866923628388223,
+      "min": 1.8388,
+      "max": 1.8988,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.007",
+      "value": 1.9184784822489283,
+      "min": 1.8881999999999999,
+      "max": 1.9482,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.012",
+      "value": 1.9765972282526603,
+      "min": 1.9517,
+      "max": 2.0117,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.018000000000000002",
+      "value": 2.0292950097895677,
+      "min": 1.994,
+      "max": 2.054,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.028",
+      "value": 2.1006017506770567,
+      "min": 2.0716,
+      "max": 2.1315999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "source_table_20mA",
+      "value": 2.044756608410215,
+      "min": 1.8,
+      "max": 2.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.044756608410215,
+      "min": 2.0437566084102152,
+      "max": 2.045756608410215,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.044756608410215,
+      "min": 2.0437566084102152,
+      "max": 2.045756608410215,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0016",
+      "case": "source_reverse_limit",
+      "value": 1.6653345369377348e-14,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.002",
+      "value": 1.8287307189314477,
+      "min": 1.7998,
+      "max": 1.8598000000000001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.004",
+      "value": 1.8913667207687412,
+      "min": 1.8600999999999999,
+      "max": 1.9201,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.006",
+      "value": 1.9326436975260097,
+      "min": 1.9002999999999999,
+      "max": 1.9603,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.01",
+      "value": 1.9929163129570822,
+      "min": 1.9673,
+      "max": 2.0273,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.014",
+      "value": 2.040244018970833,
+      "min": 2.0075000000000003,
+      "max": 2.0675,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.018000000000000002",
+      "value": 2.0812491628989873,
+      "min": 2.0545,
+      "max": 2.1144999999999996,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.02",
+      "value": 2.100244801572237,
+      "min": 2.0679000000000003,
+      "max": 2.1279,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.003",
+      "value": 1.8644211348417479,
+      "min": 1.8266,
+      "max": 1.8866,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.005",
+      "value": 1.9135206285778428,
+      "min": 1.8801999999999999,
+      "max": 1.9402,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.008",
+      "value": 1.9651758443009613,
+      "min": 1.9271,
+      "max": 1.9871,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.012",
+      "value": 2.017625942752447,
+      "min": 1.9807,
+      "max": 2.0406999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.016",
+      "value": 2.0613312112283246,
+      "min": 2.0410000000000004,
+      "max": 2.101,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "source_table_20mA",
+      "value": 2.100244801572237,
+      "min": 1.8,
+      "max": 2.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.100244801572237,
+      "min": 2.099244801572237,
+      "max": 2.101244801572237,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.100244801572237,
+      "min": 2.099244801572237,
+      "max": 2.101244801572237,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB.xlsx",
+      "id": "HL0017",
+      "case": "source_reverse_limit",
+      "value": 4.6851411639181606e-14,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0001",
+      "case": "graph_or_typical_0.02",
+      "value": 3.1999989138976517,
+      "min": 3.1990000000000003,
+      "max": 3.201,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0001",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0001",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0001",
+      "case": "source_reverse_limit",
+      "value": 5.000000000018007e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0002",
+      "case": "graph_or_typical_0.02",
+      "value": 2.899999015719832,
+      "min": 2.899,
+      "max": 2.901,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0002",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.899999015719832,
+      "min": 2.898999015719832,
+      "max": 2.9009990157198318,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0002",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.899999015719832,
+      "min": 2.898999015719832,
+      "max": 2.9009990157198318,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0002",
+      "case": "source_reverse_limit",
+      "value": 5.0000000061795384e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.001",
+      "value": 1.859354858223925,
+      "min": 1.82,
+      "max": 1.9000000000000001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.005",
+      "value": 2.0018664024019692,
+      "min": 1.96,
+      "max": 2.04,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.01",
+      "value": 2.100004627718868,
+      "min": 2.06,
+      "max": 2.14,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.015",
+      "value": 2.1806894660409823,
+      "min": 2.14,
+      "max": 2.22,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.02",
+      "value": 2.2542285240042674,
+      "min": 2.2199999999999998,
+      "max": 2.3,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.025",
+      "value": 2.323852093679294,
+      "min": 2.28,
+      "max": 2.36,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.003",
+      "value": 1.9484408483130014,
+      "min": 1.91,
+      "max": 2.01,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.007",
+      "value": 2.0447141088211565,
+      "min": 1.99,
+      "max": 2.09,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.012",
+      "value": 2.1335001647530927,
+      "min": 2.08,
+      "max": 2.1799999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.017",
+      "value": 2.210717258601795,
+      "min": 2.16,
+      "max": 2.26,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "graph_or_typical_0.022",
+      "value": 2.282445166797258,
+      "min": 2.23,
+      "max": 2.3299999999999996,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "source_table_20mA",
+      "value": 2.2542285240042674,
+      "min": 1.8,
+      "max": 2.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.2542285240042674,
+      "min": 2.2532285240042675,
+      "max": 2.2552285240042673,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.2542285240042674,
+      "min": 2.2532285240042675,
+      "max": 2.2552285240042673,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0003",
+      "case": "source_reverse_limit",
+      "value": 5.551115123125783e-17,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0004",
+      "case": "graph_or_typical_0.02",
+      "value": 1.9999993211860576,
+      "min": 1.999,
+      "max": 2.001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0004",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0004",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0004",
+      "case": "source_reverse_limit",
+      "value": 5.249764379506024e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0007",
+      "case": "graph_or_typical_0.02",
+      "value": 1.9999993211860576,
+      "min": 1.999,
+      "max": 2.001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0007",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0007",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0007",
+      "case": "source_reverse_limit",
+      "value": 5.249764379506024e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0008",
+      "case": "graph_or_typical_0.02",
+      "value": 3.1999989138976517,
+      "min": 3.1990000000000003,
+      "max": 3.201,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0008",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0008",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.1999989138976517,
+      "min": 3.198998913897652,
+      "max": 3.2009989138976516,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0008",
+      "case": "source_reverse_limit",
+      "value": 5.000000000018007e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.003",
+      "value": 2.8542287819217624,
+      "min": 2.822,
+      "max": 2.902,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.007",
+      "value": 2.9299423517190766,
+      "min": 2.891,
+      "max": 2.971,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.012",
+      "value": 3.011220944596405,
+      "min": 2.96,
+      "max": 3.04,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.017",
+      "value": 3.0876002261962094,
+      "min": 3.046,
+      "max": 3.126,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.022",
+      "value": 3.1616549060746593,
+      "min": 3.117,
+      "max": 3.197,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.027",
+      "value": 3.2343469882764415,
+      "min": 3.203,
+      "max": 3.283,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.005",
+      "value": 2.894325360174215,
+      "min": 2.85,
+      "max": 2.9499999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.01",
+      "value": 2.9795644802281767,
+      "min": 2.9200000000000004,
+      "max": 3.02,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.015",
+      "value": 3.0574123083996563,
+      "min": 3.0,
+      "max": 3.0999999999999996,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.02",
+      "value": 3.132233987637217,
+      "min": 3.08,
+      "max": 3.1799999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "graph_or_typical_0.025",
+      "value": 3.2053975063736195,
+      "min": 3.16,
+      "max": 3.26,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "source_table_20mA",
+      "value": 3.132233987637217,
+      "min": 2.8,
+      "max": 3.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.132233987637217,
+      "min": 3.1312339876372173,
+      "max": 3.133233987637217,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.132233987637217,
+      "min": 3.1312339876372173,
+      "max": 3.133233987637217,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0009",
+      "case": "source_reverse_limit",
+      "value": 0.0,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.003",
+      "value": 1.9094496030286723,
+      "min": 1.867,
+      "max": 1.947,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.007",
+      "value": 1.9574398837279456,
+      "min": 1.924,
+      "max": 2.004,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.012",
+      "value": 2.0026477931390856,
+      "min": 1.9609999999999999,
+      "max": 2.041,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.017",
+      "value": 2.0424370441237265,
+      "min": 1.999,
+      "max": 2.079,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.022",
+      "value": 2.079655276052715,
+      "min": 2.037,
+      "max": 2.117,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.027",
+      "value": 2.1153664693456284,
+      "min": 2.079,
+      "max": 2.1590000000000003,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.005",
+      "value": 1.9359219640179526,
+      "min": 1.89,
+      "max": 1.99,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.01",
+      "value": 1.9855102327847232,
+      "min": 1.935,
+      "max": 2.035,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.015",
+      "value": 2.02692370232057,
+      "min": 1.9749999999999999,
+      "max": 2.0749999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.02",
+      "value": 2.064990238692949,
+      "min": 2.012,
+      "max": 2.1119999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "graph_or_typical_0.025",
+      "value": 2.1012228427336535,
+      "min": 2.0500000000000003,
+      "max": 2.15,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.064990238692949,
+      "min": 2.063990238692949,
+      "max": 2.0659902386929487,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.064990238692949,
+      "min": 2.063990238692949,
+      "max": 2.0659902386929487,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0010",
+      "case": "source_reverse_limit",
+      "value": 0.0,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0014",
+      "case": "graph_or_typical_0.02",
+      "value": 1.8999993551266798,
+      "min": 1.899,
+      "max": 1.9009999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0014",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.8999993551266798,
+      "min": 1.89899935512668,
+      "max": 1.9009993551266797,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0014",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.8999993551266798,
+      "min": 1.89899935512668,
+      "max": 1.9009993551266797,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0014",
+      "case": "source_reverse_limit",
+      "value": 6.748660274528405e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0011",
+      "case": "graph_or_typical_0.02",
+      "value": 1.9999993211860576,
+      "min": 1.999,
+      "max": 2.001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0011",
+      "case": "fixed_junction_temperature_-55",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0011",
+      "case": "fixed_junction_temperature_85",
+      "value": 1.9999993211860576,
+      "min": 1.9989993211860577,
+      "max": 2.0009993211860575,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0011",
+      "case": "source_reverse_limit",
+      "value": 5.249764379506024e-18,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.002",
+      "value": 2.676939367943374,
+      "min": 2.6478,
+      "max": 2.7077999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.005",
+      "value": 2.8018974837921338,
+      "min": 2.7688,
+      "max": 2.8287999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.01",
+      "value": 2.937263177020483,
+      "min": 2.91,
+      "max": 2.9699999999999998,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.015",
+      "value": 3.047483428809778,
+      "min": 3.0209,
+      "max": 3.0808999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.02",
+      "value": 3.1474086128540106,
+      "min": 3.1117000000000004,
+      "max": 3.1717,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.025",
+      "value": 3.241692675116565,
+      "min": 3.2126,
+      "max": 3.2725999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.03",
+      "value": 3.3324086072442096,
+      "min": 3.3033,
+      "max": 3.3632999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.007",
+      "value": 2.86121942661645,
+      "min": 2.8293000000000004,
+      "max": 2.8893,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.012",
+      "value": 2.9831112635862205,
+      "min": 2.9604000000000004,
+      "max": 3.0204,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.018000000000000002",
+      "value": 3.1082874638961995,
+      "min": 3.0714,
+      "max": 3.1313999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.023",
+      "value": 3.204492637570888,
+      "min": 3.1722,
+      "max": 3.2321999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "graph_or_typical_0.028",
+      "value": 3.296466246799777,
+      "min": 3.2630000000000003,
+      "max": 3.323,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "source_table_20mA",
+      "value": 3.1474086128540106,
+      "min": 2.8,
+      "max": 3.5,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "fixed_junction_temperature_-55",
+      "value": 3.1474086128540106,
+      "min": 3.1464086128540107,
+      "max": 3.1484086128540105,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "fixed_junction_temperature_85",
+      "value": 3.1474086128540106,
+      "min": 3.1464086128540107,
+      "max": 3.1484086128540105,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0015",
+      "case": "reverse_blocking_engineering_window_unit_ambiguous",
+      "value": 1.1102230246251565e-16,
+      "min": 0,
+      "max": 1e-06,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.003",
+      "value": 1.842595111664014,
+      "min": 1.8106,
+      "max": 1.8706,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.005",
+      "value": 1.8866939159011609,
+      "min": 1.8599999999999999,
+      "max": 1.92,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.01",
+      "value": 1.9557000221889398,
+      "min": 1.9235,
+      "max": 1.9835,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.015",
+      "value": 2.0043877077390095,
+      "min": 1.9799,
+      "max": 2.0399,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.02",
+      "value": 2.044756608410215,
+      "min": 2.0081,
+      "max": 2.0681,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.025",
+      "value": 2.080567279869935,
+      "min": 2.0504000000000002,
+      "max": 2.1104,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.03",
+      "value": 2.113494773893724,
+      "min": 2.0857,
+      "max": 2.1456999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.004",
+      "value": 1.866923628388223,
+      "min": 1.8388,
+      "max": 1.8988,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.007",
+      "value": 1.9184784822489283,
+      "min": 1.8881999999999999,
+      "max": 1.9482,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.012",
+      "value": 1.9765972282526603,
+      "min": 1.9517,
+      "max": 2.0117,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.018000000000000002",
+      "value": 2.0292950097895677,
+      "min": 1.994,
+      "max": 2.054,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "graph_or_typical_0.028",
+      "value": 2.1006017506770567,
+      "min": 2.0716,
+      "max": 2.1315999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "source_table_20mA",
+      "value": 2.044756608410215,
+      "min": 1.8,
+      "max": 2.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.044756608410215,
+      "min": 2.0437566084102152,
+      "max": 2.045756608410215,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.044756608410215,
+      "min": 2.0437566084102152,
+      "max": 2.045756608410215,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0016",
+      "case": "source_reverse_limit",
+      "value": 1.6653345369377348e-14,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.002",
+      "value": 1.8287307189314477,
+      "min": 1.7998,
+      "max": 1.8598000000000001,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.004",
+      "value": 1.8913667207687412,
+      "min": 1.8600999999999999,
+      "max": 1.9201,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.006",
+      "value": 1.9326436975260097,
+      "min": 1.9002999999999999,
+      "max": 1.9603,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.01",
+      "value": 1.9929163129570822,
+      "min": 1.9673,
+      "max": 2.0273,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.014",
+      "value": 2.040244018970833,
+      "min": 2.0075000000000003,
+      "max": 2.0675,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.018000000000000002",
+      "value": 2.0812491628989873,
+      "min": 2.0545,
+      "max": 2.1144999999999996,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.02",
+      "value": 2.100244801572237,
+      "min": 2.0679000000000003,
+      "max": 2.1279,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.003",
+      "value": 1.8644211348417479,
+      "min": 1.8266,
+      "max": 1.8866,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.005",
+      "value": 1.9135206285778428,
+      "min": 1.8801999999999999,
+      "max": 1.9402,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.008",
+      "value": 1.9651758443009613,
+      "min": 1.9271,
+      "max": 1.9871,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.012",
+      "value": 2.017625942752447,
+      "min": 1.9807,
+      "max": 2.0406999999999997,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "graph_or_typical_0.016",
+      "value": 2.0613312112283246,
+      "min": 2.0410000000000004,
+      "max": 2.101,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "source_table_20mA",
+      "value": 2.100244801572237,
+      "min": 1.8,
+      "max": 2.4,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "fixed_junction_temperature_-55",
+      "value": 2.100244801572237,
+      "min": 2.099244801572237,
+      "max": 2.101244801572237,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "fixed_junction_temperature_85",
+      "value": 2.100244801572237,
+      "min": 2.099244801572237,
+      "max": 2.101244801572237,
+      "passed": true
+    },
+    {
+      "book": "MY_LIB_IEC.xlsx",
+      "id": "HL0017",
+      "case": "source_reverse_limit",
+      "value": 4.6851411639181606e-14,
+      "min": 0,
+      "max": 1e-05,
+      "passed": true
+    }
+  ]
+}

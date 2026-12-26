@@ -1,0 +1,1409 @@
+{
+  "engine": "external ngspice CLI/PSpice compatibility",
+  "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM3160.pdf Rev D pp3,9,10,12; local Rev C agrees",
+  "model_sha256": "a6fca9d5ee09d81f495c98f83c7779fe203c0d9fd36c3e8bf5c3295776b594b8",
+  "checks": 108,
+  "passed": 108,
+  "failed": [],
+  "results": [
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "resistance_ohm": 11.999986415046136,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157890332395498
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        1.3322676295501878e-15,
+        3.2894692676065835
+      ],
+      "reference_current_A": -2.742557545044772e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.2894692677963255,
+        3.644210261328304e-10
+      ],
+      "reference_current_A": -2.730878637828943e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        3.644210261339622e-10,
+        3.2894692677963255
+      ],
+      "reference_current_A": -2.7457001152110066e-14
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "resistance_ohm": 44.99989143887393,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2803168332218173,
+        1.1082246231808313e-12
+      ],
+      "reference_current_A": -1.0981619426972547e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.1647319161636683e-07,
+        3.280316843669525
+      ],
+      "reference_current_A": -1.0995087901008903e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.280316843669522,
+        2.1647319050627645e-07
+      ],
+      "reference_current_A": -1.0955982427589579e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "resistance_ohm": 11.999986414872437,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157888721872253
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        6.661338147750939e-16,
+        3.289467589978121
+      ],
+      "reference_current_A": 2.652590031556203e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.2894675901678587,
+        3.644212481774353e-10
+      ],
+      "reference_current_A": -4.706956814169064e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        3.6442080408935726e-10,
+        3.289467590167857
+      ],
+      "reference_current_A": -4.706956814428303e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "resistance_ohm": 44.999891438168376,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2803151602591782,
+        4.121814001223356e-12
+      ],
+      "reference_current_A": -1.7521843966585297e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.1647610238052927e-07,
+        3.280315170706881
+      ],
+      "reference_current_A": -1.2605300222330646e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.280315170706882,
+        2.1647610175323014e-07
+      ],
+      "reference_current_A": -1.260530022154298e-13
+    },
+    {
+      "case": "PIN_low_high_Z",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": -2,
+      "V": [
+        1.1988014963947,
+        1.1988008478775596
+      ],
+      "reference_current_A": 1.4426911268132347e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "resistance_ohm": 11.999986415601459,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157890332395118
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        8.316431240627415e-18,
+        3.2894692676065866
+      ],
+      "reference_current_A": -1.4174230867421252e-17
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.289469267796327,
+        3.64423334768229e-10
+      ],
+      "reference_current_A": 6.578457019596791e-17
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        3.644233347693608e-10,
+        3.289469267796327
+      ],
+      "reference_current_A": -1.232800353517642e-17
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "resistance_ohm": 44.99989143639817,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2803168332207155,
+        3.393813412796279e-15
+      ],
+      "reference_current_A": -4.068952895620364e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.164720940221908e-07,
+        3.2803168436684254
+      ],
+      "reference_current_A": -4.094028430005405e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2803168436684262,
+        2.1647209402239812e-07
+      ],
+      "reference_current_A": -4.086827752656839e-14
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "resistance_ohm": 11.99998641515984,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157888721871897
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        8.316426999249697e-18,
+        3.2894675899781403
+      ],
+      "reference_current_A": 2.335276790345907e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.2894675901678787,
+        3.6442314891242675e-10
+      ],
+      "reference_current_A": 3.308975149831944e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        3.758427602927491e-10,
+        3.289467590156415
+      ],
+      "reference_current_A": -7.75275427363205e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "resistance_ohm": 44.999891434671035,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.280315160255059,
+        3.393811681857515e-15
+      ],
+      "reference_current_A": -1.6005355512268792e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.164719836157872e-07,
+        3.2803151707027633
+      ],
+      "reference_current_A": -1.1083758625787852e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.280315170702764,
+        2.1647198361593668e-07
+      ],
+      "reference_current_A": -1.1083758624868503e-13
+    },
+    {
+      "case": "PIN_low_high_Z",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 0,
+      "V": [
+        1.1988014890744747,
+        1.1988008405572328
+      ],
+      "reference_current_A": 6.916651476037668e-14
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "resistance_ohm": 11.999986416995657,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157890332394153
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        1.9539925233402755e-14,
+        3.2894692676065866
+      ],
+      "reference_current_A": 7.13206543723179e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.289469267796327,
+        3.6442853845692653e-10
+      ],
+      "reference_current_A": 7.179735228025394e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        3.64429426636478e-10,
+        3.289469267796327
+      ],
+      "reference_current_A": 6.964907073306762e-14
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "resistance_ohm": 44.99989143021867,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.280316833217992,
+        -2.7418067816142866e-12
+      ],
+      "reference_current_A": 1.3699234400314347e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.1646935121006455e-07,
+        3.280316843665706
+      ],
+      "reference_current_A": 1.35042886897376e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.280316843665706,
+        2.1646935121008056e-07
+      ],
+      "reference_current_A": 1.3608569963377108e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "resistance_ohm": 11.999986415102429,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157888721242009
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        4.440892098500626e-15,
+        3.2894675899781647
+      ],
+      "reference_current_A": 3.157058817704581e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.289467590167889,
+        3.6442143302956893e-10
+      ],
+      "reference_current_A": -5.197465233920224e-14
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        3.644214330307007e-10,
+        3.2894675901678854
+      ],
+      "reference_current_A": -5.197465239116245e-14
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "resistance_ohm": 44.99989143623886,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2803151602447884,
+        -1.0260237104375847e-11
+      ],
+      "reference_current_A": -4.725288189524523e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.1646167729011608e-07,
+        3.28031517069249
+      ],
+      "reference_current_A": -4.4469340821613425e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.280315170692487,
+        2.164616764023768e-07
+      ],
+      "reference_current_A": -4.84279793348761e-13
+    },
+    {
+      "case": "PIN_low_high_Z",
+      "passed": true,
+      "direction": "UtoD",
+      "offset": 5,
+      "V": [
+        1.1988014707729873,
+        1.198800822255805
+      ],
+      "reference_current_A": -1.1894138097263371e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "resistance_ohm": 11.999986414691605,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157890332388768
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026110663376311842,
+        3.2920985671564402
+      ],
+      "reference_current_A": 1.8954855215272553e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.292119409017918,
+        4.064219212758239e-10
+      ],
+      "reference_current_A": 1.8932650754945486e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026110663244791627,
+        3.292098567347433
+      ],
+      "reference_current_A": 1.8954855215272553e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "resistance_ohm": 44.99989144077701,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2901276791798195,
+        0.09577545093929948
+      ],
+      "reference_current_A": 2.0798910645497913e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.2736030490251195e-07,
+        3.2904142908429406
+      ],
+      "reference_current_A": 2.0798910645332477e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2901276901554337,
+        0.09577545829291237
+      ],
+      "reference_current_A": 2.0798910645497913e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "resistance_ohm": 12.000026492248415,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.1562684877330196
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026096858609995357,
+        3.29035811440005
+      ],
+      "reference_current_A": 8.661184633592959e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.289779475300647,
+        4.061170233272635e-10
+      ],
+      "reference_current_A": 8.661184633609503e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.02608846400925059,
+        3.289299708744882
+      ],
+      "reference_current_A": 8.661184633592959e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "resistance_ohm": 45.00302686844233,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2848326744456147,
+        0.09562112094821437
+      ],
+      "reference_current_A": 3.2167594417659516e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.268107021177099e-07,
+        3.285794859547685
+      ],
+      "reference_current_A": 3.216759441749408e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.284138353521512,
+        0.09560094053457134
+      ],
+      "reference_current_A": 3.2167594417659516e-13
+    },
+    {
+      "case": "PIN_low_high_Z",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": -2,
+      "V": [
+        1.1988018051295097,
+        1.1988011566123513
+      ],
+      "reference_current_A": 2.075587186598323e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "resistance_ohm": 11.999986414691605,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157890332388768
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026110663376311842,
+        3.2920985671564402
+      ],
+      "reference_current_A": -6.802647330852394e-18
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.292119409017918,
+        4.064219212758239e-10
+      ],
+      "reference_current_A": -6.802647330852394e-18
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026110663244791627,
+        3.292098567347433
+      ],
+      "reference_current_A": -6.802647330852394e-18
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "resistance_ohm": 44.99989144077701,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2901276791798195,
+        0.09577545093929948
+      ],
+      "reference_current_A": -2.09142967756779e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.2736030490251195e-07,
+        3.2904142908429406
+      ],
+      "reference_current_A": -2.09142967756779e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2901276901554337,
+        0.09577545829291237
+      ],
+      "reference_current_A": -2.09142967756779e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "resistance_ohm": 12.000026495955831,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.1562692575422973
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026096858609995357,
+        3.29035811440005
+      ],
+      "reference_current_A": 8.343871390963827e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.289779475300647,
+        4.061170233272635e-10
+      ],
+      "reference_current_A": 3.7963978820991854e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.02608846400925059,
+        3.289299708744882
+      ],
+      "reference_current_A": 8.343871390963827e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "resistance_ohm": 45.00302686844233,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2848326744456147,
+        0.09562112094821437
+      ],
+      "reference_current_A": -2.216461498402077e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.268107021177099e-07,
+        3.285794859547685
+      ],
+      "reference_current_A": -1.0795931211859167e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.284138353521512,
+        0.09560094053457134
+      ],
+      "reference_current_A": -2.216461498402077e-13
+    },
+    {
+      "case": "PIN_low_high_Z",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 0,
+      "V": [
+        1.1988018051295097,
+        1.1988011566123513
+      ],
+      "reference_current_A": -2.1020122831441008e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "resistance_ohm": 11.999986414691605,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.157890332388768
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026110663376311842,
+        3.2920985671564402
+      ],
+      "reference_current_A": -4.77732818121218e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.292119409017918,
+        4.064219212758239e-10
+      ],
+      "reference_current_A": -4.77732818121218e-13
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026110663244791627,
+        3.292098567347433
+      ],
+      "reference_current_A": -4.77732818121218e-13
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "resistance_ohm": 44.99989144077701,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2901276791798195,
+        0.09577545093929948
+      ],
+      "reference_current_A": 2.0420402106615133e-12
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.2736030490251195e-07,
+        3.2904142908429406
+      ],
+      "reference_current_A": 2.0420402106615133e-12
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 3.3,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2901276901554337,
+        0.09577545829291237
+      ],
+      "reference_current_A": 2.0420402106615133e-12
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "resistance_ohm": 12.000026495955831,
+      "basis": "FS source limit; LS prior approximation unchanged",
+      "baseline_loaded_V": 3.1562702690647493
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.026096858609995357,
+        3.29035811440005
+      ],
+      "reference_current_A": -1.7460516014662317e-12
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "state": "J",
+      "V": [
+        3.289779475300647,
+        4.061170233272635e-10
+      ],
+      "reference_current_A": -1.7460516014529968e-12
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": true,
+      "state": "K",
+      "V": [
+        0.02608846400925059,
+        3.289299708744882
+      ],
+      "reference_current_A": -1.7460516014662317e-12
+    },
+    {
+      "case": "pin_output_impedance",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "resistance_ohm": 45.00302686844233,
+      "basis": "FS source limit; LS prior approximation unchanged"
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.2848326744456147,
+        0.09562112094821437
+      ],
+      "reference_current_A": 1.8590754562032875e-12
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "state": "J",
+      "V": [
+        2.268107021177099e-07,
+        3.285794859547685
+      ],
+      "reference_current_A": 1.7848424636770791e-12
+    },
+    {
+      "case": "K/J/K_state",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "power": 5,
+      "FS": false,
+      "state": "K",
+      "V": [
+        3.284138353521512,
+        0.09560094053457134
+      ],
+      "reference_current_A": 1.9727622939249035e-12
+    },
+    {
+      "case": "PIN_low_high_Z",
+      "passed": true,
+      "direction": "DtoU",
+      "offset": 5,
+      "V": [
+        1.1988018051295097,
+        1.1988011566123513
+      ],
+      "reference_current_A": 2.233774463664637e-13
+    },
+    {
+      "case": "PDEN_reset_strap_nominal",
+      "passed": true,
+      "PDEN": false,
+      "offset": -2,
+      "current_A": [
+        -1.0003000000012315e-08,
+        -1.0003000000012315e-08
+      ],
+      "reference_current_A": 1.9041042642661558e-13,
+      "basis": "static reset strap, nominal 15k pull-down approximation"
+    },
+    {
+      "case": "PDEN_reset_strap_nominal",
+      "passed": true,
+      "PDEN": false,
+      "offset": 0,
+      "current_A": [
+        -1.0002999999969226e-08,
+        -1.0002999999969226e-08
+      ],
+      "reference_current_A": 3.144732601303766e-20,
+      "basis": "static reset strap, nominal 15k pull-down approximation"
+    },
+    {
+      "case": "PDEN_reset_strap_nominal",
+      "passed": true,
+      "PDEN": false,
+      "offset": 5,
+      "current_A": [
+        -1.0002999999888612e-08,
+        -1.0002999999888612e-08
+      ],
+      "reference_current_A": -4.760581582380973e-13,
+      "basis": "static reset strap, nominal 15k pull-down approximation"
+    },
+    {
+      "case": "PDEN_reset_strap_nominal",
+      "passed": true,
+      "PDEN": true,
+      "offset": -2,
+      "current_A": [
+        -6.667222451849879e-05,
+        -6.667222451849879e-05
+      ],
+      "reference_current_A": 1.900701818158268e-13,
+      "basis": "static reset strap, nominal 15k pull-down approximation"
+    },
+    {
+      "case": "PDEN_reset_strap_nominal",
+      "passed": true,
+      "PDEN": true,
+      "offset": 0,
+      "current_A": [
+        -6.667222451849875e-05,
+        -6.667222451849875e-05
+      ],
+      "reference_current_A": 0.0,
+      "basis": "static reset strap, nominal 15k pull-down approximation"
+    },
+    {
+      "case": "PDEN_reset_strap_nominal",
+      "passed": true,
+      "PDEN": true,
+      "offset": 5,
+      "current_A": [
+        -6.667222451849875e-05,
+        -6.667222451849875e-05
+      ],
+      "reference_current_A": -4.778399897986674e-13,
+      "basis": "static reset strap, nominal 15k pull-down approximation"
+    }
+  ],
+  "limitations": "Not native MixedSim; simplified direction logic, PDEN live instead of reset latch, no calibrated delay/rise/jitter/power, no USB compliance."
+}

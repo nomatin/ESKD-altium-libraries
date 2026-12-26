@@ -46,11 +46,11 @@
     "Footprints/ISOW1432_Official_TI/TI_DFM0020A.PcbLib": "d9d4ae606bf1ae1932fa51f445438345a1f29fdfbb05505e0af14f1ec4cd6dfe",
     "Footprints/MY_LIB_Connectors_Amass.PcbLib": "6ab9948a584ebfcb1f1931aeeb97d6f61f0f1f2a9ea3b3bc2252e44e30478663",
     "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib": "274c488895a05df5d578fa2a78b8cdfd7e28d5c01fba826d26bf51ea5d55cfb6",
-    "Footprints/MY_LIB_Connectors_GCT.PcbLib": "801aaf63750bac2fa2c33278cf0101842f512e75828a8232775eebf5264dbd95",
+    "Footprints/MY_LIB_Connectors_GCT.PcbLib": "2b1779445a4fde38bdbab89f9f1a397e88e69df33baa8b329bad9ba7d761dc1b",
     "Footprints/MY_LIB_Connectors_JST.PcbLib": "b46beb2afd3ffc439f8cb955af4ad03ac35601d48f7fd6c7f6793181f73a5a47",
     "Footprints/MY_LIB_IC.PcbLib": "c32a17a94566d4fd96caf32dded25ac222a35de68b374c8ed24f19d2145cb8e3",
     "Footprints/MY_LIB_Inductors.PcbLib": "ccb02bf922c8d568b5d845011d8d6e474fbd0f51efc72dfc731964b57d271d13",
-    "Footprints/MY_LIB_LED.PcbLib": "197d56b1d501351d062959bfdd259d190e557e4f892103c2f4d81adb7eb91980",
+    "Footprints/MY_LIB_LED.PcbLib": "ffce83b285fc7fb9affc4c6df17cf55ddfc294e6e6cf44644e74fd7c1691878a",
     "Footprints/MY_LIB_Modules.PcbLib": "ddb279d0ae53505e18c72e9c5a994f2713628bdb0ccb7cb12ce8006c6268dfe7",
     "Footprints/MY_LIB_NetTie.PcbLib": "4d022257fbe8c1b7bd9161a3fcaef59732a2ea450946469ecbb37f6ad7fd2388",
     "Footprints/MY_LIB_Shunts.PcbLib": "744f151e0ed706c4a31bc905503f2dabbf273166ccaeb7f24abc11ff91e47cf2",
@@ -59,7 +59,7 @@
     "Footprints/PBL - Special.PcbLib": "ab069a55decc373c73a8cbf3e6c18624239dad2e7eabc13100e0976bf7981d0c",
     "Footprints/PBL - THD Packages.PcbLib": "c4f4ceab590928d6084f9c431de56ac0a5b605a78248258d081bd9e1c0d452dc",
     "Footprints/USBLC6-2SC6_Official_Altium/ST_SOT23-6L.PcbLib": "a1a177da59468e19973356d86873fa87dec145ba77d68b105c4b7b8413cdad7b",
-    "MY_LIB.xlsx": "4da50f604e33075586802b01b703e517309604740fea159fbf49eed3cf87f6ae",
-    "MY_LIB_IEC.xlsx": "0fee0698cd8533b62f0c99a3159eb5a6f030f38e63122d87972ea3f50378fa53"
+    "MY_LIB.xlsx": "559041920e9051654b48698a4f22d335b553b0d0830508714952b5301332182a",
+    "MY_LIB_IEC.xlsx": "e7559d1ff980940dd7912876fc43902ae3d15ed489680162c013f76fa26cd6b6"
   }
 }

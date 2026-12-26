@@ -1,0 +1,9 @@
+# ADuM3160BRWZ — simplified behavioral model
+
+Source: [Analog Devices ADuM3160 Rev. D](https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM3160.pdf), p3 Table 1, p9 pin descriptions, p10 truth table, p12 PCB layout; the locally archived Rev. C agrees on these electrical limits. The 16 positional ports follow the physical pin numbering. No manufacturer macro-model is claimed.
+
+Cycle 3 corrects physical pin impedance: the earlier model presented 45 Ω at the full-speed output, while ZOUTH is specified as 4–20 Ω. The manufacturer requires a separate 24 Ω ±1% series resistor per D+/D− pin for FS operation; placing those resistors outside the uncorrected model would double-count termination. The new FS path uses 11 Ω + 1 Ω switch resistance (12 Ω chosen nominal inside specification, not published typical). The prior LS 45 Ω approximation is unchanged and no external resistor is specified for LS.
+
+Independent external ngspice 44.2 PSpice-mode regression: **108/108 PASS** at both source supply modes (3.3/5 V), both directions and speeds, local ground offsets −2/0/+5 V. Checked direct pin output impedance, functional K/J/K states, FS operation with external 24 Ω, PIN low with high-impedance receiving outputs, static PDEN strap and negligible conductive current between reference domains. [Test](../recheck_adum3160.py), [report](../Validation/adum3160_cycle3.json).
+
+Important limitations: simplified state/direction machine; PDEN remains a live approximation (the actual part samples it on reset exit; only fixed straps were tested). No calibrated propagation delay, rise/fall, differential threshold, jitter, supply current, protocol/USB compliance, isolation withstand or transient immunity. The model's input regulator and output sources are idealized; no implication of hardware verification. No native Altium/MixedSim rerun after the driver change.

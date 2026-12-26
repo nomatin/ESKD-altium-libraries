@@ -1,0 +1,68 @@
+{
+  "status": "PASS_NO_NEW_FINDINGS",
+  "issues": [],
+  "unresolved_active": [],
+  "new_findings": [],
+  "removed_markers": [],
+  "counts": {
+    "active_2L": {
+      "footprints": 444,
+      "pads": 9174,
+      "raw": 7468,
+      "DRC_shards": 93,
+      "supplement": 64
+    },
+    "active_4L": {
+      "footprints": 444,
+      "pads": 9174,
+      "raw": 7466,
+      "DRC_shards": 93,
+      "supplement": 64
+    },
+    "unused_2L": {
+      "footprints": 346,
+      "pads": 2679,
+      "raw": 1034,
+      "DRC_shards": 24,
+      "supplement": 3391
+    },
+    "unused_4L": {
+      "footprints": 346,
+      "pads": 2679,
+      "raw": 972,
+      "DRC_shards": 24,
+      "supplement": 3391
+    }
+  },
+  "profile_sha256": "ac38f5d201ba92f06031748be72e8cc6d1356c47c42111fbe0c97694f01e123b",
+  "method_sha256": "0f39ef0da2b1326f3a890c0d174268eb569a7c75468e9b82f31283b63b583139",
+  "source_hashes": {
+    "Footprints/CDSOT23-SM712_UL/BOURNS_CDSOT23_SM712.PcbLib": "b1789befe7f79b5cb901f105f0b0e83d38c141d90214536834379d2e8b0e6c8a",
+    "Footprints/CDSOT23-SM712_UL/Original/Altium/CDSOT23-SM712/CDSOT23-SM712.PcbLib": "389f06171237d47ded3f66fab0ac561d34cca42c8238d75d58d9004617206426",
+    "Footprints/CONNFLY_DS1037-01-09F/CONNFLY_DS1037_01_09F.PcbLib": "27fdedf9772508aad0afac8cdeec11ef1fe3e5ed8d7ac2fbd51fab4832efc955",
+    "Footprints/CONNFLY_DS1040-01RT/CONNFLY_DS1040_01RT.PcbLib": "4950da4cf07147f23fee9d402aa7abda1914175fe63d5bbe1b9ee93226387343",
+    "Footprints/CP2102N_Datasheet_Rev15/CP2102N-A02-GQFN24_DS15.PcbLib": "060cdd51cc43f4f0851e0828e54ef18ed2ef4b663d82c91c02b5a74bb8827e36",
+    "Footprints/CP2102N_Official_Altium/export/Altium/cp2102n-a01-gqfn24.PcbLib": "3b152722dbaba65766e5dd9bed7f86698d455ac3c876d59b39c7cab75a905d39",
+    "Footprints/GCT_USB4110-GF-A/Original/Altium/USB4110-GF-A/USB4110-GF-A.PcbLib": "810f594a1eb2f3f5216a479f08b0045697f7bfc1edddd7c3a4a07707a43b21e7",
+    "Footprints/GCT_USB4110-GF-A/USB4110-GF-A.PcbLib": "810f594a1eb2f3f5216a479f08b0045697f7bfc1edddd7c3a4a07707a43b21e7",
+    "Footprints/ISOW1432_Official_TI/Original/Altium/ISOW1432DFMR/ISOW1432DFMR.PcbLib": "62ca8fff5630b0590c70bbf49ecfcf254a58ed4cf3f8b713cb17602bb26d09e1",
+    "Footprints/ISOW1432_Official_TI/TI_DFM0020A.PcbLib": "d9d4ae606bf1ae1932fa51f445438345a1f29fdfbb05505e0af14f1ec4cd6dfe",
+    "Footprints/MY_LIB_Connectors_Amass.PcbLib": "6ab9948a584ebfcb1f1931aeeb97d6f61f0f1f2a9ea3b3bc2252e44e30478663",
+    "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib": "274c488895a05df5d578fa2a78b8cdfd7e28d5c01fba826d26bf51ea5d55cfb6",
+    "Footprints/MY_LIB_Connectors_GCT.PcbLib": "2b1779445a4fde38bdbab89f9f1a397e88e69df33baa8b329bad9ba7d761dc1b",
+    "Footprints/MY_LIB_Connectors_JST.PcbLib": "b46beb2afd3ffc439f8cb955af4ad03ac35601d48f7fd6c7f6793181f73a5a47",
+    "Footprints/MY_LIB_IC.PcbLib": "c32a17a94566d4fd96caf32dded25ac222a35de68b374c8ed24f19d2145cb8e3",
+    "Footprints/MY_LIB_Inductors.PcbLib": "ccb02bf922c8d568b5d845011d8d6e474fbd0f51efc72dfc731964b57d271d13",
+    "Footprints/MY_LIB_LED.PcbLib": "ffce83b285fc7fb9affc4c6df17cf55ddfc294e6e6cf44644e74fd7c1691878a",
+    "Footprints/MY_LIB_Modules.PcbLib": "ddb279d0ae53505e18c72e9c5a994f2713628bdb0ccb7cb12ce8006c6268dfe7",
+    "Footprints/MY_LIB_NetTie.PcbLib": "4d022257fbe8c1b7bd9161a3fcaef59732a2ea450946469ecbb37f6ad7fd2388",
+    "Footprints/MY_LIB_Shunts.PcbLib": "744f151e0ed706c4a31bc905503f2dabbf273166ccaeb7f24abc11ff91e47cf2",
+    "Footprints/MY_LIB_TestPoints.PcbLib": "76d163b2f95e33fffa3a4c2cc6ce3f947f34e59b31cfb001cf8a9297db901c8b",
+    "Footprints/PBL - SMD Packages.PcbLib": "ad88c32cac97ab71837e345363cb747db26301041af6f14c5add899d563156b2",
+    "Footprints/PBL - Special.PcbLib": "ab069a55decc373c73a8cbf3e6c18624239dad2e7eabc13100e0976bf7981d0c",
+    "Footprints/PBL - THD Packages.PcbLib": "bd4f76fe0df98b2ae951574a755110cd14248520272ebd1ce8fc78a652d98382",
+    "Footprints/USBLC6-2SC6_Official_Altium/ST_SOT23-6L.PcbLib": "a1a177da59468e19973356d86873fa87dec145ba77d68b105c4b7b8413cdad7b",
+    "MY_LIB.xlsx": "76d02baeca0f0c6a9784a32169396ffb76471ff73b1b2884cf150f88ef3649e1",
+    "MY_LIB_IEC.xlsx": "c8ecbd5803e001a9e28740e3ff18e8c8b88a725eeb07402dcb071b38919a8301"
+  }
+}

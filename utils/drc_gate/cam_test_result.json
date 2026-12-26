@@ -1,0 +1,64 @@
+{
+  "G36_regions": 3,
+  "G37_regions": 3,
+  "D03_flashes": 1,
+  "aperture_defs": [
+    "%ADD10O,1.398400X0.298400*"
+  ],
+  "gate_pad_classification": {
+    "3": {
+      "key": [
+        "_synthetic_",
+        "paste_windows"
+      ],
+      "ref": "X0001",
+      "code": "smd_automatic_and_explicit_paste_overlap",
+      "pad": "3",
+      "index": 0,
+      "side": "Top",
+      "copper_area_mm2": 0.565843,
+      "manual_graphic_ids": [
+        1
+      ],
+      "manual_overlap_mm2": 0.36,
+      "manual_overlap_fraction": 0.636219,
+      "automatic_area_mm2": 0.398318,
+      "manual_window_union_mm2": 0.36,
+      "combined_union_mm2": 0.400777,
+      "scalar_margin_model": true
+    },
+    "2": {
+      "key": [
+        "_synthetic_",
+        "paste_windows"
+      ],
+      "ref": "X0001",
+      "code": "smd_no_actual_paste_aperture",
+      "pad": "2",
+      "index": 1,
+      "side": "Top",
+      "copper_area_mm2": 0.565843,
+      "manual_graphic_ids": [],
+      "manual_overlap_mm2": 0.0,
+      "manual_overlap_fraction": 0.0
+    },
+    "1": {
+      "key": [
+        "_synthetic_",
+        "paste_windows"
+      ],
+      "ref": "X0001",
+      "code": "smd_explicit_paste_aperture",
+      "pad": "1",
+      "index": 2,
+      "side": "Top",
+      "copper_area_mm2": 0.565843,
+      "manual_graphic_ids": [
+        2
+      ],
+      "manual_overlap_mm2": 0.36,
+      "manual_overlap_fraction": 0.636219
+    }
+  },
+  "pass": true
+}

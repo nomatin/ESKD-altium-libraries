@@ -1,0 +1,4706 @@
+{
+  "source": "<audit-workspace>/drc-gate/latest-source",
+  "sha256": {
+    "Footprints/CDSOT23-SM712_UL/BOURNS_CDSOT23_SM712.PcbLib": "b1789befe7f79b5cb901f105f0b0e83d38c141d90214536834379d2e8b0e6c8a",
+    "Footprints/CDSOT23-SM712_UL/Original/Altium/CDSOT23-SM712/CDSOT23-SM712.PcbLib": "389f06171237d47ded3f66fab0ac561d34cca42c8238d75d58d9004617206426",
+    "Footprints/CONNFLY_DS1037-01-09F/CONNFLY_DS1037_01_09F.PcbLib": "27fdedf9772508aad0afac8cdeec11ef1fe3e5ed8d7ac2fbd51fab4832efc955",
+    "Footprints/CONNFLY_DS1040-01RT/CONNFLY_DS1040_01RT.PcbLib": "4950da4cf07147f23fee9d402aa7abda1914175fe63d5bbe1b9ee93226387343",
+    "Footprints/CP2102N_Datasheet_Rev15/CP2102N-A02-GQFN24_DS15.PcbLib": "060cdd51cc43f4f0851e0828e54ef18ed2ef4b663d82c91c02b5a74bb8827e36",
+    "Footprints/CP2102N_Official_Altium/export/Altium/cp2102n-a01-gqfn24.PcbLib": "3b152722dbaba65766e5dd9bed7f86698d455ac3c876d59b39c7cab75a905d39",
+    "Footprints/GCT_USB4110-GF-A/Original/Altium/USB4110-GF-A/USB4110-GF-A.PcbLib": "810f594a1eb2f3f5216a479f08b0045697f7bfc1edddd7c3a4a07707a43b21e7",
+    "Footprints/GCT_USB4110-GF-A/USB4110-GF-A.PcbLib": "810f594a1eb2f3f5216a479f08b0045697f7bfc1edddd7c3a4a07707a43b21e7",
+    "Footprints/ISOW1432_Official_TI/Original/Altium/ISOW1432DFMR/ISOW1432DFMR.PcbLib": "62ca8fff5630b0590c70bbf49ecfcf254a58ed4cf3f8b713cb17602bb26d09e1",
+    "Footprints/ISOW1432_Official_TI/TI_DFM0020A.PcbLib": "d9d4ae606bf1ae1932fa51f445438345a1f29fdfbb05505e0af14f1ec4cd6dfe",
+    "Footprints/MY_LIB_Connectors_Amass.PcbLib": "6ab9948a584ebfcb1f1931aeeb97d6f61f0f1f2a9ea3b3bc2252e44e30478663",
+    "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib": "274c488895a05df5d578fa2a78b8cdfd7e28d5c01fba826d26bf51ea5d55cfb6",
+    "Footprints/MY_LIB_Connectors_GCT.PcbLib": "2b1779445a4fde38bdbab89f9f1a397e88e69df33baa8b329bad9ba7d761dc1b",
+    "Footprints/MY_LIB_Connectors_JST.PcbLib": "b46beb2afd3ffc439f8cb955af4ad03ac35601d48f7fd6c7f6793181f73a5a47",
+    "Footprints/MY_LIB_IC.PcbLib": "c32a17a94566d4fd96caf32dded25ac222a35de68b374c8ed24f19d2145cb8e3",
+    "Footprints/MY_LIB_Inductors.PcbLib": "ccb02bf922c8d568b5d845011d8d6e474fbd0f51efc72dfc731964b57d271d13",
+    "Footprints/MY_LIB_LED.PcbLib": "ffce83b285fc7fb9affc4c6df17cf55ddfc294e6e6cf44644e74fd7c1691878a",
+    "Footprints/MY_LIB_Modules.PcbLib": "ddb279d0ae53505e18c72e9c5a994f2713628bdb0ccb7cb12ce8006c6268dfe7",
+    "Footprints/MY_LIB_NetTie.PcbLib": "4d022257fbe8c1b7bd9161a3fcaef59732a2ea450946469ecbb37f6ad7fd2388",
+    "Footprints/MY_LIB_Shunts.PcbLib": "744f151e0ed706c4a31bc905503f2dabbf273166ccaeb7f24abc11ff91e47cf2",
+    "Footprints/MY_LIB_TestPoints.PcbLib": "76d163b2f95e33fffa3a4c2cc6ce3f947f34e59b31cfb001cf8a9297db901c8b",
+    "Footprints/PBL - SMD Packages.PcbLib": "1e589775320b6044e20d81f2ea3e3cb9fd12fe917cd3ef03a840d18fa7ca60b6",
+    "Footprints/PBL - Special.PcbLib": "ab069a55decc373c73a8cbf3e6c18624239dad2e7eabc13100e0976bf7981d0c",
+    "Footprints/PBL - THD Packages.PcbLib": "c4f4ceab590928d6084f9c431de56ac0a5b605a78248258d081bd9e1c0d452dc",
+    "Footprints/USBLC6-2SC6_Official_Altium/ST_SOT23-6L.PcbLib": "a1a177da59468e19973356d86873fa87dec145ba77d68b105c4b7b8413cdad7b",
+    "MY_LIB.xlsx": "559041920e9051654b48698a4f22d335b553b0d0830508714952b5301332182a",
+    "MY_LIB_IEC.xlsx": "e7559d1ff980940dd7912876fc43902ae3d15ed489680162c013f76fa26cd6b6"
+  },
+  "active": [
+    {
+      "lib": "Footprints/CDSOT23-SM712_UL/BOURNS_CDSOT23_SM712.PcbLib",
+      "name": "BOURNS_CDSOT23_SM712",
+      "ids": [
+        "U0005"
+      ]
+    },
+    {
+      "lib": "Footprints/CONNFLY_DS1040-01RT/CONNFLY_DS1040_01RT.PcbLib",
+      "name": "CONNFLY_DS1040_01RT",
+      "ids": [
+        "SA0001"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_MR30PB_F",
+      "ids": [
+        "XS0093"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_MR30PB_M",
+      "ids": [
+        "XP0303",
+        "XP0304"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_MR30PW_F",
+      "ids": [
+        "XS0095",
+        "XS0101"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_MR30PW_M",
+      "ids": [
+        "XP0307"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_MR30PW_M_20",
+      "ids": [
+        "XP0306"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_MR60PW_M",
+      "ids": [
+        "XP0309",
+        "XP0310"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30APW_M",
+      "ids": [
+        "XP0285"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30AW_M",
+      "ids": [
+        "XP0281"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30PB_2P2_M",
+      "ids": [
+        "XP0286"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30PW_2P2_M",
+      "ids": [
+        "XP0313"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30PW_F",
+      "ids": [
+        "XS0084"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30PW_F_20",
+      "ids": [
+        "XS0083"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30PW_M",
+      "ids": [
+        "XP0283",
+        "XP0284"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30PW_M_20",
+      "ids": [
+        "XP0282"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30UPB_F",
+      "ids": [
+        "XS0096",
+        "XS0097"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT30UPB_M",
+      "ids": [
+        "XP0311",
+        "XP0312"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT60PB_F",
+      "ids": [
+        "XS0098",
+        "XS0099"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT60PT_F",
+      "ids": [
+        "XS0100"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT60PT_M",
+      "ids": [
+        "XP0314"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT60PW_M",
+      "ids": [
+        "XP0290"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT90PB_2P2_M",
+      "ids": [
+        "XP0299",
+        "XP0301"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT90PB_F",
+      "ids": [
+        "XS0090",
+        "XS0091"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT90PB_M",
+      "ids": [
+        "XP0295",
+        "XP0296"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT90PW_2P2_M",
+      "ids": [
+        "XP0300",
+        "XP0302"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_Amass.PcbLib",
+      "name": "AMASS_XT90PW_M",
+      "ids": [
+        "XP0297",
+        "XP0298"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X01",
+      "ids": [
+        "XP0001"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X02",
+      "ids": [
+        "XP0002"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X03",
+      "ids": [
+        "XP0003"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X04",
+      "ids": [
+        "XP0004"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X05",
+      "ids": [
+        "XP0005"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X06",
+      "ids": [
+        "XP0006"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X07",
+      "ids": [
+        "XP0007"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X08",
+      "ids": [
+        "XP0008"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X09",
+      "ids": [
+        "XP0009"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X10",
+      "ids": [
+        "XP0010"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X11",
+      "ids": [
+        "XP0011"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X12",
+      "ids": [
+        "XP0012"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X13",
+      "ids": [
+        "XP0013"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X14",
+      "ids": [
+        "XP0014"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X15",
+      "ids": [
+        "XP0015"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X16",
+      "ids": [
+        "XP0016"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X17",
+      "ids": [
+        "XP0017"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X18",
+      "ids": [
+        "XP0018"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X19",
+      "ids": [
+        "XP0019"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X20",
+      "ids": [
+        "XP0020"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X21",
+      "ids": [
+        "XP0021"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X22",
+      "ids": [
+        "XP0022"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X23",
+      "ids": [
+        "XP0023"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X24",
+      "ids": [
+        "XP0024"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X25",
+      "ids": [
+        "XP0025"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X26",
+      "ids": [
+        "XP0026"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X27",
+      "ids": [
+        "XP0027"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X28",
+      "ids": [
+        "XP0028"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X29",
+      "ids": [
+        "XP0029"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X30",
+      "ids": [
+        "XP0030"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X31",
+      "ids": [
+        "XP0031"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X32",
+      "ids": [
+        "XP0032"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X33",
+      "ids": [
+        "XP0033"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X34",
+      "ids": [
+        "XP0034"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X35",
+      "ids": [
+        "XP0035"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X36",
+      "ids": [
+        "XP0036"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X37",
+      "ids": [
+        "XP0037"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X38",
+      "ids": [
+        "XP0038"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X39",
+      "ids": [
+        "XP0039"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_1X40",
+      "ids": [
+        "XP0040"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X01",
+      "ids": [
+        "XP0041"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X02",
+      "ids": [
+        "XP0042"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X03",
+      "ids": [
+        "XP0043"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X04",
+      "ids": [
+        "XP0044"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X05",
+      "ids": [
+        "XP0045"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X06",
+      "ids": [
+        "XP0046"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X07",
+      "ids": [
+        "XP0047"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X08",
+      "ids": [
+        "XP0048"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X09",
+      "ids": [
+        "XP0049"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X10",
+      "ids": [
+        "XP0050"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X11",
+      "ids": [
+        "XP0051"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X12",
+      "ids": [
+        "XP0052"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X13",
+      "ids": [
+        "XP0053"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X14",
+      "ids": [
+        "XP0054"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X15",
+      "ids": [
+        "XP0055"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X16",
+      "ids": [
+        "XP0056"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X17",
+      "ids": [
+        "XP0057"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X18",
+      "ids": [
+        "XP0058"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X19",
+      "ids": [
+        "XP0059"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X20",
+      "ids": [
+        "XP0060"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X21",
+      "ids": [
+        "XP0061"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X22",
+      "ids": [
+        "XP0062"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X23",
+      "ids": [
+        "XP0063"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X24",
+      "ids": [
+        "XP0064"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X25",
+      "ids": [
+        "XP0065"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X26",
+      "ids": [
+        "XP0066"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X27",
+      "ids": [
+        "XP0067"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X28",
+      "ids": [
+        "XP0068"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X29",
+      "ids": [
+        "XP0069"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X30",
+      "ids": [
+        "XP0070"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X31",
+      "ids": [
+        "XP0071"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X32",
+      "ids": [
+        "XP0072"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X33",
+      "ids": [
+        "XP0073"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X34",
+      "ids": [
+        "XP0074"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X35",
+      "ids": [
+        "XP0075"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X36",
+      "ids": [
+        "XP0076"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X37",
+      "ids": [
+        "XP0077"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X38",
+      "ids": [
+        "XP0078"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X39",
+      "ids": [
+        "XP0079"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1021_2X40",
+      "ids": [
+        "XP0080"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X01",
+      "ids": [
+        "XP0081"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X02",
+      "ids": [
+        "XP0082"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X03",
+      "ids": [
+        "XP0083"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X04",
+      "ids": [
+        "XP0084"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X05",
+      "ids": [
+        "XP0085"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X06",
+      "ids": [
+        "XP0086"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X07",
+      "ids": [
+        "XP0087"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X08",
+      "ids": [
+        "XP0088"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X09",
+      "ids": [
+        "XP0089"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X10",
+      "ids": [
+        "XP0090"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X11",
+      "ids": [
+        "XP0091"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X12",
+      "ids": [
+        "XP0092"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X13",
+      "ids": [
+        "XP0093"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X14",
+      "ids": [
+        "XP0094"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X15",
+      "ids": [
+        "XP0095"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X16",
+      "ids": [
+        "XP0096"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X17",
+      "ids": [
+        "XP0097"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X18",
+      "ids": [
+        "XP0098"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X19",
+      "ids": [
+        "XP0099"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X20",
+      "ids": [
+        "XP0100"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X21",
+      "ids": [
+        "XP0101"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X22",
+      "ids": [
+        "XP0102"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X23",
+      "ids": [
+        "XP0103"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X24",
+      "ids": [
+        "XP0104"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X25",
+      "ids": [
+        "XP0105"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X26",
+      "ids": [
+        "XP0106"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X27",
+      "ids": [
+        "XP0107"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X28",
+      "ids": [
+        "XP0108"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X29",
+      "ids": [
+        "XP0109"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X30",
+      "ids": [
+        "XP0110"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X31",
+      "ids": [
+        "XP0111"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X32",
+      "ids": [
+        "XP0112"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X33",
+      "ids": [
+        "XP0113"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X34",
+      "ids": [
+        "XP0114"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X35",
+      "ids": [
+        "XP0115"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X36",
+      "ids": [
+        "XP0116"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X37",
+      "ids": [
+        "XP0117"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X38",
+      "ids": [
+        "XP0118"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X39",
+      "ids": [
+        "XP0119"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_1X40",
+      "ids": [
+        "XP0120"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X01",
+      "ids": [
+        "XP0121"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X02",
+      "ids": [
+        "XP0122"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X03",
+      "ids": [
+        "XP0123"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X04",
+      "ids": [
+        "XP0124"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X05",
+      "ids": [
+        "XP0125"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X06",
+      "ids": [
+        "XP0126"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X07",
+      "ids": [
+        "XP0127"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X08",
+      "ids": [
+        "XP0128"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X09",
+      "ids": [
+        "XP0129"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X10",
+      "ids": [
+        "XP0130"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X11",
+      "ids": [
+        "XP0131"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X12",
+      "ids": [
+        "XP0132"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X13",
+      "ids": [
+        "XP0133"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X14",
+      "ids": [
+        "XP0134"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X15",
+      "ids": [
+        "XP0135"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X16",
+      "ids": [
+        "XP0136"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X17",
+      "ids": [
+        "XP0137"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X18",
+      "ids": [
+        "XP0138"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X19",
+      "ids": [
+        "XP0139"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X20",
+      "ids": [
+        "XP0140"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X21",
+      "ids": [
+        "XP0141"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X22",
+      "ids": [
+        "XP0142"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X23",
+      "ids": [
+        "XP0143"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X24",
+      "ids": [
+        "XP0144"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X25",
+      "ids": [
+        "XP0145"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X26",
+      "ids": [
+        "XP0146"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X27",
+      "ids": [
+        "XP0147"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X28",
+      "ids": [
+        "XP0148"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X29",
+      "ids": [
+        "XP0149"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X30",
+      "ids": [
+        "XP0150"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X31",
+      "ids": [
+        "XP0151"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X32",
+      "ids": [
+        "XP0152"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X33",
+      "ids": [
+        "XP0153"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X34",
+      "ids": [
+        "XP0154"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X35",
+      "ids": [
+        "XP0155"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X36",
+      "ids": [
+        "XP0156"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X37",
+      "ids": [
+        "XP0157"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X38",
+      "ids": [
+        "XP0158"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X39",
+      "ids": [
+        "XP0159"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1022_2X40",
+      "ids": [
+        "XP0160"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X02",
+      "ids": [
+        "XS0003"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X03",
+      "ids": [
+        "XS0004"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X04",
+      "ids": [
+        "XS0005"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X05",
+      "ids": [
+        "XS0006"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X06",
+      "ids": [
+        "XS0007"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X07",
+      "ids": [
+        "XS0008"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X08",
+      "ids": [
+        "XS0009"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X09",
+      "ids": [
+        "XS0010"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X10",
+      "ids": [
+        "XS0011"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X11",
+      "ids": [
+        "XS0012"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X12",
+      "ids": [
+        "XS0013"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X13",
+      "ids": [
+        "XS0014"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X14",
+      "ids": [
+        "XS0015"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X15",
+      "ids": [
+        "XS0016"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X16",
+      "ids": [
+        "XS0017"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X17",
+      "ids": [
+        "XS0018"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X18",
+      "ids": [
+        "XS0019"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X19",
+      "ids": [
+        "XS0020"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X20",
+      "ids": [
+        "XS0021"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X21",
+      "ids": [
+        "XS0022"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X22",
+      "ids": [
+        "XS0023"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X23",
+      "ids": [
+        "XS0024"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X24",
+      "ids": [
+        "XS0025"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X25",
+      "ids": [
+        "XS0026"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X26",
+      "ids": [
+        "XS0027"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X27",
+      "ids": [
+        "XS0028"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X28",
+      "ids": [
+        "XS0029"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X29",
+      "ids": [
+        "XS0030"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X30",
+      "ids": [
+        "XS0031"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X31",
+      "ids": [
+        "XS0032"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X32",
+      "ids": [
+        "XS0033"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X33",
+      "ids": [
+        "XS0034"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X34",
+      "ids": [
+        "XS0035"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X35",
+      "ids": [
+        "XS0036"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X36",
+      "ids": [
+        "XS0037"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X37",
+      "ids": [
+        "XS0038"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X38",
+      "ids": [
+        "XS0039"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X39",
+      "ids": [
+        "XS0040"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_1X40",
+      "ids": [
+        "XS0041"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X02",
+      "ids": [
+        "XS0042"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X03",
+      "ids": [
+        "XS0043"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X04",
+      "ids": [
+        "XS0044"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X05",
+      "ids": [
+        "XS0045"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X06",
+      "ids": [
+        "XS0046"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X07",
+      "ids": [
+        "XS0047"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X08",
+      "ids": [
+        "XS0048"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X09",
+      "ids": [
+        "XS0049"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X10",
+      "ids": [
+        "XS0050"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X11",
+      "ids": [
+        "XS0051"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X12",
+      "ids": [
+        "XS0052"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X13",
+      "ids": [
+        "XS0053"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X14",
+      "ids": [
+        "XS0054"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X15",
+      "ids": [
+        "XS0055"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X16",
+      "ids": [
+        "XS0056"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X17",
+      "ids": [
+        "XS0057"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X18",
+      "ids": [
+        "XS0058"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X19",
+      "ids": [
+        "XS0059"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X20",
+      "ids": [
+        "XS0060"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X21",
+      "ids": [
+        "XS0061"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X22",
+      "ids": [
+        "XS0062"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X23",
+      "ids": [
+        "XS0063"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X24",
+      "ids": [
+        "XS0064"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X25",
+      "ids": [
+        "XS0065"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X26",
+      "ids": [
+        "XS0066"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X27",
+      "ids": [
+        "XS0067"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X28",
+      "ids": [
+        "XS0068"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X29",
+      "ids": [
+        "XS0069"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X30",
+      "ids": [
+        "XS0070"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X31",
+      "ids": [
+        "XS0071"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X32",
+      "ids": [
+        "XS0072"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X33",
+      "ids": [
+        "XS0073"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X34",
+      "ids": [
+        "XS0074"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X35",
+      "ids": [
+        "XS0075"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X36",
+      "ids": [
+        "XS0076"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X37",
+      "ids": [
+        "XS0077"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X38",
+      "ids": [
+        "XS0078"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X39",
+      "ids": [
+        "XS0079"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1023_2X40",
+      "ids": [
+        "XS0080"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib",
+      "name": "CONNFLY_DS1037_01_09F",
+      "ids": [
+        "XS0002"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4085-GF-A_GCT",
+      "ids": [
+        "XS0102"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4105-GF-A_GCT",
+      "ids": [
+        "XS0103"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4106-GF-A_GCT",
+      "ids": [
+        "XS0104"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4110-GF-A_GCT",
+      "ids": [
+        "XS0001"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4120-03-C_GCT",
+      "ids": [
+        "XS0105"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4145-03-0170-C_GCT",
+      "ids": [
+        "XS0106"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4205-GF-A_GCT",
+      "ids": [
+        "XS0107"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4210-GF-A_GCT",
+      "ids": [
+        "XS0108"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4215-03-A_GCT",
+      "ids": [
+        "XS0109"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4216-03-A_GCT",
+      "ids": [
+        "XS0110"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4220-03-0880-C_GCT",
+      "ids": [
+        "XS0111"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4235-03-C_GCT",
+      "ids": [
+        "XS0112"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4500-03-1-A_GCT",
+      "ids": [
+        "XS0113"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4505-03-0-A_GCT",
+      "ids": [
+        "XS0114"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4510-03-1-A_GCT",
+      "ids": [
+        "XS0115"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4520-03-1-A_GCT",
+      "ids": [
+        "XS0116"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4720-03-A_GCT",
+      "ids": [
+        "XS0117"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4730-GF-A_GCT",
+      "ids": [
+        "XS0118"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4800-03-A_GCT",
+      "ids": [
+        "XS0119"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+      "name": "USB4920-00-A_GCT",
+      "ids": [
+        "XS0120"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B10B-PH-K",
+      "ids": [
+        "XP0161"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B10B-PH-SM4-TB",
+      "ids": [
+        "XP0162"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B11B-PH-K",
+      "ids": [
+        "XP0163"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B11B-PH-SM4-TB",
+      "ids": [
+        "XP0164"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B12B-PH-K",
+      "ids": [
+        "XP0165"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B12B-PH-SM4-TB",
+      "ids": [
+        "XP0166"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B13B-PH-K",
+      "ids": [
+        "XP0167"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B13B-PH-SM4-TB",
+      "ids": [
+        "XP0168"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B14B-PH-K",
+      "ids": [
+        "XP0169"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B14B-PH-SM4-TB",
+      "ids": [
+        "XP0170"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B15B-PH-K",
+      "ids": [
+        "XP0171"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B15B-PH-SM4-TB",
+      "ids": [
+        "XP0172"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B16B-PH-K",
+      "ids": [
+        "XP0173"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B16B-PH-SM4-TB",
+      "ids": [
+        "XP0174"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B2B-PH-K",
+      "ids": [
+        "XP0175"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B2B-PH-SM4-TB",
+      "ids": [
+        "XP0176"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B3B-PH-K",
+      "ids": [
+        "XP0177"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B3B-PH-SM4-TB",
+      "ids": [
+        "XP0178"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B4B-PH-K",
+      "ids": [
+        "XP0179"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B4B-PH-SM4-TB",
+      "ids": [
+        "XP0180"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B5B-PH-K",
+      "ids": [
+        "XP0181"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B5B-PH-SM4-TB",
+      "ids": [
+        "XP0182"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B6B-PH-K",
+      "ids": [
+        "XP0183"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B6B-PH-SM4-TB",
+      "ids": [
+        "XP0184"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B7B-PH-K",
+      "ids": [
+        "XP0185"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B7B-PH-SM4-TB",
+      "ids": [
+        "XP0186"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B8B-PH-K",
+      "ids": [
+        "XP0187"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B8B-PH-SM4-TB",
+      "ids": [
+        "XP0188"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B9B-PH-K",
+      "ids": [
+        "XP0189"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_B9B-PH-SM4-TB",
+      "ids": [
+        "XP0190"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S10B-PH-K",
+      "ids": [
+        "XP0191"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S10B-PH-SM4-TB",
+      "ids": [
+        "XP0192"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S11B-PH-K",
+      "ids": [
+        "XP0193"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S11B-PH-SM4-TB",
+      "ids": [
+        "XP0194"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S12B-PH-K",
+      "ids": [
+        "XP0195"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S12B-PH-SM4-TB",
+      "ids": [
+        "XP0196"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S13B-PH-K",
+      "ids": [
+        "XP0197"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S13B-PH-SM4-TB",
+      "ids": [
+        "XP0198"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S14B-PH-K",
+      "ids": [
+        "XP0199"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S14B-PH-SM4-TB",
+      "ids": [
+        "XP0200"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S15B-PH-K",
+      "ids": [
+        "XP0201"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S15B-PH-SM4-TB",
+      "ids": [
+        "XP0202"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S16B-PH-K",
+      "ids": [
+        "XP0203"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S2B-PH-K",
+      "ids": [
+        "XP0204"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S2B-PH-SM4-TB",
+      "ids": [
+        "XP0205"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S3B-PH-K",
+      "ids": [
+        "XP0206"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S3B-PH-SM4-TB",
+      "ids": [
+        "XP0207"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S4B-PH-K",
+      "ids": [
+        "XP0208"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S4B-PH-SM4-TB",
+      "ids": [
+        "XP0209"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S5B-PH-K",
+      "ids": [
+        "XP0210"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S5B-PH-SM4-TB",
+      "ids": [
+        "XP0211"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S6B-PH-K",
+      "ids": [
+        "XP0212"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S6B-PH-SM4-TB",
+      "ids": [
+        "XP0213"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S7B-PH-K",
+      "ids": [
+        "XP0214"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S7B-PH-SM4-TB",
+      "ids": [
+        "XP0215"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S8B-PH-K",
+      "ids": [
+        "XP0216"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S8B-PH-SM4-TB",
+      "ids": [
+        "XP0217"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S9B-PH-K",
+      "ids": [
+        "XP0218"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_PH_S9B-PH-SM4-TB",
+      "ids": [
+        "XP0219"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B10B-XH-A",
+      "ids": [
+        "XP0220"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B10B-XH-AM",
+      "ids": [
+        "XP0221"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B11B-XH-A",
+      "ids": [
+        "XP0222"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B12B-XH-A",
+      "ids": [
+        "XP0223"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B12B-XH-AM",
+      "ids": [
+        "XP0224"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B13B-XH-A",
+      "ids": [
+        "XP0225"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B14B-XH-A",
+      "ids": [
+        "XP0226"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B15B-XH-A",
+      "ids": [
+        "XP0227"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B16B-XH-A",
+      "ids": [
+        "XP0228"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B1B-XH-AM",
+      "ids": [
+        "XP0229"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B20B-XH-A",
+      "ids": [
+        "XP0230"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B2B-XH-A",
+      "ids": [
+        "XP0231"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B2B-XH-AM",
+      "ids": [
+        "XP0232"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B3B-XH-A",
+      "ids": [
+        "XP0233"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B3B-XH-AM",
+      "ids": [
+        "XP0234"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B4B-XH-A",
+      "ids": [
+        "XP0235"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B4B-XH-AM",
+      "ids": [
+        "XP0236"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B5B-XH-A",
+      "ids": [
+        "XP0237"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B5B-XH-AM",
+      "ids": [
+        "XP0238"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B6B-XH-A",
+      "ids": [
+        "XP0239"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B6B-XH-AM",
+      "ids": [
+        "XP0240"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B7B-XH-A",
+      "ids": [
+        "XP0241"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B7B-XH-AM",
+      "ids": [
+        "XP0242"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B8B-XH-A",
+      "ids": [
+        "XP0243"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B8B-XH-AM",
+      "ids": [
+        "XP0244"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B9B-XH-A",
+      "ids": [
+        "XP0245"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_B9B-XH-AM",
+      "ids": [
+        "XP0246"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S10B-XH-A",
+      "ids": [
+        "XP0248"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S10B-XH-A-1",
+      "ids": [
+        "XP0247"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S11B-XH-A",
+      "ids": [
+        "XP0250"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S11B-XH-A-1",
+      "ids": [
+        "XP0249"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S12B-XH-A",
+      "ids": [
+        "XP0252"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S12B-XH-A-1",
+      "ids": [
+        "XP0251"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S13B-XH-A",
+      "ids": [
+        "XP0254"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S13B-XH-A-1",
+      "ids": [
+        "XP0253"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S14B-XH-A",
+      "ids": [
+        "XP0256"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S14B-XH-A-1",
+      "ids": [
+        "XP0255"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S15B-XH-A",
+      "ids": [
+        "XP0258"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S15B-XH-A-1",
+      "ids": [
+        "XP0257"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S16B-XH-A",
+      "ids": [
+        "XP0259"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S2B-XH-A",
+      "ids": [
+        "XP0261"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S2B-XH-A-1",
+      "ids": [
+        "XP0260"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S3B-XH-A",
+      "ids": [
+        "XP0263"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S3B-XH-A-1",
+      "ids": [
+        "XP0262"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S3B-XH-SM4-TB",
+      "ids": [
+        "XP0264"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S4B-XH-A",
+      "ids": [
+        "XP0266"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S4B-XH-A-1",
+      "ids": [
+        "XP0265"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S4B-XH-SM4-TB",
+      "ids": [
+        "XP0267"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S5B-XH-A",
+      "ids": [
+        "XP0269"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S5B-XH-A-1",
+      "ids": [
+        "XP0268"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S6B-XH-A",
+      "ids": [
+        "XP0271"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S6B-XH-A-1",
+      "ids": [
+        "XP0270"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S6B-XH-SM4-TB",
+      "ids": [
+        "XP0272"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S7B-XH-A",
+      "ids": [
+        "XP0274"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S7B-XH-A-1",
+      "ids": [
+        "XP0273"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S8B-XH-A",
+      "ids": [
+        "XP0276"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S8B-XH-A-1",
+      "ids": [
+        "XP0275"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S9B-XH-A",
+      "ids": [
+        "XP0278"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Connectors_JST.PcbLib",
+      "name": "JST_XH_S9B-XH-A-1",
+      "ids": [
+        "XP0277"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "CP2102N-A02-GQFN24_DS15",
+      "ids": [
+        "U0002"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "DBV0005A",
+      "ids": [
+        "U0007"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "RW-16",
+      "ids": [
+        "U0008"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "SOT353-1",
+      "ids": [
+        "U0006"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "SSOP-20_5.3x7.2_0.65",
+      "ids": [
+        "U0009"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "ST_SOT-89",
+      "ids": [
+        "U0022",
+        "U0023",
+        "U0024",
+        "U0038",
+        "U0039",
+        "U0040",
+        "U0041",
+        "U0042",
+        "U0043"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "ST_SOT23-5L",
+      "ids": [
+        "U0012",
+        "U0013",
+        "U0014",
+        "U0015",
+        "U0016",
+        "U0017",
+        "U0018",
+        "U0019",
+        "U0020",
+        "U0021",
+        "U0025",
+        "U0026",
+        "U0027",
+        "U0028",
+        "U0029",
+        "U0030",
+        "U0031",
+        "U0032",
+        "U0033",
+        "U0034",
+        "U0035",
+        "U0036",
+        "U0037"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "ST_SOT23-6L",
+      "ids": [
+        "U0003"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_IC.PcbLib",
+      "name": "TI_DFM0020A",
+      "ids": [
+        "U0004"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Inductors.PcbLib",
+      "name": "Murata_BLM21PG_2012_Reflow",
+      "ids": [
+        "L0013",
+        "L0014",
+        "L0015",
+        "L0016",
+        "L0017",
+        "L0018",
+        "L0019",
+        "L0020",
+        "L0021",
+        "L0022",
+        "L0023",
+        "L0024",
+        "L0025",
+        "L0026",
+        "L0027",
+        "L0028",
+        "L0029",
+        "L0030",
+        "L0031",
+        "L0032",
+        "L0033",
+        "L0034",
+        "L0035",
+        "L0036",
+        "L0037",
+        "L0038",
+        "L0039",
+        "L0040",
+        "L0041",
+        "L0042",
+        "L0043",
+        "L0044",
+        "L0045",
+        "L0046",
+        "L0047",
+        "L0048",
+        "L0049",
+        "L0050",
+        "L0051",
+        "L0052",
+        "L0053",
+        "L0054",
+        "L0055",
+        "L0056",
+        "L0057",
+        "L0058",
+        "L0059",
+        "L0060",
+        "L0061",
+        "L0062",
+        "L0063",
+        "L0064",
+        "L0065",
+        "L0066",
+        "L0067",
+        "L0068",
+        "L0069",
+        "L0070",
+        "L0071",
+        "L0072",
+        "L0073",
+        "L0074",
+        "L0075",
+        "L0076",
+        "L0077",
+        "L0078"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Inductors.PcbLib",
+      "name": "TDK_MPZ2012S_2012",
+      "ids": [
+        "L0001",
+        "L0002",
+        "L0003",
+        "L0004",
+        "L0005",
+        "L0006",
+        "L0007",
+        "L0008",
+        "L0009",
+        "L0010",
+        "L0011",
+        "L0012"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Inductors.PcbLib",
+      "name": "TDK_VLS3012HBX_3030",
+      "ids": [
+        "L0079",
+        "L0080",
+        "L0081",
+        "L0082",
+        "L0083",
+        "L0084",
+        "L0085",
+        "L0086",
+        "L0087",
+        "L0088",
+        "L0089",
+        "L0090"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_LED.PcbLib",
+      "name": "LED_OA1608_075_080_1C2A",
+      "ids": [
+        "HL0002",
+        "HL0007"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_LED.PcbLib",
+      "name": "LED_OA1608_080_080_1C2A",
+      "ids": [
+        "HL0001",
+        "HL0003",
+        "HL0004"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_LED.PcbLib",
+      "name": "LED_OA2013_080_090_1C2A",
+      "ids": [
+        "HL0009",
+        "HL0014"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_LED.PcbLib",
+      "name": "LED_OA2013_BF_095_140_1C2A",
+      "ids": [
+        "HL0008",
+        "HL0011"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_LED.PcbLib",
+      "name": "LED_OA2013_MGE_080_090_1C2A",
+      "ids": [
+        "HL0010"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_LED.PcbLib",
+      "name": "LED_OA2106_100_150_1C2A",
+      "ids": [
+        "HL0015",
+        "HL0016",
+        "HL0017"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Modules.PcbLib",
+      "name": "MORNSUN_F05_XT-1WR3",
+      "ids": [
+        "U0011"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_NetTie.PcbLib",
+      "name": "NetTie_2_Top_1x0.5mm",
+      "ids": [
+        "NT0001"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Shunts.PcbLib",
+      "name": "WSK2512_KELVIN_HIGH",
+      "ids": [
+        "R0592",
+        "R0593",
+        "R0594",
+        "R0595",
+        "R0596",
+        "R0597",
+        "R0598",
+        "R0599"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_Shunts.PcbLib",
+      "name": "WSK2512_KELVIN_LOW",
+      "ids": [
+        "R0590",
+        "R0591"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_TestPoints.PcbLib",
+      "name": "TestPoint_Pad_D1.0mm",
+      "ids": [
+        "TP0001"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_TestPoints.PcbLib",
+      "name": "TestPoint_Pad_D1.5mm",
+      "ids": [
+        "TP0002"
+      ]
+    },
+    {
+      "lib": "Footprints/MY_LIB_TestPoints.PcbLib",
+      "name": "TestPoint_Pad_D2.0mm",
+      "ids": [
+        "TP0003"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "CAPC1608X90N",
+      "ids": [
+        "C0142",
+        "C0143",
+        "C0144",
+        "C0145",
+        "C0146",
+        "C0147",
+        "C0148",
+        "C0149",
+        "C0150",
+        "C0151",
+        "C0152",
+        "C0153",
+        "C0154",
+        "C0155",
+        "C0156",
+        "C0157",
+        "C0158",
+        "C0159",
+        "C0160",
+        "C0161",
+        "C0162",
+        "C0163",
+        "C0164",
+        "C0165",
+        "C0166",
+        "C0167",
+        "C0168",
+        "C0169",
+        "C0170",
+        "C0171",
+        "C0172",
+        "C0173",
+        "C0174",
+        "C0175",
+        "C0176",
+        "C0177",
+        "C0178",
+        "C0179",
+        "C0180",
+        "C0181",
+        "C0182",
+        "C0183",
+        "C0184",
+        "C0185",
+        "C0186",
+        "C0187",
+        "C0188",
+        "C0189",
+        "C0190",
+        "C0191",
+        "C0192",
+        "C0193",
+        "C0194",
+        "C0195",
+        "C0196",
+        "C0197",
+        "C0198",
+        "C0199",
+        "C0200",
+        "C0201",
+        "C0202",
+        "C0203",
+        "C0204",
+        "C0205",
+        "C0206",
+        "C0207",
+        "C0208",
+        "C0209",
+        "C0210",
+        "C0211",
+        "C0212",
+        "C0213",
+        "C0214",
+        "C0215",
+        "C0216",
+        "C0217",
+        "C0218",
+        "C0219",
+        "C0220",
+        "C0221",
+        "C0222",
+        "C0223",
+        "C0224",
+        "C0225",
+        "C0226",
+        "C0227",
+        "C0228",
+        "C0229",
+        "C0230",
+        "C0231",
+        "C0232",
+        "C0233",
+        "C0234",
+        "C0235",
+        "C0236",
+        "C0237",
+        "C0238",
+        "C0239",
+        "C0240",
+        "C0241",
+        "C0242",
+        "C0243",
+        "C0244",
+        "C0245",
+        "C0246",
+        "C0247",
+        "C0248",
+        "C0249",
+        "C0250",
+        "C0251",
+        "C0252",
+        "C0253",
+        "C0254",
+        "C0255",
+        "C0256",
+        "C0257",
+        "C0258",
+        "C0259",
+        "C0260",
+        "C0261",
+        "C0262",
+        "C0263",
+        "C0264",
+        "C0265",
+        "C0266",
+        "C0267",
+        "C0268",
+        "C0269",
+        "C0270",
+        "C0271",
+        "C0272",
+        "C0273",
+        "C0274",
+        "C0275",
+        "C0276",
+        "C0277",
+        "C0278",
+        "C0279",
+        "C0280",
+        "C0281",
+        "C0282",
+        "C0283",
+        "C0284",
+        "C0285",
+        "C0286",
+        "C0287",
+        "C0288",
+        "C0289",
+        "C0290",
+        "C0291",
+        "C0292",
+        "C0293",
+        "C0294",
+        "C0295",
+        "C0296",
+        "C0297",
+        "C0298",
+        "C0299",
+        "C0300",
+        "C0301",
+        "C0302",
+        "C0303",
+        "C0304",
+        "C0305",
+        "C0306",
+        "C0307",
+        "C0308",
+        "C0309",
+        "C0310",
+        "C0311",
+        "C0312",
+        "C0313",
+        "C0314",
+        "C0315",
+        "C0316",
+        "C0317",
+        "C0318",
+        "C0319",
+        "C0320",
+        "C0321",
+        "C0322",
+        "C0323",
+        "C0324",
+        "C0325",
+        "C0326",
+        "C0327",
+        "C0328",
+        "C0329",
+        "C0330",
+        "C0331",
+        "C0332",
+        "C0333",
+        "C0334",
+        "C0335",
+        "C0336",
+        "C0337",
+        "C0338",
+        "C0339",
+        "C0340",
+        "C0341",
+        "C0342",
+        "C0343",
+        "C0344",
+        "C0345",
+        "C0346",
+        "C0347",
+        "C0348",
+        "C0349",
+        "C0350",
+        "C0351",
+        "C0352",
+        "C0353",
+        "C0354",
+        "C0355",
+        "C0356",
+        "C0357",
+        "C0358",
+        "C0359",
+        "C0360",
+        "C0361",
+        "C0362",
+        "C0363",
+        "C0364",
+        "C0365",
+        "C0366",
+        "C0367",
+        "C0368",
+        "C0369",
+        "C0370",
+        "C0371",
+        "C0372",
+        "C0373",
+        "C0374",
+        "C0375",
+        "C0376",
+        "C0377",
+        "C0378",
+        "C0379",
+        "C0380",
+        "C0381",
+        "C0382",
+        "C0383",
+        "C0384",
+        "C0385",
+        "C0386",
+        "C0387",
+        "C0388",
+        "C0389",
+        "C0390",
+        "C0391",
+        "C0392",
+        "C0393",
+        "C0394",
+        "C0395",
+        "C0396",
+        "C0397",
+        "C0398",
+        "C0399",
+        "C0400",
+        "C0401",
+        "C0402",
+        "C0403",
+        "C0404",
+        "C0405",
+        "C0406",
+        "C0407",
+        "C0408",
+        "C0409",
+        "C0410",
+        "C0411",
+        "C0412",
+        "C0413",
+        "C0414",
+        "C0415",
+        "C0416",
+        "C0417",
+        "C0418",
+        "C0419",
+        "C0420",
+        "C0421",
+        "C0422",
+        "C0423",
+        "C0424",
+        "C0425",
+        "C0426",
+        "C0427",
+        "C0428",
+        "C0429",
+        "C0430",
+        "C0431",
+        "C0432",
+        "C0433",
+        "C0434",
+        "C0435",
+        "C0436",
+        "C0437",
+        "C0438",
+        "C0439",
+        "C0440",
+        "C0441",
+        "C0442",
+        "C0443",
+        "C0444",
+        "C0445",
+        "C0446"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "CAPC2012X135N",
+      "ids": [
+        "C0003",
+        "C0004",
+        "C0005",
+        "C0006",
+        "C0007",
+        "C0008",
+        "C0009",
+        "C0010",
+        "C0011",
+        "C0012",
+        "C0013",
+        "C0014",
+        "C0015",
+        "C0016",
+        "C0017",
+        "C0018",
+        "C0019",
+        "C0020",
+        "C0021",
+        "C0022",
+        "C0023",
+        "C0024",
+        "C0025",
+        "C0026",
+        "C0027",
+        "C0028",
+        "C0029",
+        "C0030",
+        "C0031",
+        "C0032",
+        "C0033",
+        "C0034",
+        "C0035",
+        "C0036",
+        "C0037",
+        "C0038",
+        "C0039",
+        "C0040",
+        "C0041",
+        "C0042",
+        "C0043",
+        "C0044",
+        "C0045",
+        "C0046",
+        "C0047",
+        "C0048",
+        "C0049",
+        "C0050",
+        "C0051",
+        "C0052",
+        "C0053",
+        "C0054",
+        "C0055",
+        "C0056",
+        "C0057",
+        "C0058",
+        "C0059",
+        "C0060",
+        "C0061",
+        "C0062",
+        "C0063",
+        "C0064",
+        "C0065",
+        "C0066",
+        "C0067",
+        "C0068",
+        "C0069",
+        "C0070",
+        "C0071",
+        "C0072",
+        "C0073",
+        "C0074",
+        "C0075",
+        "C0076",
+        "C0077",
+        "C0078",
+        "C0079",
+        "C0080",
+        "C0081",
+        "C0082",
+        "C0083",
+        "C0084",
+        "C0085",
+        "C0086",
+        "C0087",
+        "C0088",
+        "C0089",
+        "C0090",
+        "C0091",
+        "C0092",
+        "C0093",
+        "C0094",
+        "C0095",
+        "C0096",
+        "C0097",
+        "C0098",
+        "C0099",
+        "C0100",
+        "C0101",
+        "C0102",
+        "C0103",
+        "C0104",
+        "C0105",
+        "C0106",
+        "C0107",
+        "C0108",
+        "C0109",
+        "C0110",
+        "C0111",
+        "C0112",
+        "C0113",
+        "C0114",
+        "C0115",
+        "C0116",
+        "C0117",
+        "C0118",
+        "C0119",
+        "C0120",
+        "C0121",
+        "C0122",
+        "C0123",
+        "C0124",
+        "C0125",
+        "C0126",
+        "C0127",
+        "C0128",
+        "C0129",
+        "C0130",
+        "C0131",
+        "C0132",
+        "C0133",
+        "C0134",
+        "C0135",
+        "C0136",
+        "C0137",
+        "C0138",
+        "C0139",
+        "C0140",
+        "C0141",
+        "C0447",
+        "C0448",
+        "C0449",
+        "C0450",
+        "C0451",
+        "C0452",
+        "C0453",
+        "C0454",
+        "C0455",
+        "C0456",
+        "C0457",
+        "C0458",
+        "C0459",
+        "C0460",
+        "C0461",
+        "C0462",
+        "C0463",
+        "C0464",
+        "C0465",
+        "C0466",
+        "C0467",
+        "C0468",
+        "C0469",
+        "C0470",
+        "C0471",
+        "C0472",
+        "C0473",
+        "C0474",
+        "C0475",
+        "C0476",
+        "C0477",
+        "C0478",
+        "C0479",
+        "C0480",
+        "C0481",
+        "C0482",
+        "C0483",
+        "C0484",
+        "C0485",
+        "C0486",
+        "C0487",
+        "C0488",
+        "C0489",
+        "C0490",
+        "C0491",
+        "C0492",
+        "C0493",
+        "C0494",
+        "C0495",
+        "C0496",
+        "C0497",
+        "C0498",
+        "C0499",
+        "C0500",
+        "C0501",
+        "C0502",
+        "C0503",
+        "C0504",
+        "C0505",
+        "C0506",
+        "C0507",
+        "C0508",
+        "C0509",
+        "C0510",
+        "C0511",
+        "C0512",
+        "C0513",
+        "C0514",
+        "C0515",
+        "C0516",
+        "C0517",
+        "C0518",
+        "C0519",
+        "C0520",
+        "C0521",
+        "C0522",
+        "C0523",
+        "C0524",
+        "C0525",
+        "C0526",
+        "C0527",
+        "C0528",
+        "C0529",
+        "C0530",
+        "C0531",
+        "C0532",
+        "C0533",
+        "C0534",
+        "C0535",
+        "C0536",
+        "C0537",
+        "C0538",
+        "C0539",
+        "C0540",
+        "C0541",
+        "C0542",
+        "C0543",
+        "C0544",
+        "C0545",
+        "C0546",
+        "C0547",
+        "C0548",
+        "C0549",
+        "C0550",
+        "C0551",
+        "C0552",
+        "C0553",
+        "C0554",
+        "C0555",
+        "C0556",
+        "C0557",
+        "C0558",
+        "C0559",
+        "C0560",
+        "C0561",
+        "C0562",
+        "C0563",
+        "C0564",
+        "C0565",
+        "C0566",
+        "C0567",
+        "C0568",
+        "C0569",
+        "C0570",
+        "C0571",
+        "C0572",
+        "C0573",
+        "C0574",
+        "C0575",
+        "C0576",
+        "C0577",
+        "C0578",
+        "C0579",
+        "C0580"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "CRYSTAL_YSX321SL",
+      "ids": [
+        "ZQ0001",
+        "ZQ0002",
+        "ZQ0003",
+        "ZQ0004",
+        "ZQ0005",
+        "ZQ0006",
+        "ZQ0007",
+        "ZQ0008",
+        "ZQ0009",
+        "ZQ0010",
+        "ZQ0011",
+        "ZQ0012",
+        "ZQ0013",
+        "ZQ0014",
+        "ZQ0015",
+        "ZQ0016",
+        "ZQ0017",
+        "ZQ0018",
+        "ZQ0019",
+        "ZQ0020",
+        "ZQ0021",
+        "ZQ0022",
+        "ZQ0023",
+        "ZQ0024",
+        "ZQ0025"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "INFINEON_MICRO3",
+      "ids": [
+        "VT0005",
+        "VT0006",
+        "VT0007",
+        "VT0009"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "INFINEON_SOT23",
+      "ids": [
+        "VT0001",
+        "VT0002",
+        "VT0004",
+        "VT0008"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "INFINEON_SOT23_BSS84P",
+      "ids": [
+        "VT0003"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "LQFP-48_ST_5B",
+      "ids": [
+        "U0010"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "NEXPERIA_SOD123",
+      "ids": [
+        "VD0055",
+        "VD0056",
+        "VD0057",
+        "VD0058",
+        "VD0059",
+        "VD0060",
+        "VD0061",
+        "VD0062",
+        "VD0063",
+        "VD0064",
+        "VD0065",
+        "VD0066",
+        "VD0067",
+        "VD0068",
+        "VD0069",
+        "VD0070",
+        "VD0071",
+        "VD0072",
+        "VD0073",
+        "VD0074",
+        "VD0075",
+        "VD0076",
+        "VD0077",
+        "VD0078",
+        "VD0079",
+        "VD0080",
+        "VD0081",
+        "VD0082",
+        "VD0083",
+        "VD0084",
+        "VD0085",
+        "VD0086",
+        "VD0087",
+        "VD0088",
+        "VD0089",
+        "VD0090",
+        "VD0091",
+        "VD0092",
+        "VD0093",
+        "VD0094",
+        "VD0095",
+        "VD0096",
+        "VD0097",
+        "VD0098",
+        "VD0099",
+        "VD0100",
+        "VD0101",
+        "VD0102",
+        "VD0103",
+        "VD0104",
+        "VD0105",
+        "VD0106",
+        "VD0107",
+        "VD0108",
+        "VD0109",
+        "VD0110",
+        "VD0111",
+        "VD0112",
+        "VD0113",
+        "VD0114",
+        "VD0115",
+        "VD0116",
+        "VD0117",
+        "VD0118",
+        "VD0119",
+        "VD0120",
+        "VD0121",
+        "VD0122",
+        "VD0123",
+        "VD0124",
+        "VD0125",
+        "VD0126",
+        "VD0127",
+        "VD0128"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "NEXPERIA_SOT23",
+      "ids": [
+        "VD0003",
+        "VD0004",
+        "VD0005",
+        "VD0024",
+        "VD0025",
+        "VD0026",
+        "VD0027",
+        "VD0129",
+        "VD0130",
+        "VD0131",
+        "VD0132",
+        "VD0133",
+        "VD0134",
+        "VD0135",
+        "VD0136",
+        "VD0137",
+        "VD0138",
+        "VD0139",
+        "VD0140",
+        "VD0141",
+        "VD0142",
+        "VD0143",
+        "VD0144",
+        "VD0145",
+        "VD0146",
+        "VD0147",
+        "VD0148",
+        "VD0149",
+        "VD0150",
+        "VD0151",
+        "VD0152",
+        "VD0153",
+        "VD0154",
+        "VD0155",
+        "VD0156",
+        "VD0157",
+        "VD0158",
+        "VD0159",
+        "VD0160",
+        "VD0161",
+        "VD0162",
+        "VD0163",
+        "VD0164",
+        "VD0165",
+        "VD0166",
+        "VD0167",
+        "VD0168",
+        "VD0169",
+        "VD0170",
+        "VD0171",
+        "VD0172",
+        "VD0173",
+        "VD0174",
+        "VD0175",
+        "VD0176",
+        "VD0177",
+        "VD0178",
+        "VD0179",
+        "VD0180",
+        "VD0181",
+        "VD0182",
+        "VD0183",
+        "VD0184",
+        "VD0185",
+        "VD0186",
+        "VD0187",
+        "VD0188",
+        "VD0189",
+        "VD0190",
+        "VD0191",
+        "VD0192",
+        "VD0193",
+        "VD0194",
+        "VD0195",
+        "VD0196",
+        "VD0197",
+        "VD0198",
+        "VD0199",
+        "VD0200",
+        "VD0201",
+        "VD0202",
+        "VD0203",
+        "VD0204",
+        "VD0205",
+        "VD0206",
+        "VD0207",
+        "VD0208",
+        "VD0209",
+        "VD0210",
+        "VD0211",
+        "VD0212",
+        "VD0213",
+        "VD0214",
+        "VD0215",
+        "VD0216",
+        "VD0217",
+        "VD0218",
+        "VD0219",
+        "VD0220",
+        "VD0221",
+        "VD0222",
+        "VD0223",
+        "VD0224",
+        "VD0225",
+        "VD0226",
+        "VD0227",
+        "VD0228",
+        "VD0229",
+        "VD0230",
+        "VD0231",
+        "VD0232",
+        "VD0233",
+        "VD0234",
+        "VD0235"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "SMA_Diotec",
+      "ids": [
+        "VD0006",
+        "VD0007",
+        "VD0008",
+        "VD0009",
+        "VD0010",
+        "VD0011",
+        "VD0012",
+        "VD0013",
+        "VD0014",
+        "VD0015",
+        "VD0016",
+        "VD0017",
+        "VD0018",
+        "VD0019",
+        "VD0020",
+        "VD0021",
+        "VD0022",
+        "VD0023"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "SMA_Yangjie",
+      "ids": [
+        "VD0028",
+        "VD0029",
+        "VD0030",
+        "VD0031",
+        "VD0032",
+        "VD0033",
+        "VD0034",
+        "VD0035",
+        "VD0036",
+        "VD0037",
+        "VD0038",
+        "VD0039",
+        "VD0040",
+        "VD0041",
+        "VD0042",
+        "VD0043",
+        "VD0044",
+        "VD0045",
+        "VD0046",
+        "VD0047",
+        "VD0048",
+        "VD0049",
+        "VD0050",
+        "VD0051",
+        "VD0052",
+        "VD0053",
+        "VD0054"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "VISHAY_SOD123",
+      "ids": [
+        "VD0001"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "VISHAY_SOD323",
+      "ids": [
+        "VD0002"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "YAGEO_RC0603",
+      "ids": [
+        "R0009",
+        "R0010",
+        "R0011",
+        "R0012",
+        "R0013",
+        "R0014",
+        "R0015",
+        "R0016",
+        "R0017",
+        "R0018",
+        "R0019",
+        "R0020",
+        "R0021",
+        "R0022",
+        "R0023",
+        "R0024",
+        "R0025",
+        "R0026",
+        "R0027",
+        "R0028",
+        "R0029",
+        "R0030",
+        "R0031",
+        "R0032",
+        "R0033",
+        "R0034",
+        "R0035",
+        "R0036",
+        "R0037",
+        "R0038",
+        "R0039",
+        "R0040",
+        "R0041",
+        "R0042",
+        "R0043",
+        "R0044",
+        "R0045",
+        "R0046",
+        "R0047",
+        "R0048",
+        "R0049",
+        "R0050",
+        "R0051",
+        "R0052",
+        "R0053",
+        "R0054",
+        "R0055",
+        "R0056",
+        "R0057",
+        "R0058",
+        "R0059",
+        "R0060",
+        "R0061",
+        "R0062",
+        "R0063",
+        "R0064",
+        "R0065",
+        "R0066",
+        "R0067",
+        "R0068",
+        "R0069",
+        "R0070",
+        "R0071",
+        "R0072",
+        "R0073",
+        "R0074",
+        "R0075",
+        "R0076",
+        "R0077",
+        "R0078",
+        "R0079",
+        "R0080",
+        "R0081",
+        "R0082",
+        "R0083",
+        "R0084",
+        "R0085",
+        "R0086",
+        "R0087",
+        "R0088",
+        "R0089",
+        "R0090",
+        "R0091",
+        "R0092",
+        "R0093",
+        "R0094",
+        "R0095",
+        "R0096",
+        "R0097",
+        "R0098",
+        "R0099",
+        "R0100",
+        "R0101",
+        "R0102",
+        "R0103",
+        "R0104",
+        "R0105",
+        "R0106",
+        "R0107",
+        "R0108",
+        "R0109",
+        "R0110",
+        "R0111",
+        "R0112",
+        "R0113",
+        "R0114",
+        "R0115",
+        "R0116",
+        "R0117",
+        "R0118",
+        "R0119",
+        "R0120",
+        "R0121",
+        "R0122",
+        "R0123",
+        "R0124",
+        "R0125",
+        "R0126",
+        "R0127",
+        "R0128",
+        "R0129",
+        "R0130",
+        "R0131",
+        "R0132",
+        "R0133",
+        "R0134",
+        "R0135",
+        "R0136",
+        "R0137",
+        "R0138",
+        "R0139",
+        "R0140",
+        "R0141",
+        "R0142",
+        "R0143",
+        "R0144",
+        "R0145",
+        "R0146",
+        "R0147",
+        "R0148",
+        "R0149",
+        "R0150",
+        "R0151",
+        "R0152",
+        "R0153",
+        "R0299",
+        "R0300",
+        "R0301",
+        "R0302",
+        "R0303",
+        "R0304",
+        "R0305",
+        "R0306",
+        "R0307",
+        "R0308",
+        "R0309",
+        "R0310",
+        "R0311",
+        "R0312",
+        "R0313",
+        "R0314",
+        "R0315",
+        "R0316",
+        "R0317",
+        "R0318",
+        "R0319",
+        "R0320",
+        "R0321",
+        "R0322",
+        "R0323",
+        "R0324",
+        "R0325",
+        "R0326",
+        "R0327",
+        "R0328",
+        "R0329",
+        "R0330",
+        "R0331",
+        "R0332",
+        "R0333",
+        "R0334",
+        "R0335",
+        "R0336",
+        "R0337",
+        "R0338",
+        "R0339",
+        "R0340",
+        "R0341",
+        "R0342",
+        "R0343",
+        "R0344",
+        "R0345",
+        "R0346",
+        "R0347",
+        "R0348",
+        "R0349",
+        "R0350",
+        "R0351",
+        "R0352",
+        "R0353",
+        "R0354",
+        "R0355",
+        "R0356",
+        "R0357",
+        "R0358",
+        "R0359",
+        "R0360",
+        "R0361",
+        "R0362",
+        "R0363",
+        "R0364",
+        "R0365",
+        "R0366",
+        "R0367",
+        "R0368",
+        "R0369",
+        "R0370",
+        "R0371",
+        "R0372",
+        "R0373",
+        "R0374",
+        "R0375",
+        "R0376",
+        "R0377",
+        "R0378",
+        "R0379",
+        "R0380",
+        "R0381",
+        "R0382",
+        "R0383",
+        "R0384",
+        "R0385",
+        "R0386",
+        "R0387",
+        "R0388",
+        "R0389",
+        "R0390",
+        "R0391",
+        "R0392",
+        "R0393",
+        "R0394",
+        "R0395",
+        "R0396",
+        "R0397",
+        "R0398",
+        "R0399",
+        "R0400",
+        "R0401",
+        "R0402",
+        "R0403",
+        "R0404",
+        "R0405",
+        "R0406",
+        "R0407",
+        "R0408",
+        "R0409",
+        "R0410",
+        "R0411",
+        "R0412",
+        "R0413",
+        "R0414",
+        "R0415",
+        "R0416",
+        "R0417",
+        "R0418",
+        "R0419",
+        "R0420",
+        "R0421",
+        "R0422",
+        "R0423",
+        "R0424",
+        "R0425",
+        "R0426",
+        "R0427",
+        "R0428",
+        "R0429",
+        "R0430",
+        "R0431",
+        "R0432",
+        "R0433",
+        "R0434",
+        "R0435",
+        "R0436",
+        "R0437",
+        "R0438",
+        "R0439",
+        "R0440",
+        "R0441",
+        "R0442",
+        "R0443",
+        "R0444"
+      ]
+    },
+    {
+      "lib": "Footprints/PBL - SMD Packages.PcbLib",
+      "name": "YAGEO_RC0805",
+      "ids": [
+        "R0005",
+        "R0154",
+        "R0155",
+        "R0156",
+        "R0157",
+        "R0158",
+        "R0159",
+        "R0160",
+        "R0161",
+        "R0162",
+        "R0163",
+        "R0164",
+        "R0165",
+        "R0166",
+        "R0167",
+        "R0168",
+        "R0169",
+        "R0170",
+        "R0171",
+        "R0172",
+        "R0173",
+        "R0174",
+        "R0175",
+        "R0176",
+        "R0177",
+        "R0178",
+        "R0179",
+        "R0180",
+        "R0181",
+        "R0182",
+        "R0183",
+        "R0184",
+        "R0185",
+        "R0186",
+        "R0187",
+        "R0188",
+        "R0189",
+        "R0190",
+        "R0191",
+        "R0192",
+        "R0193",
+        "R0194",
+        "R0195",
+        "R0196",
+        "R0197",
+        "R0198",
+        "R0199",
+        "R0200",
+        "R0201",
+        "R0202",
+        "R0203",
+        "R0204",
+        "R0205",
+        "R0206",
+        "R0207",
+        "R0208",
+        "R0209",
+        "R0210",
+        "R0211",
+        "R0212",
+        "R0213",
+        "R0214",
+        "R0215",
+        "R0216",
+        "R0217",
+        "R0218",
+        "R0219",
+        "R0220",
+        "R0221",
+        "R0222",
+        "R0223",
+        "R0224",
+        "R0225",
+        "R0226",
+        "R0227",
+        "R0228",
+        "R0229",
+        "R0230",
+        "R0231",
+        "R0232",
+        "R0233",
+        "R0234",
+        "R0235",
+        "R0236",
+        "R0237",
+        "R0238",
+        "R0239",
+        "R0240",
+        "R0241",
+        "R0242",
+        "R0243",
+        "R0244",
+        "R0245",
+        "R0246",
+        "R0247",
+        "R0248",
+        "R0249",
+        "R0250",
+        "R0251",
+        "R0252",
+        "R0253",
+        "R0254",
+        "R0255",
+        "R0256",
+        "R0257",
+        "R0258",
+        "R0259",
+        "R0260",
+        "R0261",
+        "R0262",
+        "R0263",
+        "R0264",
+        "R0265",
+        "R0266",
+        "R0267",
+        "R0268",
+        "R0269",
+        "R0270",
+        "R0271",
+        "R0272",
+        "R0273",
+        "R0274",
+        "R0275",
+        "R0276",
+        "R0277",
+        "R0278",
+        "R0279",
+        "R0280",
+        "R0281",
+        "R0282",
+        "R0283",
+        "R0284",
+        "R0285",
+        "R0286",
+        "R0287",
+        "R0288",
+        "R0289",
+        "R0290",
+        "R0291",
+        "R0292",
+        "R0293",
+        "R0294",
+        "R0295",
+        "R0296",
+        "R0297",
+        "R0298",
+        "R0445",
+        "R0446",
+        "R0447",
+        "R0448",
+        "R0449",
+        "R0450",
+        "R0451",
+        "R0452",
+        "R0453",
+        "R0454",
+        "R0455",
+        "R0456",
+        "R0457",
+        "R0458",
+        "R0459",
+        "R0460",
+        "R0461",
+        "R0462",
+        "R0463",
+        "R0464",
+        "R0465",
+        "R0466",
+        "R0467",
+        "R0468",
+        "R0469",
+        "R0470",
+        "R0471",
+        "R0472",
+        "R0473",
+        "R0474",
+        "R0475",
+        "R0476",
+        "R0477",
+        "R0478",
+        "R0479",
+        "R0480",
+        "R0481",
+        "R0482",
+        "R0483",
+        "R0484",
+        "R0485",
+        "R0486",
+        "R0487",
+        "R0488",
+        "R0489",
+        "R0490",
+        "R0491",
+        "R0492",
+        "R0493",
+        "R0494",
+        "R0495",
+        "R0496",
+        "R0497",
+        "R0498",
+        "R0499",
+        "R0500",
+        "R0501",
+        "R0502",
+        "R0503",
+        "R0504",
+        "R0505",
+        "R0506",
+        "R0507",
+        "R0508",
+        "R0509",
+        "R0510",
+        "R0511",
+        "R0512",
+        "R0513",
+        "R0514",
+        "R0515",
+        "R0516",
+        "R0517",
+        "R0518",
+        "R0519",
+        "R0520",
+        "R0521",
+        "R0522",
+        "R0523",
+        "R0524",
+        "R0525",
+        "R0526",
+        "R0527",
+        "R0528",
+        "R0529",
+        "R0530",
+        "R0531",
+        "R0532",
+        "R0533",
+        "R0534",
+        "R0535",
+        "R0536",
+        "R0537",
+        "R0538",
+        "R0539",
+        "R0540",
+        "R0541",
+        "R0542",
+        "R0543",
+        "R0544",
+        "R0545",
+        "R0546",
+        "R0547",
+        "R0548",
+        "R0549",
+        "R0550",
+        "R0551",
+        "R0552",
+        "R0553",
+        "R0554",
+        "R0555",
+        "R0556",
+        "R0557",
+        "R0558",
+        "R0559",
+        "R0560",
+        "R0561",
+        "R0562",
+        "R0563",
+        "R0564",
+        "R0565",
+        "R0566",
+        "R0567",
+        "R0568",
+        "R0569",
+        "R0570",
+        "R0571",
+        "R0572",
+        "R0573",
+        "R0574",
+        "R0575",
+        "R0576",
+        "R0577",
+        "R0578",
+        "R0579",
+        "R0580",
+        "R0581",
+        "R0582",
+        "R0583",
+        "R0584",
+        "R0585",
+        "R0586",
+        "R0587",
+        "R0588",
+        "R0589"
+      ]
+    }
+  ],
+  "files": 25,
+  "ids_per_book": {
+    "MY_LIB.xlsx": 2003,
+    "MY_LIB_IEC.xlsx": 2003
+  }
+}

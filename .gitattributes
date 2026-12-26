@@ -6,7 +6,7 @@
 # Text diffs without changing existing line endings.
 *.md -text diff whitespace=cr-at-eol
 *.json -text diff
-*.ckt -text diff
+*.ckt -text diff whitespace=cr-at-eol,-blank-at-eof
 *.lib -text diff
 *.nsx -text diff
 

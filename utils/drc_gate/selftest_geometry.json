@@ -278,6 +278,10 @@
     "code": "smd_no_actual_paste_aperture",
     "pad": "2",
     "index": 2,
-    "side": "Top"
+    "side": "Top",
+    "copper_area_mm2": 0.81,
+    "manual_graphic_ids": [],
+    "manual_overlap_mm2": 0.0,
+    "manual_overlap_fraction": 0.0
   }
 ]

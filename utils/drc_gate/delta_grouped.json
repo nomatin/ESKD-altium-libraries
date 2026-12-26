@@ -1,0 +1,1016 @@
+[
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_height",
+      "object": 17,
+      "side": "Top",
+      "height": 0.762,
+      "text": "40"
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_text_to_legend",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 1,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_to_legend",
+      "side": "Top",
+      "object1": 7,
+      "object2": 16,
+      "distance": 0.12,
+      "role1": "shape",
+      "role2": "text"
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_text_width",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_width",
+      "object": 17,
+      "side": "Top",
+      "width": 0.127,
+      "text": "40"
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_2L/raw",
+    "type": "text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_height",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.7620 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (39)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_2L/raw",
+    "type": "text_thickness",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_thickness",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1270 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (39)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_height",
+      "object": 17,
+      "side": "Top",
+      "height": 0.762,
+      "text": "40"
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_text_to_legend",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 1,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_to_legend",
+      "side": "Top",
+      "object1": 7,
+      "object2": 16,
+      "distance": 0.12,
+      "role1": "shape",
+      "role2": "text"
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_text_width",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_width",
+      "object": 17,
+      "side": "Top",
+      "width": 0.127,
+      "text": "40"
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_4L/raw",
+    "type": "text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_height",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.7620 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (39)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "delta": "new_findings",
+    "scope_channel": "unused_4L/raw",
+    "type": "text_thickness",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_thickness",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1270 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (39)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "mask_opening_gap",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "LSSOP65P640X145-20N",
+    "count": 18,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "LSSOP65P640X145-20N"
+      ],
+      "code": "mask_opening_gap",
+      "side": "Top",
+      "pad1": "9",
+      "pad2": "8",
+      "index1": 18,
+      "index2": 19,
+      "kind1": "pad",
+      "kind2": "pad",
+      "distance": 0.0,
+      "relation": "different_net"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "mask_opening_gap",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "TSSOP65P640X120-20N",
+    "count": 18,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "TSSOP65P640X120-20N"
+      ],
+      "code": "mask_opening_gap",
+      "side": "Top",
+      "pad1": "2",
+      "pad2": "1",
+      "index1": 18,
+      "index2": 19,
+      "kind1": "pad",
+      "kind2": "pad",
+      "distance": 0.0,
+      "relation": "different_net"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "DO-214AC",
+    "count": 10,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "DO-214AC"
+      ],
+      "code": "silk_graphic_width",
+      "object": 10,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P400X400X80-25N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P400X400X80-25N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 37,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X100-32N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X100-32N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 9,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X100-33N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X100-33N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 18,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X80-33N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X80-33N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 18,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_height",
+      "object": 17,
+      "side": "Top",
+      "height": 0.762,
+      "text": "50"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_text_to_legend",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 1,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_to_legend",
+      "side": "Top",
+      "object1": 7,
+      "object2": 16,
+      "distance": 0.083,
+      "role1": "shape",
+      "role2": "text"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_text_width",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_width",
+      "object": 17,
+      "side": "Top",
+      "width": 0.127,
+      "text": "50"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "DO-214AC",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "DO-214AC"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 8,
+      "side": "Top",
+      "distance": 0.087,
+      "nearest": "A",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "LSSOP65P640X145-20N",
+    "count": 1,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "LSSOP65P640X145-20N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 0,
+      "side": "Top",
+      "distance": 0.148,
+      "nearest": "1",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P400X400X80-25N",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P400X400X80-25N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 37,
+      "side": "Top",
+      "distance": 0.112,
+      "nearest": "1",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X100-33N",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X100-33N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 18,
+      "side": "Top",
+      "distance": 0.112,
+      "nearest": "8",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X80-33N",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X80-33N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 18,
+      "side": "Top",
+      "distance": 0.112,
+      "nearest": "8",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/raw",
+    "type": "solder_mask_bridge",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "LSSOP65P640X145-20N",
+    "count": 18,
+    "example": {
+      "type": "solder_mask_bridge",
+      "key": [
+        [
+          "Footprints/PBL - SMD Packages.PcbLib",
+          "LSSOP65P640X145-20N"
+        ]
+      ],
+      "side": "Front",
+      "rule": "native-witness-count"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/raw",
+    "type": "solder_mask_bridge",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "TSSOP65P640X120-20N",
+    "count": 18,
+    "example": {
+      "type": "solder_mask_bridge",
+      "key": [
+        [
+          "Footprints/PBL - SMD Packages.PcbLib",
+          "TSSOP65P640X120-20N"
+        ]
+      ],
+      "side": "Front",
+      "rule": "native-witness-count"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/raw",
+    "type": "text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_height",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.7620 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (49)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_2L/raw",
+    "type": "text_thickness",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_thickness",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1270 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (49)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "mask_opening_gap",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "LSSOP65P640X145-20N",
+    "count": 18,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "LSSOP65P640X145-20N"
+      ],
+      "code": "mask_opening_gap",
+      "side": "Top",
+      "pad1": "9",
+      "pad2": "8",
+      "index1": 18,
+      "index2": 19,
+      "kind1": "pad",
+      "kind2": "pad",
+      "distance": 0.0,
+      "relation": "different_net"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "mask_opening_gap",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "TSSOP65P640X120-20N",
+    "count": 18,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "TSSOP65P640X120-20N"
+      ],
+      "code": "mask_opening_gap",
+      "side": "Top",
+      "pad1": "2",
+      "pad2": "1",
+      "index1": 18,
+      "index2": 19,
+      "kind1": "pad",
+      "kind2": "pad",
+      "distance": 0.0,
+      "relation": "different_net"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "DO-214AC",
+    "count": 10,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "DO-214AC"
+      ],
+      "code": "silk_graphic_width",
+      "object": 10,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P400X400X80-25N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P400X400X80-25N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 37,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X100-32N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X100-32N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 9,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X100-33N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X100-33N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 18,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_graphic_width",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X80-33N",
+    "count": 9,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X80-33N"
+      ],
+      "code": "silk_graphic_width",
+      "object": 18,
+      "side": "Top",
+      "width": 0.127
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_height",
+      "object": 17,
+      "side": "Top",
+      "height": 0.762,
+      "text": "50"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_text_to_legend",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 1,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_to_legend",
+      "side": "Top",
+      "object1": 7,
+      "object2": 16,
+      "distance": 0.083,
+      "role1": "shape",
+      "role2": "text"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_text_width",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "key": [
+        "Footprints/PBL - THD Packages.PcbLib",
+        "40P_PCB_SOCKET_BRD_MNT"
+      ],
+      "code": "silk_text_width",
+      "object": 17,
+      "side": "Top",
+      "width": 0.127,
+      "text": "50"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "DO-214AC",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "DO-214AC"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 8,
+      "side": "Top",
+      "distance": 0.087,
+      "nearest": "A",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "LSSOP65P640X145-20N",
+    "count": 1,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "LSSOP65P640X145-20N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 0,
+      "side": "Top",
+      "distance": 0.148,
+      "nearest": "1",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P400X400X80-25N",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P400X400X80-25N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 37,
+      "side": "Top",
+      "distance": 0.112,
+      "nearest": "1",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X100-33N",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X100-33N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 18,
+      "side": "Top",
+      "distance": 0.112,
+      "nearest": "8",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/geometry",
+    "type": "silk_to_open_mask",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "QFN50P500X500X80-33N",
+    "count": 8,
+    "example": {
+      "key": [
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "QFN50P500X500X80-33N"
+      ],
+      "code": "silk_to_open_mask",
+      "object": 18,
+      "side": "Top",
+      "distance": 0.112,
+      "nearest": "8",
+      "nearest_kind": "pad",
+      "pairs": 1
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/raw",
+    "type": "solder_mask_bridge",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "LSSOP65P640X145-20N",
+    "count": 18,
+    "example": {
+      "type": "solder_mask_bridge",
+      "key": [
+        [
+          "Footprints/PBL - SMD Packages.PcbLib",
+          "LSSOP65P640X145-20N"
+        ]
+      ],
+      "side": "Front",
+      "rule": "native-witness-count"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/raw",
+    "type": "solder_mask_bridge",
+    "lib": "Footprints/PBL - SMD Packages.PcbLib",
+    "footprint": "TSSOP65P640X120-20N",
+    "count": 18,
+    "example": {
+      "type": "solder_mask_bridge",
+      "key": [
+        [
+          "Footprints/PBL - SMD Packages.PcbLib",
+          "TSSOP65P640X120-20N"
+        ]
+      ],
+      "side": "Front",
+      "rule": "native-witness-count"
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/raw",
+    "type": "text_height",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_height",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.7620 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (49)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "delta": "removed_markers",
+    "scope_channel": "unused_4L/raw",
+    "type": "text_thickness",
+    "lib": "Footprints/PBL - THD Packages.PcbLib",
+    "footprint": "40P_PCB_SOCKET_BRD_MNT",
+    "count": 2,
+    "example": {
+      "type": "text_thickness",
+      "key": [
+        [
+          "Footprints/PBL - THD Packages.PcbLib",
+          "40P_PCB_SOCKET_BRD_MNT"
+        ]
+      ],
+      "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1270 mm)",
+      "items": [
+        {
+          "description": "Footprint text of <REF> (49)",
+          "pos_relative": [
+            4.411,
+            24.714
+          ]
+        }
+      ]
+    }
+  }
+]

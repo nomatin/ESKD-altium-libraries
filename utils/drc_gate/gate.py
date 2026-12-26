@@ -12,7 +12,7 @@ vec=lambda x,y:p.VECTOR2I(mm(x),mm(y))
 attr={p.PAD_ATTRIB_SMD:'SMD',p.PAD_ATTRIB_PTH:'PTH',p.PAD_ATTRIB_NPTH:'NPTH',p.PAD_ATTRIB_CONN:'CONN'}
 slayers=[(p.F_Cu,p.F_Mask,p.F_Paste,p.F_SilkS,'Top'),(p.B_Cu,p.B_Mask,p.B_Paste,p.B_SilkS,'Bottom')]
 plug=p.PCB_IO_MGR.FindPlugin(p.PCB_IO_MGR.ALTIUM_DESIGNER)
-arg=argparse.ArgumentParser();arg.add_argument('inventory');arg.add_argument('output');arg.add_argument('--layers',type=int,choices=[2,4],required=True);arg.add_argument('--mode',choices=['active','unused'],required=True);arg.add_argument('--budget',type=int,default=125);arg.add_argument('--selftest',action='store_true');a=arg.parse_args()
+arg=argparse.ArgumentParser();arg.add_argument('inventory');arg.add_argument('output');arg.add_argument('--layers',type=int,choices=[2,4],required=True);arg.add_argument('--mode',choices=['active','unused'],required=True);arg.add_argument('--budget',type=int,default=125);arg.add_argument('--selftest',action='store_true');arg.add_argument('--paste-selftest',action='store_true');a=arg.parse_args()
 data=json.loads(pathlib.Path(a.inventory).read_text());root=pathlib.Path(data['source']);out=pathlib.Path(a.output);out.mkdir(parents=True,exist_ok=True)
 layer_count=a.layers; rules=profile[str(layer_count)]
 active={(d['lib'],d['name']):d['ids'] for d in data['active']}
@@ -159,16 +159,39 @@ def supplement(fp):
     if not close_bbox(cb,rb,mm(lim)):continue
     dst=dist_lt(cp,rp,mm(lim)-TOL)
     if dst is not None:record(ref,'smd_copper_gap' if smd else 'general_copper_gap',side=side,pad1=q.GetNumber(),pad2=r.GetNumber(),index1=i,index2=k,distance=dst)
-  # Actual explicit paste aperture overlap for empty-margin SMD pads, not treating EP as missing.
+  # Physical stencil graphics may supply all paste for a pad whose automatic
+  # pad aperture is intentionally disabled. Require positive-area intersection
+  # (mere point/edge contact does NOT prove a stencil opening). Keep raw empty
+  # automatic margin marker, separately record explicit window geometry.
   for i,q,cp,cb in cu:
    if q.GetAttribute()!=p.PAD_ATTRIB_SMD:continue
-   has=False
+   has=False; m=None
    if q.IsOnLayer(pl):
     s=q.GetSize();m=q.GetSolderPasteMargin(pl)
     has=min(s.x+2*m.x,s.y+2*m.y)>0
+   touching=[];manual=None;overlap_area=0.;carea=abs(cp.Area())/1e12
+   for gi,gp,gb in paste_graphics:
+    if not close_bbox(cb,gb,0):continue
+    ix=p.SHAPE_POLY_SET(cp);ix.BooleanIntersection(gp);area=abs(ix.Area())/1e12
+    if area<=1e-8:continue
+    touching.append(gi)
+    if manual is None:manual=p.SHAPE_POLY_SET(gp)
+    else:manual.BooleanAdd(gp)
+   if manual is not None:
+    ix=p.SHAPE_POLY_SET(cp);ix.BooleanIntersection(manual);overlap_area=abs(ix.Area())/1e12
+   details={'pad':q.GetNumber(),'index':i,'side':side,'copper_area_mm2':round(carea,6),'manual_graphic_ids':touching,'manual_overlap_mm2':round(overlap_area,6),'manual_overlap_fraction':round(overlap_area/carea,6) if carea else None}
    if not has:
-    explicit=any(close_bbox(cb,gb,0) and cp.Collide(gp,0) for gi,gp,gb in paste_graphics)
-    record(ref,'smd_no_actual_paste_aperture' if not explicit else 'smd_explicit_paste_aperture',pad=q.GetNumber(),index=i,side=side)
+    record(ref,'smd_explicit_paste_aperture' if overlap_area>1e-8 else 'smd_no_actual_paste_aperture',**details)
+    if carea and 0<overlap_area/carea<.05:record(ref,'smd_paste_tiny_overlap_screen',**details)
+   elif manual is not None:
+    # BOTH modes produce apertures in a real Gerber; their union may enlarge
+    # stencil windows. Flag for review, not automatic defect or double deposition.
+    if m is not None and m.x==m.y:
+     auto=ppoly(q,cl,m.x);autoarea=abs(auto.Area())/1e12
+     union=p.SHAPE_POLY_SET(manual);union.BooleanAdd(auto)
+     details.update({'automatic_area_mm2':round(autoarea,6),'manual_window_union_mm2':round(abs(manual.Area())/1e12,6),'combined_union_mm2':round(abs(union.Area())/1e12,6),'scalar_margin_model':True})
+    else:details['scalar_margin_model']=False
+    record(ref,'smd_automatic_and_explicit_paste_overlap',**details)
  # Explicit inner copper geometry checks (4L), including distinct nets. Not planes.
  if layer_count==4:
   for cl in (p.In1_Cu,p.In2_Cu):
@@ -212,8 +235,8 @@ for lib in sorted(root.joinpath('Footprints').rglob('*.PcbLib')):
 allkeys=set(keys)
 if set(active)-allkeys:errors.append({'missing_catalog_footprint':sorted(set(active)-allkeys)})
 selected=[k for k in keys if (k in active)==(a.mode=='active')]
-if a.selftest:
- selected=[('_synthetic_','intentional_violations')]
+if a.selftest or a.paste_selftest:
+ selected=[('_synthetic_','paste_windows' if a.paste_selftest else 'intentional_violations')]
  allkeys=set(selected);errors=[]
 
 for i,k in enumerate(selected):refmap[f'X{i+1:04d}']={'lib':k[0],'name':k[1],'ids':active.get(k,[])}
@@ -236,8 +259,20 @@ def synthetic():
  g=p.PCB_SHAPE(f);g.SetShape(p.SHAPE_T_SEGMENT);g.SetStart(vec(6,.25));g.SetEnd(vec(6.5,.25));g.SetWidth(mm(.15));g.SetLayer(p.F_SilkS);f.Add(g)
  t=p.PCB_TEXT(f);t.SetText('X1');t.SetTextSize(vec(1,1));t.SetTextThickness(mm(.15));t.SetPosition(vec(6.25,.25));t.SetLayer(p.F_SilkS);f.Add(t)
  return f
+def paste_synthetic():
+ b=pcb('paste_synthetic');f=p.FOOTPRINT(b)
+ for i,x in enumerate((0.,2.,4.),1):
+  q=p.PAD(f);q.SetNumber(str(i));q.SetAttribute(p.PAD_ATTRIB_SMD);q.SetSize(vec(1.5,.4));q.SetPosition(vec(x,0));q.SetShape(p.PAD_SHAPE_OVAL)
+  ls=p.LSET();ls.AddLayer(p.F_Cu);ls.AddLayer(p.F_Paste);ls.AddLayer(p.F_Mask);q.SetLayerSet(ls)
+  q.SetLocalSolderPasteMargin(mm(-1 if i in (1,2) else -.0508));f.Add(q)
+  if i in (1,3):
+   g=p.PCB_SHAPE(f);g.SetShape(p.SHAPE_T_RECT);g.SetStart(vec(x-.6,-.15));g.SetEnd(vec(x+.6,.15));g.SetFilled(True);g.SetWidth(0);g.SetLayer(p.F_Paste);f.Add(g)
+ # Tiny explicit window touching copper pad2 only at one corner; no positive area.
+ g=p.PCB_SHAPE(f);g.SetShape(p.SHAPE_T_RECT);g.SetStart(vec(2.75,.2));g.SetEnd(vec(2.85,.3));g.SetFilled(True);g.SetWidth(0);g.SetLayer(p.F_Paste);f.Add(g)
+ return f
 def load(k):
  lib,name=k
+ if a.paste_selftest:return paste_synthetic()
  if a.selftest:return synthetic()
  fp=plug.FootprintLoad(str(root/lib),name)
  if not fp:raise RuntimeError('null footprint')

@@ -32,16 +32,16 @@
     ],
     "items": [
       {
-        "description": "Pad 2 [<REF>_2] of <REF> on F.Cu",
+        "description": "Pad 1 [<REF>_1] of <REF> on F.Cu",
         "pos_relative": [
-          0.98,
+          0.0,
           0.0
         ]
       },
       {
-        "description": "Pad 1 [<REF>_1] of <REF> on F.Cu",
+        "description": "Pad 2 [<REF>_2] of <REF> on F.Cu",
         "pos_relative": [
-          0.0,
+          0.98,
           0.0
         ]
       }
@@ -102,16 +102,16 @@
     ],
     "items": [
       {
-        "description": "Pad 2 [<REF>_2] of <REF> on F.Cu",
+        "description": "Pad 1 [<REF>_1] of <REF> on F.Cu",
         "pos_relative": [
-          0.98,
+          0.0,
           0.0
         ]
       },
       {
-        "description": "Pad 1 [<REF>_1] of <REF> on F.Cu",
+        "description": "Pad 2 [<REF>_2] of <REF> on F.Cu",
         "pos_relative": [
-          0.0,
+          0.98,
           0.0
         ]
       }
@@ -130,16 +130,16 @@
     ],
     "items": [
       {
-        "description": "Segment of <REF> on F.Silkscreen",
+        "description": "Footprint text of <REF> (X1)",
         "pos_relative": [
-          6.0,
+          6.25,
           0.25
         ]
       },
       {
-        "description": "Footprint text of <REF> (X1)",
+        "description": "Segment of <REF> on F.Silkscreen",
         "pos_relative": [
-          6.25,
+          6.0,
           0.25
         ]
       }

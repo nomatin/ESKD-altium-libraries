@@ -1,0 +1,29 @@
+{
+  "LSSOP65P640X145-20N": {
+    "pads": 20,
+    "paste_regions": 20,
+    "pad_nonmask_and_explicit_paste_invariant": true,
+    "old_minmaskgap_0": 0.0,
+    "new_minmaskgap_0": 0.250007,
+    "new_minmaskgap_005": 0.150007,
+    "new_minmaskgap_0075": 0.100005
+  },
+  "TSSOP65P640X120-20N": {
+    "pads": 20,
+    "paste_regions": 20,
+    "pad_nonmask_and_explicit_paste_invariant": true,
+    "old_minmaskgap_0": 0.0,
+    "new_minmaskgap_0": 0.250007,
+    "new_minmaskgap_005": 0.150007,
+    "new_minmaskgap_0075": 0.100005
+  },
+  "TSSOP65P640X120-14N": {
+    "pads": 14,
+    "paste_regions": 14,
+    "pad_nonmask_and_explicit_paste_invariant": true,
+    "old_minmaskgap_0": 0.250007,
+    "new_minmaskgap_0": 0.250007,
+    "new_minmaskgap_005": 0.150007,
+    "new_minmaskgap_0075": 0.100005
+  }
+}

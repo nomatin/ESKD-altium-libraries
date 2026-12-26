@@ -1,31 +1,35 @@
-# Cycle 2: independent reproducible DRC gate
+# Cycle 3: independent DRC and stencil review
 
-Scope: read-only actual KiCad 10.0.8 import, exact eb559d5 archive and separately frozen final Cycle 2 sources. JLC FR4 1oz green 2L/4L, profile.json verified on official capability page. No Altium simulation.
+Read-only actual KiCad 10.0.8 import, exact Cycle 2 (`d3638ab`) frozen sources re-run with V3 method, and separately frozen final Cycle 3. JLC Standard FR4/1oz/green 2L/4L profile. No Altium or MixedSim simulation.
 
-| Scope | eb559d5 refs/pads | eb559d5 v2 raw | Cycle2 refs/pads | Cycle2 raw |
+| Scope | Footprints/pads | Cycle 2 V3 raw | Cycle 3 raw | Delta |
 |---|---:|---:|---:|---:|
-| active 2L |444/9174|7468|444/9174|7468|
-| active 4L |444/9174|7466|444/9174|7466|
-| reserved 2L |344/2639|1038|346/2679|1070|
-| reserved 4L |344/2639|1008|346/2679|1008|
+| Active 2L |444/9174|7468|7468|0|
+| Active 4L |444/9174|7466|7466|0|
+| Reserved 2L |346/2679|1070|1034|−36|
+| Reserved 4L |346/2679|1008|972|−36|
 
-790/790 current refs imported on both layer configurations; 93+93+24+24=234 uncapped fixture shards, zero import/coverage errors and zero cross-footprint conflicts. All 27 source file hashes match latest main checkout after test. Current GCT sha prefix 2b177944, LED ffce83b2, ESKD workbook 55904192, IEC e7559d1f; full source list in cycle2_source.json.
+790/790 imported on each layer configuration; 93+93+24+24=234 uncapped fixture shards. No import/coverage issues or cross-footprint conflicts. All 27 source file hashes match the final snapshot and main working checkout after run. Main source changed only these four inputs since Cycle 2: SMD `ad88c32cac97`, THD `bd4f76fe0df9`, ESKD workbook `76d02baeca0f`, IEC workbook `c8ecbd5803e0`. Exact hashes in cycle3_source.json. Source library model/3D checks are distinct from this pad fixture.
 
-### Active results
-7402 padstack raw markers in each layer configuration: 7386 deliberate PTH empty paste, 8 repeated NPTH markers, 4 covered NetTie mask/paste, 3 Testpoint paste and 1 CP2102 EP paste. Other raw are 34/32 GCT annular, 8 GCT near-NPTH clearance, 24 CP2102 exact source mask gaps. 16,668 active silk primitives screened, 0 thin positive strokes/near-mask or text-to-legend violations; zero general/SMD/inner pad copper gap, mask-to-foreign pad screen and inner-hole screen. CP EP 3 pad objects have verified separate stencil artwork; 5 no actual paste intentional (NetTie2/TP3), known NPTH slots8/PTH slot ratio10, mask opening gaps28 (24 perimeter different-net CP, 4 same-net).
+## Active
 
-No newly identified active geometric defect. Known process exceptions remain, do not claim clean DRC or actual PCB qualification.
+Zero new fingerprints and zero unresolved active findings. All 444 active footprint identities, 9,174 pads, and 16,668 silk primitives unchanged. Raw 7402 padstack flags per layer are the intentional empty-stencil/covered net-tie cases; other raw 34/32 GCT annular, 8 GCT near-NPTH clearance, 24 manufacturer CP2102 exact mask gaps remain. V3 still finds no new functional SMD copper gap, near-silk-open-mask, or absent active SMT aperture. CP2102 has three separately screened EP pad objects with intended manual apertures. NetTie2/testpoint3 absent paste intentional. NPTH widths and slot ratios remain documented manufacturer process exceptions. This is not a clean DRC or actual PCB qualification.
 
-### Reserved findings
-Historical single-board raw report 265/263 active and 708/674 reserved is not directly comparable because KiCad capped each marker category at 199. Uncapped reserved mask bridge 537 per layer, old cap hid338 markers. Supplemental 798 mask-opening pairs: 118 diff-net pad, 210 same-net, 470 involve actual mask artwork (some intentional union, not 798 physical defects); 135 silk-near primitives, 53 text-to-legend pair gaps; 43 no actual paste in 17 reserve refs (includes jumper/spark-gap/thermal alternatives). Reserve qualification only; original archives are not repaired for house style. Fixture dynamic reference replaced with fixed short representative X1 rather than long synthetic Xxxxx, which removes 10 artificial native legend marks from v1 reserved count.
+## Reserved corrections, each layer configuration
 
-Two added reserved alternatives USB4085-GF-A_GCT_JLC_4L and USB4920-00-A_GCT_JLC_4L: exact one family geometry each, 16 PTH annular flags on 2L (.150 nominal vs .180 limit), 0 other raw/supp flags; 4L raw and supplement zero. Not assigned in both catalogs, no active result change. Compare against eb559d5 reviewed baseline yields exactly 32 new expected 2L markers, 0 removed or other new, 0 unresolved active. User-authorized engineering decision recorded as separate approved Cycle2 baseline; regression self-check PASS_NO_NEW_FINDINGS.
+- LSSOP65P640X145-20N and TSSOP65P640X120-20N: 18+18 native mask bridges removed and 18+18 independently screened opening gaps removed, mask expansion nominal board rule 0, near-silk count −1 on LSSOP.
+- DO-214AC: 10 thin strokes and 8 near-mask clearance findings removed.
+- QFN50P400X400X80-25N, QFN50P500X500X100-32N, QFN50P500X500X100-33N, QFN50P500X500X80-33N: 9 thin strokes each removed, and 8 near-mask findings removed each on all except -32N.
+- 40P_PCB_SOCKET_BRD_MNT: two incorrect silkscreen labels 49/50 became 39/40 at exact same anchors. Existing .762 mm text height and .127 mm ink still below 1.0/.15 screen; legend gap for object 16 actually improves from .083 to .120 mm but still below .15. Nine old fingerprints replaced by nine new per layer solely because corrected text content or measured gap changed. No physical regression. Reviewer and root explicitly accepted this known reserved style residual for baseline; no active mapping added.
 
-### Reproducibility / negative tests
-- Independent full eb559d5 v1 repeated actual imports; start SHA equal, source workbook was edited elsewhere after catalog extraction, so second live run not claimed as source-stable proof. Its raw active signatures and unused deterministic counts were identical. Raw reserved witnesses showed nondeterminism, fixed by comparing only exact physical zero-gap conflicts equivalently and stable per-footprint/side native counts for reserved silk-overlap/mask-bridge plus exact independent geometry fingerprints. Complete raw witnesses retained.
-- Exact git-archive snapshot eb559d5 v2 full four configurations hash-stable PASS. Independent second reserved v2 actual rerun on same archive passed against baseline (0 new/removed, hash drift none); active repeat already separately shown stable and current full Cycle2 active import exact same raw/supplement signatures. Reserved v2 repeat uses first v2 active outputs in the combined report, not another active rerun.
-- Real synthetic invalid 4-pad fixture caught native .08 SMD copper/.10 annular, mask bridge, line/text silk clipping/overlap and supplemental NPTH .3 drill, slot .4×.7, no paste, narrow silk, explicit mask positive near and text-to-legend pair. Assertions PASS.
-- Injecting deliberate new active SOT353 copper-gap .08 test marker into results *copy* returned FAIL with 1 new+1 unresolved. Test not actual library defect.
-- run.sh refuses nonempty output (sentinel preserved) and path inside checkout (no directory created), tests PASS.
+Strict compare against Cycle 2 V3 yielded FAIL (18 new, 320 removed), correctly requiring review: 18 are replacements in 40P, the other 302 removed are real screen reductions across both layers (151 each). Native shorting_items vs zero-distance clearance witness categories shifted 1 on 2L and 3 on 4L; identity/physical pair canonicalization shows no additional defect. All native witnesses retained. Exact machine delta in latest_vs_cycle2_v3.json and delta_grouped.json. After approval, separate Cycle 3 baseline recorded; self-check PASS_NO_NEW_FINDINGS; prior baseline unchanged.
 
-Full results with all per-shard raw DRC JSON/boards, independent geometry and fixture notes retained in audit working directory drc-gate/{baseline_v2_results,latest_results,baseline_v2_repeat,selftest_v2}. Compact delivery includes tool, profile, source hashes and reports/baselines. Source metadata and KiCad polygon approximation limitations documented in README. Native Altium/CAM/physical mating and production-layout DRC remain mandatory.
+## Stencil review and method V3
+
+Real source stencil of 54 pads had 54 G36/G37 polygon flashes/regions, NOT absence of paste. D03-only counting falsely diagnosed them missing. Adding automatic apertures would grow the union area about +11.3%, contrary to original source construction. Reverted candidate paste changes; final mask-only correction preserved all existing stencil regions. Independent actual Gerber before/after comparison yielded 54 identical regions (0 flashes, 19.44 mm² total), mask opening count 18→54. At board rule +.050, a .150007 mm gap survives; at +.075, .100005 mm gap survives. Final rule expansion >.075 mm may reintroduce mask bridges and requires production DRC. See STENCIL_REVIEW.md.
+
+V3 gate uses positive polygon intersection area and explicit paste window classification, preserves raw empty margin and separately flags tiny/mixed aperture cases. 54 manual windows correctly distinguished from missing stencil. Synthetic real Gerber test verifies three regions and one D03; separate pad with no overlapping polygon fails. Baseline Cycle 2 re-generated from exact frozen sources, not compared to incompatible V2; V2 baseline rejected by method hash. Synthetic geometry assertions and exact Cycle 2 V3 repeat pass. 4 reserved archive CP/QFN mixed auto+manual windows and two tiny-overlap generic QFN pads remain qualification findings, not new active findings. No DRC suppression changed to hide them.
+
+## Deliverable
+
+Gate scripts, profile, source SHA reports, both V3 reviewed baselines, synthetic CAM and negative-test evidence and machine comparison included. Complete raw per-shard JSON, boards and geometry remain in audit working directories `cycle2_v3_reference`, `latest_results`, `selftest_v3`, `paste_test_final`. Use `run.sh` on a fresh output directory for a new candidate. Native Altium/CAM and actual fabrication/PCB/mating/3D fit remain separate engineering verification. Archive reserve footprints are not released merely because their findings are tolerated in a reviewed regression baseline.

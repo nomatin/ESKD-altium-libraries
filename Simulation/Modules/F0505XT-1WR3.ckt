@@ -19,10 +19,12 @@ HLOAD LOAD_MON 0 VSENSE 1
 * Clamp load to [0, 200 mA] for the input-current approximation.
 BPOS POS 0 V={(V(LOAD_MON)+ABS(V(LOAD_MON)))*0.5}
 BFRAC FRAC 0 V={(V(POS)+0.2-ABS(V(POS)-0.2))*2.5}
-* 8 mA at no load, 270 mA at rated load. Reflected ripple is interpreted
-* as 15 mApp at full load and its amplitude is scaled with load.
+* 8 mA at no load; 237.805 mA at rated load, chosen from exact MPN
+* 82% typical efficiency (0.975W/5V/0.82), instead of the grouped
+* 270mA typical shared with 3.3V output; see README. Reflected ripple
+* interpreted as 15mApp at full load; amplitude scaled with load.
 VRIPI RIPI 0 DC 0 SIN(0 7.5m 270k)
-BINPUT VIN GND_IN I={V(ENABLE)*(8m+V(FRAC)*(262m+V(RIPI)))}
+BINPUT VIN GND_IN I={V(ENABLE)*(8m+V(FRAC)*(229.80487804878m+V(RIPI)))}
 
 * Power limiting, short-circuit recovery, noise spectrum, isolation
 * capacitance and startup behavior are outside this simple approximation.

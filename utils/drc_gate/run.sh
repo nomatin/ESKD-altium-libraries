@@ -11,7 +11,7 @@ if [[ -d "$out" && -n "$(find "$out" -mindepth 1 -maxdepth 1 -print -quit)" ]];t
 collect=false
 if [[ "${3:-}" == '--collect-only' ]];then collect=true;baseline=''
 elif [[ $# == 3 ]];then baseline="$(realpath -e -- "$3")"
-else baseline="$script/baseline-cycle2.json.gz";fi
+else baseline="$script/baseline-cycle3.json.gz";fi
 if [[ "$collect" == false && ! -f "$baseline" ]];then echo "Baseline not found; supply a reviewed baseline or --collect-only" >&2;exit 2;fi
 command -v kicad-cli >/dev/null || { echo "KiCad CLI required" >&2;exit 2; }
 python -c 'import openpyxl' || { echo "Python openpyxl required" >&2;exit 2; }

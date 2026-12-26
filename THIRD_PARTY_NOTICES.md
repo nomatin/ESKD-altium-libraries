@@ -78,3 +78,5 @@ STEP `3D/Ferrite_Beads/IND_2012_TDK.step` и `IND_BLM21_MUR.step` получен
 26.12.2026 дополнительно сохранён официальный чертёж Kycon KPJX-4S-S, Rev A17: https://www.kycon.com/Pub_Eng_Draw/KPJX-4S-S.pdf, права на документ сохраняются за Kycon.
 
 26.12.2026 (повторная ревизия): сохранён локальный исторический паспорт ADuM3160 Rev. C (03.2014), копия производителя с обложкой дистрибьютора [HEStore](https://www.hestore.eu/en/prod_getfile.php?id=19766), Datasheets/Analog_Devices/ADuM3160_RevC_HEStore.pdf. Права на документ сохраняются за Analog Devices; Rev. D остаётся основной ссылкой каталога.
+
+26.12.2026 (цикл 3) добавлены справочные manufacturer PDF для неназначенных резервных разъёмов/реле: TE AXICOM P2 V23079 и C-284513 Rev C2, Same Sky / CUI SJ1-251X-SMT (две редакции), MJ-3502, PD-40S (разделение по datecode). Источники и SHA в Datasheets/SOURCES.csv, применимость и ограничения — QA/2026-12-26/cycle3/REVIEW.md. Права на чертежи сохраняются у производителей; старые и новые редакции не смешиваются.

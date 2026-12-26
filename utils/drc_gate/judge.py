@@ -79,16 +79,18 @@ for layers in (2,4):
  if x['source_footprints']!=y['source_footprints'] or x['selected']+y['selected']!=x['source_footprints']:issues.append(f'{layers}L: active+unused coverage mismatch')
 source=load(root/'source.json')
 profile_sha=hashlib.sha256((Q/'profile.json').read_bytes()).hexdigest()
+method_sha=hashlib.sha256((Q/'gate.py').read_bytes()+b'\0'+(Q/'judge.py').read_bytes()).hexdigest()
 new=[];removed=[]
 if a.record:
  if issues or unresolved:
   print('Cannot record baseline, unresolved active findings/coverage errors:',len(unresolved),issues)
  else:
-  base={'profile_sha256':profile_sha,'input_sha256':source['sha256'],'source_footprints':summaries['active_2L']['source_footprints'],'signatures':signatures,'findings':findings,'note':'Known active deviations are explicitly classified; reserved findings are recorded but are not released. Baseline regression PASS is not clean DRC or fab approval.'}
+  base={'profile_sha256':profile_sha,'method_sha256':method_sha,'input_sha256':source['sha256'],'source_footprints':summaries['active_2L']['source_footprints'],'signatures':signatures,'findings':findings,'note':'Known active deviations are explicitly classified; reserved findings are recorded but are not released. Baseline regression PASS is not clean DRC or fab approval.'}
   (gzip.open(baseline,"wt",encoding="utf-8").write(json.dumps(base,ensure_ascii=False)) if baseline.suffix==".gz" else baseline.write_text(json.dumps(base,ensure_ascii=False,indent=2)));print('Recorded reviewed baseline:',baseline)
 else:
  base=load(baseline)
  if base['profile_sha256']!=profile_sha:issues.append('profile hash mismatch: review baseline before comparing')
+ if base.get('method_sha256')!=method_sha:issues.append('method hash mismatch: rerun old source with new method before comparing')
  for k,c in signatures.items():
   b=base['signatures'].get(k,{})
   for sig,n in c.items():
@@ -96,7 +98,7 @@ else:
   for sig,n in b.items():
    if n>c.get(sig,0):removed.append({'scope_channel':k,'count_removed':n-c.get(sig,0),'fingerprint':sig})
 status='FAIL' if issues or unresolved or new else 'PASS_NO_NEW_FINDINGS'
-r={'status':status,'issues':issues,'unresolved_active':unresolved,'new_findings':new,'removed_markers':removed,'counts':{k:{'footprints':v['selected'],'pads':v['screened']['pads'],'raw':v['raw_markers'],'DRC_shards':v['shards_final'],'supplement':sum(v['supplement_categories'].values())} for k,v in summaries.items()},'profile_sha256':profile_sha,'source_hashes':source['sha256']}
+r={'status':status,'issues':issues,'unresolved_active':unresolved,'new_findings':new,'removed_markers':removed,'counts':{k:{'footprints':v['selected'],'pads':v['screened']['pads'],'raw':v['raw_markers'],'DRC_shards':v['shards_final'],'supplement':sum(v['supplement_categories'].values())} for k,v in summaries.items()},'profile_sha256':profile_sha,'method_sha256':method_sha,'source_hashes':source['sha256']}
 report.write_text(json.dumps(r,ensure_ascii=False,indent=2))
 with (report.parent/'findings_grouped.csv').open('w',encoding='utf-8-sig',newline='') as f:
  w=csv.writer(f);w.writerow(['scope','channel','type','lib','footprint','classification','markers','example'])
