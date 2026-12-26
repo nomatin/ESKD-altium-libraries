@@ -1,16 +1,24 @@
 # Reproducible Altium footprint DRC regression gate
 
-Read-only gate for ESKD-altium-libraries. This folder is separate from the checkout. Requires KiCad/pcbnew 10.0.8 (Debian system /usr/bin/python3), the KiCad Arduino_Mega project template, and normal python with openpyxl. kicad-cli must be on PATH. No Altium or MixedSim execution. Tested on actual 25 PcbLib files and both XLSX workbooks.
+Read-only gate for ESKD-altium-libraries. The scripts live in the checkout; generated fixtures must be written outside the source checkout. Requires KiCad/pcbnew 10.0.8 (Debian system /usr/bin/python3), the KiCad Arduino_Mega project template, and normal python with openpyxl. kicad-cli must be on PATH. No Altium or MixedSim execution. Tested on actual 25 PcbLib files and both XLSX workbooks.
 
 ## Run
 
-    ./run.sh /absolute/path/to/checkout /absolute/path/to/new-drc-result-directory
-    ./run.sh /absolute/path/to/checkout /absolute/path/to/new-results ./baseline-cycle2-v3.json.gz
-    python test_gate.py /absolute/path/to/results/source.json ./selftest-output
-    python test_paste_cam.py /absolute/path/to/results/source.json ./paste-cam-test
-    python judge.py /absolute/path/to/results ./baseline-cycle2-v3.json.gz
+From the repository root in Bash. Choose an unused writable output directory on a disk with space for hundreds of MB of fixtures and native JSON. These commands create an isolated output directory; they do not modify library files:
 
-Output must be a fresh empty directory outside source checkout; existing nonempty dirs are refused. Use --collect-only as third argument only to collect data without baseline decision; review before recording. Source SHA256 is checked before/after. The default baseline in the Cycle 3 delivery is the separately approved latest Cycle 3 version; the exact Cycle 2 sources were re-screened with V3 method and retained as reference. Prior method baselines must not be used for comparison. Any new finding, unresolved active finding, profile/method hash mismatch, import/coverage error or capped terminal shard fails the gate. This is a regression PASS, not clean DRC or permission to fabricate. To create a new baseline, use "python judge.py NEW_RESULTS NEW_BASELINE.json.gz --record" only after a human engineering review; it refuses unresolved active findings but does not confer fabrication approval. Never regenerate a baseline automatically to pass a new defect.
+```bash
+repo="$PWD"
+gate="$repo/utils/drc_gate"
+work="$(mktemp -d)"
+"$gate/run.sh" "$repo" "$work/results"
+python "$gate/test_gate.py" "$work/results/source.json" "$work/selftest"
+python "$gate/test_paste_cam.py" "$work/results/source.json" "$work/paste-selftest"
+python "$gate/judge.py" "$work/results" "$gate/baseline-cycle3.json.gz"
+```
+
+The two selftests can also run without generating the full fixture suite: first create the input inventory using `python "$gate/gate_catalog.py" "$repo" "$work/inventory"`, then use `"$work/inventory/source.json"` in place of the full results inventory. For a deliberate comparison with the historical V3 Cycle 2 baseline, supply its absolute path as the third argument of run.sh; new/removed findings versus Cycle 2 are expected on Cycle 3 files.
+
+Output must be a fresh empty directory outside source checkout; run.sh refuses existing nonempty dirs. The individual Python helpers do not implement this same guard, so use fresh directories outside source for them too. judge.py writes reports into the results directory. Use --collect-only as third argument only to collect data without baseline decision; review before recording. Source SHA256 is checked before/after. The default baseline is the separately reviewed Cycle 3 version; the exact Cycle 2 sources were re-screened with V3 method and retained as reference. Prior method baselines must not be used for comparison. Any new finding, unresolved active finding, profile/method hash mismatch, import/coverage error or capped terminal shard fails the gate. This is a regression PASS, not clean DRC or permission to fabricate. To create a new baseline, use `python "$gate/judge.py" NEW_RESULTS NEW_BASELINE.json.gz --record` only after a human engineering review; it refuses unresolved active findings but does not confer fabrication approval. Never regenerate a baseline automatically to pass a new defect.
 
 ## Improvements over the previous one-board-per-scope DRC
 
@@ -31,4 +39,4 @@ profile.json: JLCPCB Standard FR4/1oz/green; separate 2L/4L absolute minima, off
 - gate_regression_v2: mutated results copy with fabricated test marker SOT353 SMD .08 mm copper gap; judge.py returned FAIL with 1 new and 1 unresolved. Baseline compare on genuine results passed. This is an injected test case, not a library issue.
 - baseline-cycle2-v3.json.gz and approved baseline-cycle3.json.gz: compact machine-comparison baselines with profile and method SHA. run.sh uses Cycle 3 by default; reviewer must explicitly requalify baseline if implementation changes.
 
-See STENCIL_REVIEW.md for the real Gerber false-positive correction and REPORT.md for measured runs and final footprint-specific residuals. Complete shard board/JSON outputs are in the audit working directory; this compact delivery contains machine reports/baselines and reproducible source instead of duplicating hundreds of MB of test boards.
+See STENCIL_REVIEW.md for the real Gerber false-positive correction and REPORT.md for measured runs and final footprint-specific residuals. Complete shard board/JSON outputs were generated in the original audit working directory (not shipped and may no longer be present); this compact delivery contains machine reports/baselines and reproducible source instead of duplicating hundreds of MB of test boards.

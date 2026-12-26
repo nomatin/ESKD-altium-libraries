@@ -1,5 +1,7 @@
 # Final independent database QA (freeze)
 
+> **Архив исторического ACE readback (цикл 1).** Результаты и SHA сохранены для воспроизводимости исходного снимка. Текущее состояние: [индекс QA](README.md), [цикл 3](cycle3/REVIEW.md), [цикл 4](cycle4/ACCEPTANCE.md).
+
 Frozen SHA256:
 - MY_LIB.xlsx: 4da50f604e33075586802b01b703e517309604740fea159fbf49eed3cf87f6ae
 - MY_LIB_IEC.xlsx: 0fee0698cd8533b62f0c99a3159eb5a6f030f38e63122d87972ea3f50378fa53

@@ -2,14 +2,14 @@
 
 The initial tests were written from the user specification and TI SLLSF86D Revision D (August 2026), without reading the model. `initial_manifest.json` preserves the original 44-case freeze (SHA-256 `54a8e1cb1abca1e4d1a610300eae1c929f88692693055524d7302c097866953c`); `manifest.json` lists all later fixtures, roles, unchanged source input hashes, numerical assertion counts and datasheet references. All 20 physical pins are passed in package order. Separate external 0 V links connect each required pair of grounds. The isolated domain is biased at +2 V by the testbench so unintended global-ground references become visible.
 
-Run sequentially while Altium is available and no other MixedSim calculation is running:
+Historical native reproduction only: on Windows, from the `Simulation/ISOW1432DFMR/` directory in a separate checkout with the external Spice Tester installed, run sequentially while Altium is available and no other MixedSim calculation is running. These commands create new evidence but must not be used when native simulations are prohibited:
 
 ```powershell
 python tests/run_suite.py --acceptance-only --pad-endpoint
 python tests/run_suite.py --only 01_mode_3v3 02_mode_5v
 ```
 
-The default tester is `C:\Users\Nomatin\projects\Spice Tester\spice_sifter.py` (the current name of Spice Tester); the runner falls back to the legacy `dbur_test.py` when available. `--tester` overrides it. Historical qualification reports retain the hash of the actual earlier CLI. Each JSON can also be passed directly to the tester. Each `.cir` is a standalone netlist including the model by relative path. The Python runner is required for supplemental cross-window current-increase, soft-start/no-early-drive and normalized differential rise/fall checks. Altium is accessed only through the tester.
+The original machine-specific default tester is `C:\Users\Nomatin\projects\Spice Tester\spice_sifter.py` (the current name of Spice Tester); the runner falls back to the legacy `dbur_test.py` when available. `--tester` overrides it. Historical qualification reports retain the hash of the actual earlier CLI. Each JSON can also be passed directly to the tester. Each `.cir` is a standalone netlist including the model by relative path. The Python runner is required for supplemental cross-window current-increase, soft-start/no-early-drive and normalized differential rise/fall checks. Altium is accessed only through the tester.
 
 `01`–`20` map to the requested functional scenarios. `21`–`26` and `37` qualify consumption; `27`–`28` qualify propagation delays; `29`–`30` check floating defaults; `31`–`32` measure Hi-Z and short currents; `33` checks VIO loss; `34` checks both UVLO branches; `35`–`36` check output enable/disable times; `38` qualifies GPIO timing under the Figure7-11 conditions. Static tests use native DC operating point, not a transient substitute. Every test includes an external 10 µF VISOOUT capacitor.
 

@@ -1,5 +1,7 @@
 # Final DRC: независимая проверка после исправлений
 
+> **Архив исторического DRC (цикл 1).** Результаты и SHA сохранены для воспроизводимости исходного снимка. Текущее состояние: [индекс QA](README.md), [цикл 3](cycle3/REVIEW.md), [цикл 4](cycle4/ACCEPTANCE.md).
+
 KiCad 10.0.8, Altium importer read-only, JLCPCB Standard FR4/1oz/green; 2 и 4 слоя. Frozen snapshot из fixes, 25 PcbLib +2 XLSX; SHA256 всех 27 файлов в final/source_sha256.json повторно совпали с актуальными fixes. Обе книги 2003 ID, 444 одинаковых активных ссылки. 291 RC0603 +291 RC0805 переведены на новые Yageo land. CP2102N-JLC alternate не назначен автоматически. Файлы источника не менялись, Altium/MixedSim не запускались.
 
 | PCB fixture | refs | pads | raw KiCad DRC | cross-footprint |

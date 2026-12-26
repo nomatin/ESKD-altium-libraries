@@ -18,7 +18,7 @@ No UVLO/EN hysteresis, temperature dependence, thermal shutdown, self-heating, p
 
 ## Verification
 
-Tests are in Tests/, saved reports and native NSX/SDF are in Results/. Run python Tests/test_datasheet.py with KiCad 9 ngspice installed. The 13 ngspice checks are diagnostic, with automatic source stepping for the initial operating point. Both Spice Sifter OP tests read U0007 through the installed ESKD and IEC DbLib and measured 3.285067872 V at VIN=4.3 V and 13.2 ohm load. Reports retain their original artifact paths, and local copies of the NSX/SDF are provided alongside them. Native tests used the 1200 mil symbol before its subsequent reduction to 1000 mil. At the time of those historical native tests, the model was unchanged. Cycle 2 later changed only the formal ground node name and numerical ground references (see verification below).
+Tests are in Tests/, saved reports and native NSX/SDF are in Results/. The historical Windows command `python Tests/test_datasheet.py` requires the KiCad 9.0 DLL at its original fixed path and overwrites archived fixtures/results; use only in a disposable copy. The portable CLI runner below is preferred for current checks. The 13 ngspice checks are diagnostic, with automatic source stepping for the initial operating point. Both Spice Sifter OP tests read U0007 through the installed ESKD and IEC DbLib and measured 3.285067872 V at VIN=4.3 V and 13.2 ohm load. Reports retain their original artifact paths, and local copies of the NSX/SDF are provided alongside them. Native tests used the 1200 mil symbol before its subsequent reduction to 1000 mil. At the time of those historical native tests, the model was unchanged. Cycle 2 later changed only the formal ground node name and numerical ground references (see verification below).
 
 ---
 
@@ -228,9 +228,9 @@ Tests and saved reports are published in this directory, next to the model:
 - `Tests/test_ldk_ngspice.py` with `Tests/ngspice_bridge.py` and `Tests/ldk_spec.json` —
   independent acceptance suite covering all 32 catalogue variants and all seven
   subcircuits (nominal VOUT, load regulation, dropout, IQ, EN logic, output
-  discharge, current limit and start-up). Run with
+  discharge, current limit and start-up). The historical Windows DLL command is
   `python Tests/test_ldk_ngspice.py` from `Simulation/Regulators/` with KiCad 9
-  installed; results are written to `Results/ngspice_ldk_acceptance.json` and
+  installed at the fixed path `C:/Program Files/KiCad/9.0/bin`; use a disposable checkout because results are overwritten at `Results/ngspice_ldk_acceptance.json` and
   `.log`. **369/369 checks PASS.**
 - `Tests/sifter_ldk*.json` and `Tests/run_sifter_ldk.py` — seven standalone
   Altium MixedSim (Spice Sifter) tests verifying that `PARAMS: VNOM=/VREF=`
@@ -262,7 +262,7 @@ Fresh external ngspice 44.2 verification:
 - TLV75533P: **13/13 PASS**, original stimuli and checks, [report](Results/tlv_cli_ground_fix_cycle2.json); portable runner [Tests/recheck_tlv_cli.py](Tests/recheck_tlv_cli.py);
 - all seven LDK subcircuits, TLV and 74HC logic: 116/116 functional DC and local-reference invariance scenarios at −3, 0, +2, +5 V [test](../recheck_local_ground.py), [report](../Validation/local_ground_recheck_cycle2.json).
 
-Historical MixedSim results and their original SHA-256 values remain unchanged and apply to the earlier model bytes only. The local-ground-corrected models have not been retested in native MixedSim. The existing LDK320 ideal current-sink OP limitation is unchanged.
+Historical MixedSim results and their original SHA-256 values remain unchanged and apply to the earlier model bytes only. The local-ground-corrected models have not been retested in native MixedSim. The existing LDK320 ideal current-sink OP limitation is unchanged. See [portable regression commands](../Validation/README.md#other-portable-regressions) for current CLI runs of both families in an independent output directory.
 
 Not covered: DbLib placement through the Altium Components panel, native symbol
 and footprint rendering, temperature dependence, tolerance spread, PSRR,

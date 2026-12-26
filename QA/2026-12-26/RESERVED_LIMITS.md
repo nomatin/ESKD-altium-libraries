@@ -1,4 +1,6 @@
 # Reserved/noncatalogue package independent engineering follow-up
+
+> **Архив резервных посадочных мест (цикл 1).** Результаты и SHA сохранены для воспроизводимости исходного снимка. Текущее состояние: [индекс QA](README.md), [цикл 3](cycle3/REVIEW.md), [цикл 4](cycle4/ACCEPTANCE.md).
 Final candidate snapshot, no binary edits. Actual geometry independently loaded from native Altium PcbLib with KiCad importer; connectivity graph formed by exact effective-shape Cu intersections on each side and through-pad links; direct legacy raw geometry reviewed against DRC. Native Altium not used.
 
 | Footprint | Independent finding | Disposition |
