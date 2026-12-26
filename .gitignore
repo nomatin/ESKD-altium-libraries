@@ -28,3 +28,7 @@ AGENTS.md
 Simulation/Resistors/Results/previous_temp_not_applied/
 Simulation/Diodes/Results/previous_extended/
 Simulation/Capacitors/Results/previous_extended/
+
+# Python review utilities
+__pycache__/
+*.pyc

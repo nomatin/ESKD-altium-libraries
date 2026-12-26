@@ -11,28 +11,28 @@
 *               short-circuit behaviour, CPD/dynamic supply current,
 *               propagation-delay dependence on VCC and load, ESD.
 * Ports: 1=B, 2=A, 3=GND, 4=Y, 5=VCC (same order as the SchLib pins).
-.SUBCKT MY_LIB_74HC1G08_DS B A GND Y VCC
+.SUBCKT MY_LIB_74HC1G08_DS B A VSS_LOCAL Y VCC
 * VCC/2 reference and differential control voltages
-EREF REF 0 VCC 0 0.5
-EDA  DA 0 A REF 1
-EDB  DB 0 B REF 1
+EREF REF VSS_LOCAL VCC VSS_LOCAL 0.5
+EDA  DA VSS_LOCAL A REF 1
+EDB  DB VSS_LOCAL B REF 1
 * AND function: two series switches between VCC and the output node
-S1 VCC N1 DA 0 SW_AND
-S2 N1 N2 DB 0 SW_AND
-RN1 N1 0 1G
+S1 VCC N1 DA VSS_LOCAL SW_AND
+S2 N1 N2 DB VSS_LOCAL SW_AND
+RN1 N1 VSS_LOCAL 1G
 * pull-down sets the low level; ideal buffer + RC sets the internal delay
-RPD  N2 0 10MEG
-EFILT N5 0 N2 0 1
+RPD  N2 VSS_LOCAL 10MEG
+EFILT N5 VSS_LOCAL N2 VSS_LOCAL 1
 RDEL N5 N3 1K
-CDEL N3 0 10P
+CDEL N3 VSS_LOCAL 10P
 * stiff output buffer with 25 ohm series resistance
-EBUF N4 0 N3 0 1
+EBUF N4 VSS_LOCAL N3 VSS_LOCAL 1
 ROUT N4 Y 25
 * static supply current, input leakage and input capacitance
-RICC VCC GND 680K
-RIA  A GND 6MEG
-RIB  B GND 6MEG
-CIA  A GND 1.5P
-CIB  B GND 1.5P
+RICC VCC VSS_LOCAL 680K
+RIA  A VSS_LOCAL 6MEG
+RIB  B VSS_LOCAL 6MEG
+CIA  A VSS_LOCAL 1.5P
+CIB  B VSS_LOCAL 1.5P
 .MODEL SW_AND SW(RON=20 ROFF=1G VT=0 VH=0.1)
 .ENDS MY_LIB_74HC1G08_DS

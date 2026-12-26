@@ -8,6 +8,7 @@ import collections, csv, hashlib, subprocess, shutil, sys
 import openpyxl
 ROOT=Path(__file__).resolve().parents[1]
 SUPPLEMENT_URLS={
+    'Datasheets/Analog_Devices/ADuM3160_RevC_HEStore.pdf':'https://www.hestore.eu/en/prod_getfile.php?id=19766',
     'Datasheets/YAGEO_Chip_Resistor_Mounting.pdf':'https://yageogroup.com/content/Resource%20Library/Product%20Guide-Catalog/yageo_PYu-R_Mount_10_19050818_343.pdf',
     'Datasheets/YXC/YSX321SL_alternative_family.pdf':'https://datasheet.lcsc.com/datasheet/pdf/a84bd8d530dd46e4b0f6d0ee59d8a89c.pdf',
     'Datasheets/Kycon/KPJX-4S-S.pdf':'https://www.kycon.com/Pub_Eng_Draw/KPJX-4S-S.pdf',

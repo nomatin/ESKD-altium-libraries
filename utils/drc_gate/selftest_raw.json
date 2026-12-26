@@ -1,0 +1,149 @@
+[
+  {
+    "type": "annular_width",
+    "severity": "error",
+    "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1000 mm)",
+    "key": [
+      [
+        "_synthetic_",
+        "intentional_violations"
+      ]
+    ],
+    "items": [
+      {
+        "description": "PTH pad 3 [<REF>_3] of <REF>",
+        "pos_relative": [
+          3.0,
+          0.0
+        ]
+      }
+    ],
+    "shard": "active_2L_001"
+  },
+  {
+    "type": "clearance",
+    "severity": "error",
+    "description": "Clearance violation (rule 'JLC distinct SMD pad clearance' clearance 0.1500 mm; actual 0.0800 mm)",
+    "key": [
+      [
+        "_synthetic_",
+        "intentional_violations"
+      ]
+    ],
+    "items": [
+      {
+        "description": "Pad 2 [<REF>_2] of <REF> on F.Cu",
+        "pos_relative": [
+          0.98,
+          0.0
+        ]
+      },
+      {
+        "description": "Pad 1 [<REF>_1] of <REF> on F.Cu",
+        "pos_relative": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "shard": "active_2L_001"
+  },
+  {
+    "type": "silk_over_copper",
+    "severity": "error",
+    "description": "Silkscreen clipped by solder mask",
+    "key": [
+      [
+        "_synthetic_",
+        "intentional_violations"
+      ]
+    ],
+    "items": [
+      {
+        "description": "Segment of <REF> on F.Silkscreen",
+        "pos_relative": [
+          -0.4,
+          0.4
+        ]
+      }
+    ],
+    "shard": "active_2L_001"
+  },
+  {
+    "type": "silk_over_copper",
+    "severity": "error",
+    "description": "Silkscreen clipped by solder mask",
+    "key": [
+      [
+        "_synthetic_",
+        "intentional_violations"
+      ]
+    ],
+    "items": [
+      {
+        "description": "Footprint text of <REF> (X1)",
+        "pos_relative": [
+          6.25,
+          0.25
+        ]
+      }
+    ],
+    "shard": "active_2L_001"
+  },
+  {
+    "type": "solder_mask_bridge",
+    "severity": "error",
+    "description": "Front solder mask aperture bridges items with different nets",
+    "key": [
+      [
+        "_synthetic_",
+        "intentional_violations"
+      ]
+    ],
+    "items": [
+      {
+        "description": "Pad 2 [<REF>_2] of <REF> on F.Cu",
+        "pos_relative": [
+          0.98,
+          0.0
+        ]
+      },
+      {
+        "description": "Pad 1 [<REF>_1] of <REF> on F.Cu",
+        "pos_relative": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "shard": "active_2L_001"
+  },
+  {
+    "type": "silk_overlap",
+    "severity": "error",
+    "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0131 mm)",
+    "key": [
+      [
+        "_synthetic_",
+        "intentional_violations"
+      ]
+    ],
+    "items": [
+      {
+        "description": "Segment of <REF> on F.Silkscreen",
+        "pos_relative": [
+          6.0,
+          0.25
+        ]
+      },
+      {
+        "description": "Footprint text of <REF> (X1)",
+        "pos_relative": [
+          6.25,
+          0.25
+        ]
+      }
+    ],
+    "shard": "active_2L_001"
+  }
+]

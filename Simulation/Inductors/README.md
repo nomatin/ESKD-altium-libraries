@@ -13,7 +13,7 @@
 
 ## Структура
 
-- `MY_LIB_INDUCTOR.ckt` — общая подсхема `MY_LIB_INDUCTOR 1 2`, только пассивные R/L.
+- `MY_LIB_INDUCTOR.ckt` — общая подсхема `MY_LIB_INDUCTOR 1 2`, только пассивные R/L/C.
 - `Parameters.json` — параметры двенадцати артикулов, происхождение величин, ограничения
   и записанная проверка расчётов.
 - `Tests/` — 36 входных JSON для Spice Sifter: 12 автономных схем
@@ -28,11 +28,13 @@ DbLib: `Simulation\Inductors\MY_LIB_INDUCTOR.ckt`.
 ## Электрическая схема и параметры
 
 ```text
-1 --[ Rdc ]-- mid --+--[ Lmain ]--+-- 2
-                    |             |
-                 [ Rp ]        [ Cp ]
-                    |
-                    +--[ Rcore1 ]--[ Lcore1 ]-- 2   (ветвь отключена, R1val=1e9)
+1 --[ Rdc ]-- mid --+--[ Lmain ]----------+-- 2
+                    |                     |
+                    +--[ Rp ]-------------+
+                    |                     |
+                    +--[ Cp ]-------------+
+                    |                     |
+                    +--[ Rcore1 ]--[ Lcore1 ]-- 2 (R1val=1e9)
 ```
 
 | Параметр | Смысл | Источник |
@@ -73,24 +75,13 @@ DbLib: `Simulation\Inductors\MY_LIB_INDUCTOR.ckt`.
 
 ## Как воспроизвести
 
-Автономный расчёт в ngspice (KiCad 9.0) по строке `Sim Netlist` из базы:
+Исторические команды work/component_pipeline/run-20261117-vls3012hbx/integration/final_spice_qa.py и sifter_qa.py относятся к исходному рабочему дереву и в опубликованный репозиторий не входят. Их не следует выдавать за доступные здесь тестовые инструменты.
 
-```powershell
-python work/component_pipeline/run-20261117-vls3012hbx/integration/final_spice_qa.py
-```
+Внешний переносимый расчёт текущих каталожных строк (12 позиций в каждой книге) можно запустить из корня библиотеки:
 
-Spice Sifter, оба режима и обе базы (нужен запущенный Altium Designer):
+    python Simulation/recheck_catalog_passives.py --ngspice ngspice --output /tmp/passives.json
 
-```powershell
-python work/component_pipeline/run-20261117-vls3012hbx/integration/sifter_qa.py
-```
-
-Отдельный тест вручную:
-
-```powershell
-cd "C:\Users\Nomatin\projects\Spice Tester"
-python spice_sifter.py "C:\Users\Nomatin\Documents\Altium\MY_LIB\MY_LIB\Simulation\Inductors\Tests\inductor_L0079_standalone.json"
-```
+Тест сверяет L, Rdc и расчётную частоту резонанса по каталогу, независимо проверяет импеданс общей RLC-цепи при 1 МГц и f_SRF. [Отчёт второго цикла](../Validation/passives_catalog_recheck_cycle2.json). Это не повтор полного исторического сравнения с эталонными кривыми TDK, которых нет в опубликованном наборе. Для исторических Spice Sifter JSON доступна исходная автономная схема; тесты DbLib содержат абсолютный путь исходной машины и требуют его корректировки в копии теста, с установленным Altium. Нативный прогон во втором цикле не выполнялся.
 
 ## Результаты приёмки 17.11.2026
 
@@ -104,4 +95,4 @@ python spice_sifter.py "C:\Users\Nomatin\Documents\Altium\MY_LIB\MY_LIB\Simulati
 Проверки `f_SRF` и `|Z|max` в ngspice калиброваны по построению: `IND_CP` и `IND_RP`
 выведены из тех же эталонных значений. Независимую часть составляют полосовые проверки
 `|Z(f)|`/`L_eff(f)`, `L_eff` на 1 МГц, две проверки Rdc и четыре проверки переходного
-процесса. Подробности — `work/component_pipeline/run-20261117-vls3012hbx/integration/`.
+процесса. Исторические подробности сравнения с эталонными кривыми относились к work/component_pipeline/run-20261117-vls3012hbx/integration/; этот каталог не опубликован. Отчёты Sifter сохранены в Results/.

@@ -1,0 +1,2 @@
+openpyxl>=3.1,<4
+olefile>=0.47,<1

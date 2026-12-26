@@ -18,7 +18,7 @@ No UVLO/EN hysteresis, temperature dependence, thermal shutdown, self-heating, p
 
 ## Verification
 
-Tests are in Tests/, saved reports and native NSX/SDF are in Results/. Run python Tests/test_datasheet.py with KiCad 9 ngspice installed. The 13 ngspice checks are diagnostic, with automatic source stepping for the initial operating point. Both Spice Sifter OP tests read U0007 through the installed ESKD and IEC DbLib and measured 3.285067872 V at VIN=4.3 V and 13.2 ohm load. Reports retain their original artifact paths, and local copies of the NSX/SDF are provided alongside them. Native tests used the 1200 mil symbol before its subsequent reduction to 1000 mil. The model was unchanged.
+Tests are in Tests/, saved reports and native NSX/SDF are in Results/. Run python Tests/test_datasheet.py with KiCad 9 ngspice installed. The 13 ngspice checks are diagnostic, with automatic source stepping for the initial operating point. Both Spice Sifter OP tests read U0007 through the installed ESKD and IEC DbLib and measured 3.285067872 V at VIN=4.3 V and 13.2 ohm load. Reports retain their original artifact paths, and local copies of the NSX/SDF are provided alongside them. Native tests used the 1200 mil symbol before its subsequent reduction to 1000 mil. At the time of those historical native tests, the model was unchanged. Cycle 2 later changed only the formal ground node name and numerical ground references (see verification below).
 
 ---
 
@@ -248,13 +248,21 @@ Tests and saved reports are published in this directory, next to the model:
   This does not imply a new MixedSim run; the original MixedSim and historical
   reports remain unmodified.
 
-Known findings (documented, not silently fixed): in ngspice `.op`, LDK320 fixed
+Known remaining finding: in ngspice `.op`, LDK320 fixed
 subcircuits with an ideal current-sink load can fall back to a non-physical
 operating point; the acceptance suite therefore uses resistive loads, and the
-native Altium calculation passed. A second informational finding is that
-ngspice aliases the subcircuit port name `GND` to the global ground node 0;
-this is harmless when the evaluated pin is wired to SPICE ground, as in every
-acceptance deck.
+native Altium calculation passed.
+
+### Cycle 2: local ground correction and external regression
+
+ngspice interprets the formal node name GND as global node 0, even when the external ground-pin argument is a different net. The original LDK and TLV models therefore produced incorrect results for a nonzero local ground reference. The formal node is now named VSS_LOCAL consistently inside the seven LDK subcircuits and the TLV subcircuit; positional port order, model names, parameters, and catalogue mappings are unchanged. The physical ground pin is still ground. No model parameters were refitted.
+
+Fresh external ngspice 44.2 verification:
+- all 32 LDK variants: **369/369 PASS** using the original acceptance criteria, [report](Results/ldk_cli_ground_fix_cycle2.json);
+- TLV75533P: **13/13 PASS**, original stimuli and checks, [report](Results/tlv_cli_ground_fix_cycle2.json); portable runner [Tests/recheck_tlv_cli.py](Tests/recheck_tlv_cli.py);
+- all seven LDK subcircuits, TLV and 74HC logic: 116/116 functional DC and local-reference invariance scenarios at −3, 0, +2, +5 V [test](../recheck_local_ground.py), [report](../Validation/local_ground_recheck_cycle2.json).
+
+Historical MixedSim results and their original SHA-256 values remain unchanged and apply to the earlier model bytes only. The local-ground-corrected models have not been retested in native MixedSim. The existing LDK320 ideal current-sink OP limitation is unchanged.
 
 Not covered: DbLib placement through the Altium Components panel, native symbol
 and footprint rendering, temperature dependence, tolerance spread, PSRR,

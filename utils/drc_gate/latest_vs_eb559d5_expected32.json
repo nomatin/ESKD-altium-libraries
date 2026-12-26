@@ -1,0 +1,1092 @@
+{
+  "status": "FAIL",
+  "issues": [],
+  "unresolved_active": [],
+  "new_findings": [
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "e531d020462e559b3223213b2a4c082d01497c23cb9720a59e0f8f5a93aca46e",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A1 [<REF>_A1] of <REF>",
+            "pos_relative": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "d97f6589c9ea1e5dda4de4c46af9a488f75f8107b1f7fff58d228f7b9bca1580",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A4 [<REF>_A4] of <REF>",
+            "pos_relative": [
+              0.85,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "45fd109dbb3139a9f8e0f6e95c9cd3eb4efdf7882bee0b7d9cd82535894f224f",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A5 [<REF>_A5] of <REF>",
+            "pos_relative": [
+              1.7,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "ddcfc6c07a06b21f04f9bafb7c4857271e5ea29fa53bad69a2a7d61ae528a2d5",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A6 [<REF>_A6] of <REF>",
+            "pos_relative": [
+              2.55,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "3fa15630cfbee225fb49308667b95fd655a882e822949f2c4e3a85e30b203c5f",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A7 [<REF>_A7] of <REF>",
+            "pos_relative": [
+              3.4,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "ff13980598d9bf8b7f061cd1149e6641170634b6aba1c8e626e5b1b4850a950c",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A8 [<REF>_A8] of <REF>",
+            "pos_relative": [
+              4.25,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "5e2eed2ebdbd6950ee1cd79034b2430a38a359187cc49b5292d177a4a62f82cc",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A9 [<REF>_A9] of <REF>",
+            "pos_relative": [
+              5.1,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "4e71916cb4bd059bcf9a6d8e62454dd2a538e6053fa6a63c3f1339e9394a6c23",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A12 [<REF>_A12] of <REF>",
+            "pos_relative": [
+              5.95,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "b13773dc72ef8f73670194c1f1fb6ab352b64d7270165a3d6021e74abdc627c4",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B1 [<REF>_B1] of <REF>",
+            "pos_relative": [
+              5.95,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "2515a15cc61a034c4176912093e9d59f792495e08a2e315fa7655ec7ed508ecf",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B4 [<REF>_B4] of <REF>",
+            "pos_relative": [
+              5.1,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "27953c5cc3ae0f0d807dd0a83d59a81a0c15a9b2585cfc3f6335b3964ba03cb8",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B5 [<REF>_B5] of <REF>",
+            "pos_relative": [
+              4.25,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "bf9799c833c12cb0841b8b8a8ce8275e2444d0669ba07ec5a51305363e68f67d",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B6 [<REF>_B6] of <REF>",
+            "pos_relative": [
+              3.4,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "ba8f8b2d771c1fbab6fffdd5a14cfcf0912eb2ca12e1fed71ed8e186bca814f8",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B7 [<REF>_B7] of <REF>",
+            "pos_relative": [
+              2.55,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "fbcba5c8aca542174481e580f29701534d1216629fb91f1c1878f14faa8672a8",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B8 [<REF>_B8] of <REF>",
+            "pos_relative": [
+              1.7,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "1c6a3c7a90e2f716e6d273df8b3741008199fc796a4a0eb843aff0ed5f6aa793",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B9 [<REF>_B9] of <REF>",
+            "pos_relative": [
+              0.85,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "66b76a9a9e319de8b684a1a1b58d2bff9964a597dfa32e6ca54bc9d6f1358655",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4920-00-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4920-00-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B12 [<REF>_B12] of <REF>",
+            "pos_relative": [
+              0.0,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "4eba4ea21791eb4a3cd7b6d19c007d82f67bf8633469d363015f0270e397938e",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A1 [<REF>_A1] of <REF>",
+            "pos_relative": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "96062be85979e788261038db859dd6711529d4330101092d70161997b4007ccd",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A4 [<REF>_A4] of <REF>",
+            "pos_relative": [
+              0.85,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "86d9aac450be0778ff265f0a29a672d9e49a99a7fdb44b217a5b1ac19b05c234",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A5 [<REF>_A5] of <REF>",
+            "pos_relative": [
+              1.7,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "62a407f911e7a0e86d63809b9970d468145301ea960255e3fee862fefd64d36b",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A6 [<REF>_A6] of <REF>",
+            "pos_relative": [
+              2.55,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "1af1cbba2f8abfe0f3e93e0571de42b97b0332d6a29ed880fdc571613af61632",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A7 [<REF>_A7] of <REF>",
+            "pos_relative": [
+              3.4,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "2e7f92018b3ccb13922a16476f797156081c935867e2a182f7b4a3c92fa3cc12",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A8 [<REF>_A8] of <REF>",
+            "pos_relative": [
+              4.25,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "720d7c1290ced33d5ea1f237af6dd04ce6c52ec3b40e4639c31563d38134121b",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A9 [<REF>_A9] of <REF>",
+            "pos_relative": [
+              5.1,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "8f293f1e9353577a776003aef5b40fb79d03f6a654ec86b8a5df63f4c1f7c8b9",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad A12 [<REF>_A12] of <REF>",
+            "pos_relative": [
+              5.95,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "55e54356c534eb17a266dfe0b797a3c6dc742317cd956b6ba738599de2064fcf",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B1 [<REF>_B1] of <REF>",
+            "pos_relative": [
+              5.95,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "c4cf8232cce662f3292ed70f52ee7b34441c45a1a50562141637b32a12661b91",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B4 [<REF>_B4] of <REF>",
+            "pos_relative": [
+              5.1,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "e2e8fd65a8ce9a3428ba1a8e67023dfa0a62bacfa8d6f1c01b5dc04a3ad5b269",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B5 [<REF>_B5] of <REF>",
+            "pos_relative": [
+              4.25,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "968b1feb141d9f449a295d8e3d79531891f3a0dc5b2c615ec8100cffb466b5e6",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B6 [<REF>_B6] of <REF>",
+            "pos_relative": [
+              3.4,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "b29587f13bd103ef576a08dfb068a03fe958f99b7157d8a586759325a8592caa",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B7 [<REF>_B7] of <REF>",
+            "pos_relative": [
+              2.55,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "75dbfe703b0f18bab30803642ac5209bf1b9710d701d71cb19b3dc3fc8bd6f52",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B8 [<REF>_B8] of <REF>",
+            "pos_relative": [
+              1.7,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "d0574170c7b48ecefdc9767dc0ec44f9d20cb708b31b99cee65de4c65c2a9f7a",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B9 [<REF>_B9] of <REF>",
+            "pos_relative": [
+              0.85,
+              1.35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope_channel": "unused_2L/raw",
+      "count_new": 1,
+      "fingerprint": "66e347ba809485a0e14e90eca50d2b1eeb29b21cd627a88bf74f3df23cee8a41",
+      "scope": "unused_2L",
+      "channel": "raw",
+      "type": "annular_width",
+      "key": [
+        "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "USB4085-GF-A_GCT_JLC_4L"
+      ],
+      "status": "reserved-not-release",
+      "evidence": {
+        "type": "annular_width",
+        "key": [
+          [
+            "Footprints/MY_LIB_Connectors_GCT.PcbLib",
+            "USB4085-GF-A_GCT_JLC_4L"
+          ]
+        ],
+        "description": "Annular width (rule 'JLC PTH annular ring' min annular width 0.1800 mm; actual 0.1500 mm)",
+        "items": [
+          {
+            "description": "PTH pad B12 [<REF>_B12] of <REF>",
+            "pos_relative": [
+              0.0,
+              1.35
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "removed_markers": [],
+  "counts": {
+    "active_2L": {
+      "footprints": 444,
+      "pads": 9174,
+      "raw": 7468,
+      "DRC_shards": 93,
+      "supplement": 64
+    },
+    "active_4L": {
+      "footprints": 444,
+      "pads": 9174,
+      "raw": 7466,
+      "DRC_shards": 93,
+      "supplement": 64
+    },
+    "unused_2L": {
+      "footprints": 346,
+      "pads": 2679,
+      "raw": 1070,
+      "DRC_shards": 24,
+      "supplement": 3500
+    },
+    "unused_4L": {
+      "footprints": 346,
+      "pads": 2679,
+      "raw": 1008,
+      "DRC_shards": 24,
+      "supplement": 3500
+    }
+  },
+  "profile_sha256": "ac38f5d201ba92f06031748be72e8cc6d1356c47c42111fbe0c97694f01e123b",
+  "source_hashes": {
+    "Footprints/CDSOT23-SM712_UL/BOURNS_CDSOT23_SM712.PcbLib": "b1789befe7f79b5cb901f105f0b0e83d38c141d90214536834379d2e8b0e6c8a",
+    "Footprints/CDSOT23-SM712_UL/Original/Altium/CDSOT23-SM712/CDSOT23-SM712.PcbLib": "389f06171237d47ded3f66fab0ac561d34cca42c8238d75d58d9004617206426",
+    "Footprints/CONNFLY_DS1037-01-09F/CONNFLY_DS1037_01_09F.PcbLib": "27fdedf9772508aad0afac8cdeec11ef1fe3e5ed8d7ac2fbd51fab4832efc955",
+    "Footprints/CONNFLY_DS1040-01RT/CONNFLY_DS1040_01RT.PcbLib": "4950da4cf07147f23fee9d402aa7abda1914175fe63d5bbe1b9ee93226387343",
+    "Footprints/CP2102N_Datasheet_Rev15/CP2102N-A02-GQFN24_DS15.PcbLib": "060cdd51cc43f4f0851e0828e54ef18ed2ef4b663d82c91c02b5a74bb8827e36",
+    "Footprints/CP2102N_Official_Altium/export/Altium/cp2102n-a01-gqfn24.PcbLib": "3b152722dbaba65766e5dd9bed7f86698d455ac3c876d59b39c7cab75a905d39",
+    "Footprints/GCT_USB4110-GF-A/Original/Altium/USB4110-GF-A/USB4110-GF-A.PcbLib": "810f594a1eb2f3f5216a479f08b0045697f7bfc1edddd7c3a4a07707a43b21e7",
+    "Footprints/GCT_USB4110-GF-A/USB4110-GF-A.PcbLib": "810f594a1eb2f3f5216a479f08b0045697f7bfc1edddd7c3a4a07707a43b21e7",
+    "Footprints/ISOW1432_Official_TI/Original/Altium/ISOW1432DFMR/ISOW1432DFMR.PcbLib": "62ca8fff5630b0590c70bbf49ecfcf254a58ed4cf3f8b713cb17602bb26d09e1",
+    "Footprints/ISOW1432_Official_TI/TI_DFM0020A.PcbLib": "d9d4ae606bf1ae1932fa51f445438345a1f29fdfbb05505e0af14f1ec4cd6dfe",
+    "Footprints/MY_LIB_Connectors_Amass.PcbLib": "6ab9948a584ebfcb1f1931aeeb97d6f61f0f1f2a9ea3b3bc2252e44e30478663",
+    "Footprints/MY_LIB_Connectors_CONNFLY.PcbLib": "274c488895a05df5d578fa2a78b8cdfd7e28d5c01fba826d26bf51ea5d55cfb6",
+    "Footprints/MY_LIB_Connectors_GCT.PcbLib": "2b1779445a4fde38bdbab89f9f1a397e88e69df33baa8b329bad9ba7d761dc1b",
+    "Footprints/MY_LIB_Connectors_JST.PcbLib": "b46beb2afd3ffc439f8cb955af4ad03ac35601d48f7fd6c7f6793181f73a5a47",
+    "Footprints/MY_LIB_IC.PcbLib": "c32a17a94566d4fd96caf32dded25ac222a35de68b374c8ed24f19d2145cb8e3",
+    "Footprints/MY_LIB_Inductors.PcbLib": "ccb02bf922c8d568b5d845011d8d6e474fbd0f51efc72dfc731964b57d271d13",
+    "Footprints/MY_LIB_LED.PcbLib": "ffce83b285fc7fb9affc4c6df17cf55ddfc294e6e6cf44644e74fd7c1691878a",
+    "Footprints/MY_LIB_Modules.PcbLib": "ddb279d0ae53505e18c72e9c5a994f2713628bdb0ccb7cb12ce8006c6268dfe7",
+    "Footprints/MY_LIB_NetTie.PcbLib": "4d022257fbe8c1b7bd9161a3fcaef59732a2ea450946469ecbb37f6ad7fd2388",
+    "Footprints/MY_LIB_Shunts.PcbLib": "744f151e0ed706c4a31bc905503f2dabbf273166ccaeb7f24abc11ff91e47cf2",
+    "Footprints/MY_LIB_TestPoints.PcbLib": "76d163b2f95e33fffa3a4c2cc6ce3f947f34e59b31cfb001cf8a9297db901c8b",
+    "Footprints/PBL - SMD Packages.PcbLib": "1e589775320b6044e20d81f2ea3e3cb9fd12fe917cd3ef03a840d18fa7ca60b6",
+    "Footprints/PBL - Special.PcbLib": "ab069a55decc373c73a8cbf3e6c18624239dad2e7eabc13100e0976bf7981d0c",
+    "Footprints/PBL - THD Packages.PcbLib": "c4f4ceab590928d6084f9c431de56ac0a5b605a78248258d081bd9e1c0d452dc",
+    "Footprints/USBLC6-2SC6_Official_Altium/ST_SOT23-6L.PcbLib": "a1a177da59468e19973356d86873fa87dec145ba77d68b105c4b7b8413cdad7b",
+    "MY_LIB.xlsx": "559041920e9051654b48698a4f22d335b553b0d0830508714952b5301332182a",
+    "MY_LIB_IEC.xlsx": "e7559d1ff980940dd7912876fc43902ae3d15ed489680162c013f76fa26cd6b6"
+  }
+}

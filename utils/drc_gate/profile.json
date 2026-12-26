@@ -1,0 +1,11 @@
+{
+  "profile": "JLCPCB Standard FR4 1oz green",
+  "source": "https://jlcpcb.com/capabilities/pcb-capabilities/",
+  "retrieved_utc": "2026-12-26",
+  "rules_mm": {
+    "2": {"general_copper": 0.1, "pth_annular": 0.18, "pth_slot": 0.5},
+    "4": {"general_copper": 0.09, "pth_annular": 0.15, "pth_slot": 0.35},
+    "smd_copper": 0.15, "smd_min_dimension": 0.25, "pth_drill": 0.15, "pth_drill_economical": 0.2, "npth_drill": 0.5, "npth_slot": 1.0, "pth_slot_ratio": 2.0, "hole_to_hole": 0.45, "hole_clearance_screen": 0.2, "inner_pth_hole_to_foreign_copper_screen": 0.3, "mask_expansion": 0, "mask_bridge": 0.1, "mask_to_foreign_copper_screen": 0.09, "silk_gap": 0.15, "silk_stroke": 0.15, "silk_text_height": 1.0, "routed_copper_edge": 0.2
+  },
+  "notes": "Factory minimum and conservative screen are distinguished; exact manufacturer exceptions require approval. No route/stackup orderability claim."
+}

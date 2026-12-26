@@ -50,7 +50,7 @@ See [footprint and release rules](FOOTPRINT_RULES.md) for geometry, drawing veri
 3. Open the workbook you want to use in Excel, press **Ctrl+Alt+F9**, then save and close it. Set `Data Source` in the corresponding DbLib to the workbook path. Install the DbLib via **Preferences → Data Management → File-based Libraries**. Install both DbLib files to access both symbol styles.
 4. In the **Components** panel, select a table from the database you want and find the part by ID or MPN.
 
-Keep the directory structure intact. Symbol, footprint, and SPICE model paths are relative to the DbLib file. If you move the library, update absolute paths to local datasheets. See the [setup guide](ALTIUM_SETUP.md) for details.
+Keep the directory structure intact. Symbol, footprint, and SPICE model paths are relative to the DbLib file. If you move the library, update absolute paths to local datasheets. The [local-catalog preparation utility](utils/README.md#prepare-a-local-installation) can stage the four connection/catalog files with the new Windows paths without rewriting unrelated cached cells. See the [setup guide](ALTIUM_SETUP.md) for details.
 
 ## Component display
 

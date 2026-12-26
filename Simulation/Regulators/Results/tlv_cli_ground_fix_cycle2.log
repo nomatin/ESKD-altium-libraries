@@ -1,0 +1,193 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: tlv75533pdbvr independent verification at 25 c
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+in1                                          5
+en                                           0
+xstartup.enabled                             0
+xstartup.eenable_int1                        0
+xstartup.soft                                0
+xstartup.gsoft_int1                          0
+startup                                      0
+xstartup.gpass_int1                          0
+xstartup.gdischarge_int1                     0
+xstartup.giq_int1                        1e-07
+in2                                        4.3
+xload.enabled                                1
+xload.eenable_int1                           1
+xload.soft                                   1
+xload.gsoft_int1                             0
+loaded                                 3.29994
+xload.gpass_int1                         0.001
+xload.gdischarge_int1                        0
+xload.giq_int1                         2.5e-05
+in3                                        4.3
+xdrop.enabled                                1
+xdrop.eenable_int1                           1
+xdrop.soft                                   1
+xdrop.gsoft_int1                             0
+drop                                   3.29994
+xdrop.gpass_int1                         0.001
+xdrop.gdischarge_int1                        0
+xdrop.giq_int1                         2.5e-05
+in4                                        3.8
+xlimit.enabled                               1
+xlimit.eenable_int1                          1
+xlimit.soft                                  1
+xlimit.gsoft_int1                            0
+ocout                                     2.97
+xlimit.gpass_int1                         0.72
+xlimit.gdischarge_int1                       0
+xlimit.giq_int1                        2.5e-05
+in5                                        3.8
+xshort.enabled                               1
+xshort.eenable_int1                          1
+xshort.soft                                  1
+xshort.gsoft_int1                            0
+short                                        0
+xshort.gpass_int1                        0.355
+xshort.gdischarge_int1                       0
+xshort.giq_int1                        2.5e-05
+in6                                        1.2
+xuvlo.enabled                                0
+xuvlo.eenable_int1                           0
+xuvlo.soft                                   0
+xuvlo.gsoft_int1                             0
+uvlo                                         0
+xuvlo.gpass_int1                             0
+xuvlo.gdischarge_int1                        0
+xuvlo.giq_int1                     9.23077e-08
+in7                                        5.5
+xdischarge.enabled                           0
+xdischarge.eenable_int1                      0
+xdischarge.soft                              0
+xdischarge.gsoft_int1                        0
+disch                                        0
+xdischarge.gpass_int1                        0
+xdischarge.gdischarge_int1                   0
+xdischarge.giq_int1                      1e-07
+in8                                        3.8
+xopen.enabled                                1
+xopen.eenable_int1                           1
+xopen.soft                                   1
+xopen.gsoft_int1                             0
+unloaded                                   3.3
+xopen.gpass_int1                       3.3e-09
+xopen.gdischarge_int1                        0
+xopen.giq_int1                         2.5e-05
+b.xopen.bgiq#branch                          0
+b.xopen.bgdischarge#branch                   0
+b.xopen.bgpass#branch                        0
+b.xopen.bgsoft#branch                        0
+b.xopen.beenable#branch                      0
+b.xdischarge.bgiq#branch                     0
+b.xdischarge.bgdischarge#branch               0
+b.xdischarge.bgpass#branch                   0
+b.xdischarge.bgsoft#branch                   0
+b.xdischarge.beenable#branch                 0
+b.xuvlo.bgiq#branch                          0
+b.xuvlo.bgdischarge#branch                   0
+b.xuvlo.bgpass#branch                        0
+b.xuvlo.bgsoft#branch                        0
+b.xuvlo.beenable#branch                      0
+b.xshort.bgiq#branch                         0
+b.xshort.bgdischarge#branch                  0
+b.xshort.bgpass#branch                       0
+b.xshort.bgsoft#branch                       0
+b.xshort.beenable#branch                     0
+b.xlimit.bgiq#branch                         0
+b.xlimit.bgdischarge#branch                  0
+b.xlimit.bgpass#branch                       0
+b.xlimit.bgsoft#branch                       0
+b.xlimit.beenable#branch                     0
+b.xdrop.bgiq#branch                          0
+b.xdrop.bgdischarge#branch                   0
+b.xdrop.bgpass#branch                        0
+b.xdrop.bgsoft#branch                        0
+b.xdrop.beenable#branch                      0
+b.xload.bgiq#branch                          0
+b.xload.bgdischarge#branch                   0
+b.xload.bgpass#branch                        0
+b.xload.bgsoft#branch                        0
+b.xload.beenable#branch                      0
+b.xstartup.bgiq#branch                       0
+b.xstartup.bgdischarge#branch                0
+b.xstartup.bgpass#branch                     0
+b.xstartup.bgsoft#branch                     0
+b.xstartup.beenable#branch                   0
+e.xopen.eenable#branch                       0
+e.xdischarge.eenable#branch                  0
+e.xuvlo.eenable#branch                       0
+e.xshort.eenable#branch                      0
+e.xlimit.eenable#branch                      0
+e.xdrop.eenable#branch                       0
+e.xload.eenable#branch                       0
+e.xstartup.eenable#branch                    0
+v8#branch                         -2.50102e-05
+v7#branch                               -1e-07
+v6#branch                         -9.44895e-08
+vshort#branch                            0.355
+v5#branch                            -0.355025
+vlimit#branch                             0.72
+v4#branch                            -0.720025
+v3#branch                          -0.00102501
+v2#branch                          -0.00102501
+ve#branch                                    0
+v1#branch                               -1e-07
+
+ Reference value :  1.13275e-03
+ Reference value :  2.76225e-03
+No. of Data Rows : 8042
+
+  Measurements for Transient Analysis
+
+unloaded            =  3.300000e+00
+off_before          =  0.000000e+00
+startup_90          =  5.540823e-04 targ=  1.555082e-03 trig=  1.001000e-03
+on_100ma            =  3.287795e+00
+off_after           =  3.758441e-15
+out_1ma             =  3.299940e+00
+out_500ma           =  3.270000e+00
+dropout_out         =  3.150000e+00
+dropout_recovery    =  3.270000e+00
+current_limit       =  7.200000e-01
+short_limit         =  3.550000e-01
+below_uvlo          =  0.000000e+00
+discharge_1e        =  1.197593e-04 targ=  3.129459e-03 trig=  3.009700e-03
+
+
+Total analysis time (seconds) = 0.710831
+
+Total elapsed time (seconds) = 0.713 
+
+Total DRAM available = 9967.234 MB.
+DRAM currently available = 5679.535 MB.
+Maximum ngspice program size =   22.266 MB.
+Current ngspice program size =    9.938 MB.
+
+Shared ngspice pages =    7.191 MB.
+Text (code) pages =    6.543 MB.
+Stack = 0 bytes.
+Library pages =    2.973 MB.
+
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: singular matrix:  check node xdischarge.soft
+
+Note: Source stepping completed

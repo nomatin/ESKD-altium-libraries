@@ -1,0 +1,283 @@
+[
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "npth_drill_width",
+    "index": 0,
+    "pad": "",
+    "attr": "NPTH",
+    "drill": [
+      0.3,
+      0.3
+    ],
+    "size": [
+      0.3,
+      0.3
+    ],
+    "pos": [
+      10.45,
+      5.45
+    ],
+    "drillshape": "1",
+    "paste": [
+      false,
+      false
+    ],
+    "mask": [
+      true,
+      true
+    ],
+    "copper": [
+      true,
+      true
+    ]
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "pth_slot_width",
+    "index": 1,
+    "pad": "3",
+    "attr": "PTH",
+    "drill": [
+      0.4,
+      0.7
+    ],
+    "size": [
+      0.6,
+      0.9
+    ],
+    "pos": [
+      8.45,
+      5.45
+    ],
+    "drillshape": "2",
+    "paste": [
+      false,
+      false
+    ],
+    "mask": [
+      true,
+      true
+    ],
+    "copper": [
+      true,
+      true
+    ]
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "pth_slot_ratio",
+    "index": 1,
+    "pad": "3",
+    "attr": "PTH",
+    "drill": [
+      0.4,
+      0.7
+    ],
+    "size": [
+      0.6,
+      0.9
+    ],
+    "pos": [
+      8.45,
+      5.45
+    ],
+    "drillshape": "2",
+    "paste": [
+      false,
+      false
+    ],
+    "mask": [
+      true,
+      true
+    ],
+    "copper": [
+      true,
+      true
+    ]
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "smd_no_paste_layer",
+    "index": 2,
+    "pad": "2",
+    "attr": "SMD",
+    "drill": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.9,
+      0.9
+    ],
+    "pos": [
+      6.43,
+      5.45
+    ],
+    "drillshape": "1",
+    "paste": [
+      false,
+      false
+    ],
+    "mask": [
+      true,
+      false
+    ],
+    "copper": [
+      true,
+      false
+    ]
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "silk_graphic_width",
+    "object": 3,
+    "side": "Top",
+    "width": 0.1
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "silk_to_open_mask",
+    "object": 0,
+    "side": "Top",
+    "distance": 0.0,
+    "nearest": "artwork",
+    "nearest_kind": "graphic",
+    "pairs": 1
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "silk_to_open_mask",
+    "object": 1,
+    "side": "Top",
+    "distance": 0.07507,
+    "nearest": "artwork",
+    "nearest_kind": "graphic",
+    "pairs": 1
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "silk_to_open_mask",
+    "object": 3,
+    "side": "Top",
+    "distance": 0.0,
+    "nearest": "1",
+    "nearest_kind": "pad",
+    "pairs": 2
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "silk_text_to_legend",
+    "side": "Top",
+    "object1": 0,
+    "object2": 1,
+    "distance": 0.0,
+    "role1": "text",
+    "role2": "shape"
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "mask_opening_gap",
+    "side": "Top",
+    "pad1": "2",
+    "pad2": "1",
+    "index1": 2,
+    "index2": 3,
+    "kind1": "pad",
+    "kind2": "pad",
+    "distance": 0.040035,
+    "relation": "different_net"
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "mask_to_foreign_copper_screen",
+    "side": "Top",
+    "pad1": "2",
+    "pad2": "1",
+    "index1": 2,
+    "index2": 3,
+    "distance": 0.060024
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "mask_to_foreign_copper_screen",
+    "side": "Top",
+    "pad1": "1",
+    "pad2": "2",
+    "index1": 3,
+    "index2": 2,
+    "distance": 0.060024
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "smd_copper_gap",
+    "side": "Top",
+    "pad1": "2",
+    "pad2": "1",
+    "index1": 2,
+    "index2": 3,
+    "distance": 0.080049
+  },
+  {
+    "key": [
+      "_synthetic_",
+      "intentional_violations"
+    ],
+    "ref": "X0001",
+    "code": "smd_no_actual_paste_aperture",
+    "pad": "2",
+    "index": 2,
+    "side": "Top"
+  }
+]

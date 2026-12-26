@@ -1,0 +1,7382 @@
+### U0012 LDK220M25R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0012 LDK220M25R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0012 LDK220M25R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0012 LDK220M25R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0012 LDK220M25R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0012 LDK220M25R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0012 LDK220M25R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0012 LDK220M25R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0012 LDK220M25R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0013 LDK220M27R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0013 LDK220M27R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0013 LDK220M27R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0013 LDK220M27R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0013 LDK220M27R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0013 LDK220M27R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0013 LDK220M27R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0013 LDK220M27R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0013 LDK220M27R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0014 LDK220M30R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0014 LDK220M30R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0014 LDK220M30R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0014 LDK220M30R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0014 LDK220M30R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0014 LDK220M30R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0014 LDK220M30R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0014 LDK220M30R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0014 LDK220M30R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0015 LDK220M32R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0015 LDK220M32R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0015 LDK220M32R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0015 LDK220M32R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0015 LDK220M32R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0015 LDK220M32R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0015 LDK220M32R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0015 LDK220M32R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0015 LDK220M32R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0016 LDK220M33R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0016 LDK220M33R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0016 LDK220M33R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0016 LDK220M33R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0016 LDK220M33R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+### U0016 LDK220M33R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0016 LDK220M33R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0016 LDK220M33R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0016 LDK220M33R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0016 LDK220M33R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0016 LDK220M33R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0017 LDK220M35R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0017 LDK220M35R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0017 LDK220M35R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0017 LDK220M35R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0017 LDK220M35R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0017 LDK220M35R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0017 LDK220M35R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0017 LDK220M35R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0017 LDK220M35R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0018 LDK220M36R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0018 LDK220M36R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0018 LDK220M36R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0018 LDK220M36R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0018 LDK220M36R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0018 LDK220M36R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0018 LDK220M36R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0018 LDK220M36R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0018 LDK220M36R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0019 LDK220M40R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0019 LDK220M40R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0019 LDK220M40R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+### U0019 LDK220M40R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0019 LDK220M40R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0019 LDK220M40R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0019 LDK220M40R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0019 LDK220M40R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0019 LDK220M40R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0020 LDK220M50R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0020 LDK220M50R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0020 LDK220M50R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0020 LDK220M50R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0020 LDK220M50R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0020 LDK220M50R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0020 LDK220M50R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0020 LDK220M50R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0020 LDK220M50R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0020 LDK220M50R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0020 LDK220M50R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0021 LDK220M-R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0021 LDK220M-R vref
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0021 LDK220M-R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0021 LDK220M-R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0021 LDK220M-R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0021 LDK220M-R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0021 LDK220M-R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0021 LDK220M-R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0021 LDK220M-R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0021 LDK220M-R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0022 LDK220U30R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0022 LDK220U30R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0022 LDK220U30R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0022 LDK220U30R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0022 LDK220U30R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0023 LDK220U33R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0023 LDK220U33R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0023 LDK220U33R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0023 LDK220U33R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0023 LDK220U33R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+### U0023 LDK220U33R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0023 LDK220U33R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0024 LDK220U50R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0024 LDK220U50R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0024 LDK220U50R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0024 LDK220U50R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0024 LDK220U50R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0024 LDK220U50R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0024 LDK220U50R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0025 LDK320AM-R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0025 LDK320AM-R vref
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0025 LDK320AM-R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0025 LDK320AM-R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0025 LDK320AM-R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0025 LDK320AM-R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0025 LDK320AM-R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0025 LDK320AM-R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0025 LDK320AM-R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0025 LDK320AM-R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0025 LDK320AM-R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0026 LDK320M-R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0026 LDK320M-R vref
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0026 LDK320M-R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0026 LDK320M-R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0026 LDK320M-R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0026 LDK320M-R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0026 LDK320M-R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0026 LDK320M-R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0026 LDK320M-R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0026 LDK320M-R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0026 LDK320M-R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0027 LDK320M18R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0027 LDK320M18R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0027 LDK320M18R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0027 LDK320M18R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0027 LDK320M18R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0027 LDK320M18R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0027 LDK320M18R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0027 LDK320M18R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0027 LDK320M18R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0027 LDK320M18R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0028 LDK320AM25R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0028 LDK320AM25R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0028 LDK320AM25R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+### U0028 LDK320AM25R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0028 LDK320AM25R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0028 LDK320AM25R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0028 LDK320AM25R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0028 LDK320AM25R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0028 LDK320AM25R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0028 LDK320AM25R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0029 LDK320M25R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0029 LDK320M25R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0029 LDK320M25R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+### U0029 LDK320M25R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0029 LDK320M25R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0029 LDK320M25R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0029 LDK320M25R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0029 LDK320M25R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0029 LDK320M25R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0029 LDK320M25R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0030 LDK320AM30R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0030 LDK320AM30R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0030 LDK320AM30R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0030 LDK320AM30R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0030 LDK320AM30R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0030 LDK320AM30R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0030 LDK320AM30R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0030 LDK320AM30R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0030 LDK320AM30R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0030 LDK320AM30R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0031 LDK320M30R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0031 LDK320M30R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0031 LDK320M30R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0031 LDK320M30R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0031 LDK320M30R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0031 LDK320M30R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0031 LDK320M30R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0031 LDK320M30R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0031 LDK320M30R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0031 LDK320M30R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0032 LDK320AM33R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0032 LDK320AM33R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0032 LDK320AM33R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0032 LDK320AM33R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0032 LDK320AM33R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0032 LDK320AM33R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0032 LDK320AM33R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0032 LDK320AM33R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0032 LDK320AM33R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0032 LDK320AM33R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0032 LDK320AM33R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0032 LDK320AM33R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0033 LDK320M33R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0033 LDK320M33R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0033 LDK320M33R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0033 LDK320M33R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0033 LDK320M33R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0033 LDK320M33R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0033 LDK320M33R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0033 LDK320M33R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0033 LDK320M33R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0033 LDK320M33R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0033 LDK320M33R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0033 LDK320M33R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0034 LDK320AM36R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0034 LDK320AM36R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0034 LDK320AM36R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0034 LDK320AM36R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0034 LDK320AM36R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0034 LDK320AM36R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0034 LDK320AM36R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0034 LDK320AM36R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0034 LDK320AM36R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0034 LDK320AM36R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0035 LDK320AM50R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0035 LDK320AM50R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0035 LDK320AM50R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0035 LDK320AM50R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0035 LDK320AM50R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0035 LDK320AM50R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0035 LDK320AM50R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0035 LDK320AM50R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0035 LDK320AM50R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0035 LDK320AM50R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0035 LDK320AM50R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0035 LDK320AM50R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0036 LDK320M50R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0036 LDK320M50R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0036 LDK320M50R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0036 LDK320M50R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0036 LDK320M50R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0036 LDK320M50R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0036 LDK320M50R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0036 LDK320M50R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0036 LDK320M50R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0036 LDK320M50R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0036 LDK320M50R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0036 LDK320M50R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0037 LDK320AM120R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0037 LDK320AM120R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R off
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R enlo
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R enhi
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0037 LDK320AM120R dis
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0038 LDK320AU33R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0038 LDK320AU33R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0038 LDK320AU33R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0038 LDK320AU33R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0038 LDK320AU33R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0038 LDK320AU33R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0038 LDK320AU33R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0038 LDK320AU33R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0039 LDK320AU50R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0039 LDK320AU50R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0039 LDK320AU50R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0039 LDK320AU50R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0039 LDK320AU50R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0039 LDK320AU50R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0039 LDK320AU50R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0039 LDK320AU50R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0040 LDK320ADU30R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0040 LDK320ADU30R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0040 LDK320ADU30R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0040 LDK320ADU30R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0040 LDK320ADU30R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0040 LDK320ADU30R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0041 LDK320ADU33R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0041 LDK320ADU33R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0041 LDK320ADU33R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0041 LDK320ADU33R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0041 LDK320ADU33R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0041 LDK320ADU33R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0041 LDK320ADU33R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0041 LDK320ADU33R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0042 LDK320ADU50R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0042 LDK320ADU50R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0042 LDK320ADU50R dropout 100 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0042 LDK320ADU50R dropout 200 mA
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 201
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0042 LDK320ADU50R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0042 LDK320ADU50R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0042 LDK320ADU50R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0042 LDK320ADU50R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0043 LDK320ADU120R nom
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0043 LDK320ADU120R ld200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0043 LDK320ADU120R iq0
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Note: Source stepping completed
+
+### U0043 LDK320ADU120R iq200
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0043 LDK320ADU120R isc
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0043 LDK320ADU120R isc16
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0012 LDK220M25R VEN sweep
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1001
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+### U0027 LDK320M18R VEN sweep
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1001
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+### U0028 LDK320AM25R VEN sweep
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1001
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+### U0012 LDK220M25R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      3.5
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    3.5
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0013 LDK220M27R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      3.7
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    3.7
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0014 LDK220M30R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        4
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      4
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0015 LDK220M32R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      4.2
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    4.2
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0016 LDK220M33R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      4.3
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    4.3
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0017 LDK220M35R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      4.5
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    4.5
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0018 LDK220M36R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      4.6
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    4.6
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0019 LDK220M40R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        5
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      5
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0020 LDK220M50R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        6
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      6
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3016
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0021 LDK220M-R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                    4.318
+out_s                                        0
+adj_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                  4.318
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                              1e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                      -9.99999e-08
+vg_s#branch                       -9.99999e-08
+
+
+No. of Data Rows : 3020
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0022 LDK220U30R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3020
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0023 LDK220U33R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3022
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0024 LDK220U50R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.gdischarge_int1                           0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgdischarge#branch                      0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3021
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0025 LDK320AM-R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                     4.36
+out_s                                        0
+adj_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                   4.36
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3020
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0026 LDK320M-R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                    4.318
+out_s                                        0
+adj_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                  4.318
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3020
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0027 LDK320M18R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      2.8
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    2.8
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3016
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0028 LDK320AM25R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      3.5
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    3.5
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0029 LDK320M25R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      3.5
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    3.5
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0030 LDK320AM30R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        4
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      4
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0031 LDK320M30R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        4
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      4
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0032 LDK320AM33R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      4.3
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    4.3
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0033 LDK320M33R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      4.3
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    4.3
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0034 LDK320AM36R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                      4.6
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                    4.6
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3017
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0035 LDK320AM50R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        6
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      6
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3016
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0036 LDK320M50R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        6
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      6
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3016
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0037 LDK320AM120R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                       13
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+en_s                                         0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                     13
+xs.gpass_int1                                0
+xs.giq_int1                              2e-07
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+ven_s#branch                                 0
+vin_s#branch                            -2e-07
+vg_s#branch                             -2e-07
+
+
+No. of Data Rows : 3022
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0038 LDK320AU33R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3022
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0039 LDK320AU50R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3021
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0040 LDK320ADU30R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3020
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0041 LDK320ADU33R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3022
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0042 LDK320ADU50R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3021
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### U0043 LDK320ADU120R start-up
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ret_s                                        0
+vin_s                                        0
+out_s                                        0
+xs.enabled                                   0
+xs.eenable_int1                              0
+xs.soft                                      0
+xs.gsoft_int1                                0
+xs.in_s                                      0
+xs.gpass_int1                                0
+xs.giq_int1                                  0
+xs.giqload_int1                              0
+xs.giqcomp_int1                              0
+b.xs.bgiqcomp#branch                         0
+b.xs.bgiqload#branch                         0
+b.xs.bgiq#branch                             0
+b.xs.bgpass#branch                           0
+b.xs.bgsoft#branch                           0
+b.xs.beenable#branch                         0
+e.xs.eenable#branch                          0
+vin_s#branch                                 0
+vg_s#branch                                  0
+
+
+No. of Data Rows : 3021
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+
+### probe: LDK320 fixed + ideal 100 mA current sink
+
+Note: No compatibility mode selected!
+
+
+Circuit: ldk
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ngspice-44.2 done
+
+Warning: can't find the initialization file spinit.
+Note: Starting dynamic gmin stepping
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully

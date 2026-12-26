@@ -76,3 +76,5 @@ STEP `3D/Ferrite_Beads/IND_2012_TDK.step` и `IND_BLM21_MUR.step` получен
 26.12.2026 пять извлечённых архивных PcbLib Bourns/CP2102/GCT/ISOW восстановлены побайтно из сохранённых ZIP; ни один активный каталожный ID на них не ссылается. Активные производные остаются в основных MY_LIB. См. QA/2026-12-26/ARCHIVE_PROVENANCE.md.
 
 26.12.2026 дополнительно сохранён официальный чертёж Kycon KPJX-4S-S, Rev A17: https://www.kycon.com/Pub_Eng_Draw/KPJX-4S-S.pdf, права на документ сохраняются за Kycon.
+
+26.12.2026 (повторная ревизия): сохранён локальный исторический паспорт ADuM3160 Rev. C (03.2014), копия производителя с обложкой дистрибьютора [HEStore](https://www.hestore.eu/en/prod_getfile.php?id=19766), Datasheets/Analog_Devices/ADuM3160_RevC_HEStore.pdf. Права на документ сохраняются за Analog Devices; Rev. D остаётся основной ссылкой каталога.
