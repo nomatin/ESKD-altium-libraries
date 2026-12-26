@@ -1,0 +1,238 @@
+{
+  "active_2L": {
+    "footprints": 444,
+    "pads": 9174,
+    "dimensions": [
+      458.60499999999996,
+      555.3299999999998
+    ],
+    "errors": [],
+    "library_edge_items": [],
+    "drc_total": 265,
+    "drc": {
+      "annular_width": 34,
+      "hole_clearance": 8,
+      "padstack": 199,
+      "solder_mask_bridge": 24
+    },
+    "unconnected": 0,
+    "supp": {
+      "intent_check_smd_paste_empty_margin": 8,
+      "mask_opening_gap_lt_010": 28,
+      "npth_slot_width_lt_100": 8,
+      "pth_slot_length_lt_2xwidth": 10,
+      "smd_no_mask_layer": 2
+    },
+    "affected": {
+      "annular_width": 3,
+      "hole_clearance": 4,
+      "padstack": 7,
+      "solder_mask_bridge": 1,
+      "supp:intent_check_smd_paste_empty_margin": 5,
+      "supp:mask_opening_gap_lt_010": 2,
+      "supp:npth_slot_width_lt_100": 6,
+      "supp:pth_slot_length_lt_2xwidth": 3,
+      "supp:smd_no_mask_layer": 1
+    },
+    "cross_footprint_markers": 0
+  },
+  "active_4L": {
+    "footprints": 444,
+    "pads": 9174,
+    "dimensions": [
+      458.60499999999996,
+      555.3299999999998
+    ],
+    "errors": [],
+    "library_edge_items": [],
+    "drc_total": 263,
+    "drc": {
+      "annular_width": 32,
+      "hole_clearance": 8,
+      "padstack": 199,
+      "solder_mask_bridge": 24
+    },
+    "unconnected": 0,
+    "supp": {
+      "intent_check_smd_paste_empty_margin": 8,
+      "npth_slot_width_lt_100": 8,
+      "pth_slot_length_lt_2xwidth": 10,
+      "mask_opening_gap_lt_010": 28,
+      "smd_no_mask_layer": 2
+    },
+    "affected": {
+      "annular_width": 2,
+      "hole_clearance": 4,
+      "padstack": 8,
+      "solder_mask_bridge": 1,
+      "supp:intent_check_smd_paste_empty_margin": 5,
+      "supp:npth_slot_width_lt_100": 6,
+      "supp:pth_slot_length_lt_2xwidth": 3,
+      "supp:mask_opening_gap_lt_010": 2,
+      "supp:smd_no_mask_layer": 1
+    },
+    "cross_footprint_markers": 0
+  },
+  "unused_2L": {
+    "footprints": 344,
+    "pads": 2639,
+    "dimensions": [
+      464.39949999999976,
+      211.27514000000002
+    ],
+    "errors": [],
+    "library_edge_items": [
+      [
+        "X0158",
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "USB_Micro-B_FCI_SMD"
+      ],
+      [
+        "X0159",
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "USB_Micro-B_Molex_SMD"
+      ]
+    ],
+    "drc_total": 708,
+    "drc": {
+      "annular_width": 12,
+      "hole_clearance": 6,
+      "clearance": 28,
+      "shorting_items": 45,
+      "padstack_invalid": 17,
+      "padstack": 97,
+      "hole_to_hole": 4,
+      "item_on_disabled_layer": 26,
+      "silk_over_copper": 11,
+      "solder_mask_bridge": 199,
+      "silk_overlap": 52,
+      "text_thickness": 131,
+      "text_height": 67,
+      "mirrored_text_on_front_layer": 10,
+      "nonmirrored_text_on_back_layer": 3
+    },
+    "unconnected": 0,
+    "supp": {
+      "silk_graphic_width_lt_015": 2026,
+      "silk_text_height_lt_1": 67,
+      "silk_to_mask_lt_015": 121,
+      "mask_opening_gap_lt_010": 328,
+      "silk_text_width_lt_015": 94,
+      "intent_check_smd_paste_empty_margin": 114,
+      "smd_no_paste_layer": 18,
+      "smd_no_mask_layer": 23,
+      "minimum_smd_pad_dimension_lt_025": 36,
+      "pth_slot_length_lt_2xwidth": 8
+    },
+    "affected": {
+      "annular_width": 2,
+      "hole_clearance": 3,
+      "clearance": 8,
+      "shorting_items": 11,
+      "padstack_invalid": 7,
+      "padstack": 24,
+      "hole_to_hole": 1,
+      "item_on_disabled_layer": 5,
+      "silk_over_copper": 10,
+      "solder_mask_bridge": 19,
+      "silk_overlap": 15,
+      "text_thickness": 65,
+      "text_height": 35,
+      "mirrored_text_on_front_layer": 5,
+      "nonmirrored_text_on_back_layer": 3,
+      "supp:silk_graphic_width_lt_015": 235,
+      "supp:silk_text_height_lt_1": 35,
+      "supp:silk_to_mask_lt_015": 44,
+      "supp:silk_near": 35,
+      "supp:mask_opening_gap_lt_010": 24,
+      "supp:silk_text_width_lt_015": 36,
+      "supp:intent_check_smd_paste_empty_margin": 22,
+      "supp:silk_overlap": 10,
+      "supp:smd_no_paste_layer": 6,
+      "supp:smd_no_mask_layer": 9,
+      "supp:minimum_smd_pad_dimension_lt_025": 4,
+      "supp:pth_slot_length_lt_2xwidth": 3
+    },
+    "cross_footprint_markers": 0
+  },
+  "unused_4L": {
+    "footprints": 344,
+    "pads": 2639,
+    "dimensions": [
+      464.39949999999976,
+      211.27514000000002
+    ],
+    "errors": [],
+    "library_edge_items": [
+      [
+        "X0158",
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "USB_Micro-B_FCI_SMD"
+      ],
+      [
+        "X0159",
+        "Footprints/PBL - SMD Packages.PcbLib",
+        "USB_Micro-B_Molex_SMD"
+      ]
+    ],
+    "drc_total": 674,
+    "drc": {
+      "annular_width": 4,
+      "hole_clearance": 6,
+      "clearance": 43,
+      "shorting_items": 30,
+      "padstack_invalid": 17,
+      "padstack": 97,
+      "hole_to_hole": 4,
+      "silk_over_copper": 11,
+      "solder_mask_bridge": 199,
+      "silk_overlap": 52,
+      "text_thickness": 131,
+      "text_height": 67,
+      "nonmirrored_text_on_back_layer": 3,
+      "mirrored_text_on_front_layer": 10
+    },
+    "unconnected": 0,
+    "supp": {
+      "silk_graphic_width_lt_015": 2026,
+      "silk_text_width_lt_015": 94,
+      "silk_text_height_lt_1": 67,
+      "silk_to_mask_lt_015": 121,
+      "smd_no_paste_layer": 18,
+      "minimum_smd_pad_dimension_lt_025": 36,
+      "smd_no_mask_layer": 23,
+      "intent_check_smd_paste_empty_margin": 114,
+      "mask_opening_gap_lt_010": 328,
+      "pth_slot_length_lt_2xwidth": 8
+    },
+    "affected": {
+      "annular_width": 1,
+      "hole_clearance": 3,
+      "clearance": 10,
+      "shorting_items": 9,
+      "padstack_invalid": 7,
+      "padstack": 24,
+      "hole_to_hole": 1,
+      "silk_over_copper": 10,
+      "solder_mask_bridge": 19,
+      "silk_overlap": 15,
+      "text_thickness": 65,
+      "text_height": 35,
+      "nonmirrored_text_on_back_layer": 3,
+      "mirrored_text_on_front_layer": 5,
+      "supp:silk_graphic_width_lt_015": 235,
+      "supp:silk_text_width_lt_015": 36,
+      "supp:silk_text_height_lt_1": 35,
+      "supp:silk_to_mask_lt_015": 44,
+      "supp:silk_near": 35,
+      "supp:smd_no_paste_layer": 6,
+      "supp:minimum_smd_pad_dimension_lt_025": 4,
+      "supp:smd_no_mask_layer": 9,
+      "supp:intent_check_smd_paste_empty_margin": 22,
+      "supp:mask_opening_gap_lt_010": 24,
+      "supp:silk_overlap": 10,
+      "supp:pth_slot_length_lt_2xwidth": 3
+    },
+    "cross_footprint_markers": 0
+  }
+}

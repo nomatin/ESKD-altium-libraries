@@ -1,0 +1,313 @@
+{
+  "engine": "** ngspice-44.2 : Circuit level simulation program",
+  "spec_sha256": "39d9c20f498efdbac02d41cd3b3e0eec561b303d20ae544b817171cd9574870a",
+  "scope": "External ngspice model check, not measured characteristics or MixedSim validation",
+  "count": 16,
+  "passed": 16,
+  "rows": [
+    {
+      "id": "VD0088",
+      "model_sha256": "b3eaef141e9b4ae0661b68435fd7ef64effffe079dc0b00eb86c6e9222b5e4b0",
+      "VZ_2mA_V": 55.999999999503075,
+      "SZ_5mA_mV_K": 57.99999999999983,
+      "rdif_low_ohm": 352.132752114187,
+      "rdif_high_ohm": 80.09855570101365,
+      "IR_A": 2.866147128448647e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0089",
+      "model_sha256": "2129b0a57bd1124bcfa050e771883b725817824b624c9d6ca91651d97fb22f1b",
+      "VZ_2mA_V": 61.99999999825255,
+      "SZ_5mA_mV_K": 65.19999999999726,
+      "rdif_low_ohm": 382.3633067625564,
+      "rdif_high_ohm": 94.95858708525871,
+      "IR_A": 2.9081471304198704e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0090",
+      "model_sha256": "37241a50e998bc460f91a99e39858d4f8bdf5c7fc3af631b44d60f7d3e0f2217",
+      "VZ_2mA_V": 67.99999999825248,
+      "SZ_5mA_mV_K": 72.69999999999754,
+      "rdif_low_ohm": 382.3457046010503,
+      "rdif_high_ohm": 94.95858737018635,
+      "IR_A": 2.950147131755943e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0091",
+      "model_sha256": "ce0b5e73dfcc321f4a87acb2ef65b00408a80f2f4675bd4ba780241c7a8e6ac3",
+      "VZ_2mA_V": 74.99999999952084,
+      "SZ_5mA_mV_K": 80.99999999996044,
+      "rdif_low_ohm": 309.98687568768446,
+      "rdif_high_ohm": 85.44862100485773,
+      "IR_A": 2.9991471328215376e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0117",
+      "model_sha256": "19e96a71e53d368a22156f5900e25dc4aa21242148cc366c1b697cd6cb0508e8",
+      "VZ_2mA_V": 26.99999999999054,
+      "SZ_5mA_mV_K": 23.349999999997095,
+      "rdif_low_ohm": 153.89526666087505,
+      "rdif_high_ohm": 38.219726698116574,
+      "IR_A": 2.663147069100517e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0118",
+      "model_sha256": "e3997a0f8858775b8f5a602f937cdb47ce742b82d6ac641507026075d942aa1c",
+      "VZ_2mA_V": 29.99999999949374,
+      "SZ_5mA_mV_K": 26.899999999997704,
+      "rdif_low_ohm": 153.8952708610708,
+      "rdif_high_ohm": 38.219726718935476,
+      "IR_A": 2.684147087214017e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0119",
+      "model_sha256": "4648c499f071e9f193f362822350b4c91ee603c883e6654946457f200cc86d95",
+      "VZ_2mA_V": 32.999999999493895,
+      "SZ_5mA_mV_K": 30.400000000000205,
+      "rdif_low_ohm": 153.89529278913017,
+      "rdif_high_ohm": 38.21972673982543,
+      "IR_A": 2.705147099331448e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0120",
+      "model_sha256": "6f9c671ba7d31e6aa3bdfa7bb889679b72125c074f015e88732ac199ad5a620b",
+      "VZ_2mA_V": 35.999999998855024,
+      "SZ_5mA_mV_K": 33.900000000002706,
+      "rdif_low_ohm": 237.49903223979626,
+      "rdif_high_ohm": 49.93694044550523,
+      "IR_A": 2.7261471077420936e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0121",
+      "model_sha256": "fd0d65d50040820eeaf16050719ad740caaf2d9a3741f4dc5cd01e2df3cfe565",
+      "VZ_2mA_V": 38.99999999926627,
+      "SZ_5mA_mV_K": 37.30000000000189,
+      "rdif_low_ohm": 285.0020460883229,
+      "rdif_high_ohm": 58.27367174504161,
+      "IR_A": 2.747147113761582e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0122",
+      "model_sha256": "39b6590c90ca7a79a9c8598a234e1e725ce89827cf67e165716c8c612c61bf94",
+      "VZ_2mA_V": 42.99999999940687,
+      "SZ_5mA_mV_K": 42.099999999997806,
+      "rdif_low_ohm": 308.75524509994534,
+      "rdif_high_ohm": 62.671123689810315,
+      "IR_A": 2.7751471193930096e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0123",
+      "model_sha256": "3719f523087043f5aac324c3a3a8f3be93f12e7a6bc7b6fd993ac2c7c6ce6cbe",
+      "VZ_2mA_V": 46.99999999940311,
+      "SZ_5mA_mV_K": 46.90000000000083,
+      "rdif_low_ohm": 308.75925583018216,
+      "rdif_high_ohm": 62.671123739193035,
+      "IR_A": 2.8031471232684193e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0124",
+      "model_sha256": "375cffa7345ed678e812baf74bc8970d9cb8f2a1b601da1c2e812e2fbc964ffe",
+      "VZ_2mA_V": 50.99999999951106,
+      "SZ_5mA_mV_K": 51.90000000000339,
+      "rdif_low_ohm": 332.5264012516982,
+      "rdif_high_ohm": 67.16693145214947,
+      "IR_A": 2.831147126022234e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0125",
+      "model_sha256": "adf5c1380ee6e893ca0373c144c5c6cc2023606249d084753c098f937ba2bd1e",
+      "VZ_2mA_V": 55.999999999503075,
+      "SZ_5mA_mV_K": 57.99999999999983,
+      "rdif_low_ohm": 352.132752114187,
+      "rdif_high_ohm": 80.09855570101365,
+      "IR_A": 2.866147128448647e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0126",
+      "model_sha256": "5dc33225faefb789f32f0c8071fb65eb725fa1c42c420d89d60acdfd7c9c8b66",
+      "VZ_2mA_V": 61.99999999825255,
+      "SZ_5mA_mV_K": 65.19999999999726,
+      "rdif_low_ohm": 382.3633067625564,
+      "rdif_high_ohm": 94.95858708525871,
+      "IR_A": 2.9081471304198704e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0127",
+      "model_sha256": "e8bcd1875d7b882c8589cbd39e7d7180290d6af5cfebeb96ddc93a4988277c2b",
+      "VZ_2mA_V": 67.99999999825248,
+      "SZ_5mA_mV_K": 72.69999999999754,
+      "rdif_low_ohm": 382.3457046010503,
+      "rdif_high_ohm": 94.95858737018635,
+      "IR_A": 2.950147131755943e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "VD0128",
+      "model_sha256": "d4f7f0f34f80c4f165c164731cbb394131bdabadc66fe78c45c588bb4049fb82",
+      "VZ_2mA_V": 74.99999999952084,
+      "SZ_5mA_mV_K": 80.99999999996044,
+      "rdif_low_ohm": 309.98687568768446,
+      "rdif_high_ohm": 85.44862100485773,
+      "IR_A": 2.9991471328215376e-10,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

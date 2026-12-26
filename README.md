@@ -13,14 +13,14 @@ Both catalogs use the same catalog IDs and manufacturer part numbers (MPNs). Eac
 
 ## Library contents
 
-As of November 25, 2026, each catalog contains **1,983 components**, of which **1,581 have a SPICE model linked**. The table counts each component once.
+As of December 26, 2026, each catalog contains **2,003 components**, of which **1,581 have a SPICE model linked**. The table counts each component once.
 
 | Category | Components | SPICE coverage | Representative parts and series |
 |---|---:|---:|---|
 | Resistors | 592 | 592 / 592 (100%) | YAGEO RC, Vishay WSK2512 |
 | Capacitors | 578 | 578 / 578 (100%) | YAGEO CC X7R, C0G (NP0) |
 | Diodes | 235 | 235 / 235 (100%) | Vishay, Nexperia, Diotec, Yangjie |
-| Connectors | 395 | 0 / 395 (0%) | GCT, CONNFLY, JST PH/XH, AMASS XT30/XT60/XT90 and MR30/MR60 (37 parts with STEP models) |
+| Connectors | 414 | 0 / 414 (0%) | GCT, CONNFLY, JST PH/XH, AMASS XT30/XT60/XT90 and MR30/MR60 (shared STEP references) |
 | Ferrite beads | 78 | 78 / 78 (100%) | TDK, Murata |
 | LEDs | 13 | 13 / 13 (100%) | Oasistek |
 | ICs | 41 | 38 / 41 (93%) | CP2102N-A02-GQFN24, ISOW1432DFMR, USBLC6-2SC6, CDSOT23-SM712, 74HC1G08GW, TLV75533PDBVR, ADUM3160BRWZ, MCP3911A0-E/SS, STM32G0B1CBT6, LDK220, LDK320 |
@@ -30,9 +30,12 @@ As of November 25, 2026, each catalog contains **1,983 components**, of which **
 | Crystals | 25 | 25 / 25 (100%) | YXC YSX321SL |
 | Modules | 1 | 1 / 1 (100%) | MORNSUN F0505XT-1WR3 |
 | Inductors | 12 | 12 / 12 (100%) | TDK VLS3012HBX-N |
-| **Total** | **1,983** | **1,581 / 1,983 (79.7%)** | |
+| Net ties | 1 | 0 / 1 (0%) | Two-net copper tie |
+| **Total** | **2,003** | **1,581 / 2,003 (78.9%)** | |
 
 Both workbooks contain component parameters. Local datasheets are in `Datasheets/`.
+
+See [footprint and release rules](FOOTPRINT_RULES.md) for geometry, drawing verification, and the low-cost DFM profile. [Revision QA (2026-12-26)](QA/2026-12-26/README.md) records independent tests and remaining limitations.
 
 ## Installation
 
@@ -65,7 +68,7 @@ Reopen the installed DbLib files after updating. Both catalogs are available on 
 
 ## SPICE
 
-Both databases use the same models for all cataloged resistors, capacitors, diodes, LEDs, ferrite beads, and crystals, as well as the 2N7002 transistor and 38 ICs. Independent datasheet behavioral models cover all 32 LDK220/LDK320 regulator positions in five subcircuits ([regulator models](Simulation/Regulators/README.md)). The [74HC1G08GW](Simulation/Logic/MY_LIB_74HC1G08_DS.ckt) uses a simplified behavioral AND gate model at 25 °C. The ISOW1432DFMR uses a simplified functional model of its DC/DC converter, RS-485 interface, and GPIO.
+Both databases use the same models for all cataloged resistors, capacitors, diodes, LEDs, ferrite beads, and crystals, as well as nine transistors, 12 inductors, one module and 38 ICs. Independent datasheet behavioral models cover all 32 LDK220/LDK320 regulator positions in shared subcircuits ([regulator models](Simulation/Regulators/README.md)). The [74HC1G08GW](Simulation/Logic/MY_LIB_74HC1G08_DS.ckt) uses a simplified behavioral AND gate model at 25 °C. The ISOW1432DFMR uses a simplified functional model of its DC/DC converter, RS-485 interface, and GPIO.
 
 Test results are documented for each group. Some models have standalone MixedSim results. The TDK AT000 and Murata ferrite bead models were also compared with official manufacturer models in ngspice. These tests cover simulation. Placement through the DbLib interface is outside their scope.
 

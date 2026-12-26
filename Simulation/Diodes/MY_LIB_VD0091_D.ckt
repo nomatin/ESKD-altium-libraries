@@ -1,6 +1,6 @@
-* Native AD24.4 NSX probe: TBV1 had no effect; TCV applies breakdown temperature shift.
-* NBV constrained by both datasheet rdif maxima and IR<=5e-08A at VR=52.5V; 5% guard. Local rdif<=175ohm at 0.002A, not an exact measured knee.
-* SZ scenario: midpoint of datasheet range [73.4,88.6]mV/K at 0.002A. Not typical/measured; no tolerance sweep. TCV (MixedSim, V/K, BV(T)=BV-TCV*(T-25)) locally calibrated at 25C; linear extrapolation not a measured full-temperature curve.
+* Historical AD24.4 NSX probe (predecessor model): TBV1 had no effect; TCV applies breakdown temperature shift.
+* NBV constrained by both datasheet rdif maxima and IR<=5e-08A at VR=52.5V. Datasheet rdif<= 400ohm at 0.0005A and <= 175ohm at 0.002A. VZ nominal calibrated separately at 0.002A. Rechecked using ngspice 44.2; not an exact measured knee.
+* SZ scenario: midpoint of datasheet range [73.4,88.6]mV/K at 0.005A (datasheet condition). TCV locally recalibrated 25 to 26C with ngspice 44.2 only; fresh MixedSim not run. Not typical/measured; no tolerance sweep or full-temperature validation.
 * BZT52-B75 | Nexperia
 * Source: Datasheets/Diodes/BZT52_B_Nexperia.pdf
 * Revision: Rev. 2, 06-Feb-2024; B selection
@@ -8,5 +8,5 @@
 * VF anchors (A,V): [[0.01, 0.9]]
 .SUBCKT MY_LIB_VD0091_D A K
 Dcore A K CORE
-.MODEL CORE D (IS=2.47414713594e-10 N=2 RS=0 TNOM=25 CJO=3.5e-11 VJ=1 M=0.5 BV=74.999934171508 IBV=0.002 NBV=7.3951314544077 TCV=-0.0809946284099585)
+.MODEL CORE D (IS=2.47414713594e-10 N=2 RS=0 TNOM=25 CJO=3.5e-11 VJ=1 M=0.5 BV=74.9974425830663 IBV=0.002 NBV=6.65561830896693 TCV=-0.0787173738307204)
 .ENDS MY_LIB_VD0091_D

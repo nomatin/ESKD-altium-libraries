@@ -9,3 +9,5 @@ The PcbLib has no embedded 3D models. STEP AP214 was selected, but Ultra Librari
 Footprint has been downloaded intact; geometric validation against the manufacturer drawing has not been performed.
 
 Update 2026-10-21: standalone STEP retrieved from third-party KiCad library, saved in MY_LIB/3D/GCT_USB4110-GF-A; see its SOURCE.txt. Independent footprint review: work/USB4110-GF-A_footprint_review.md.
+
+Update 2026-12-26: the active footprint is Footprints/MY_LIB_Connectors_GCT.PcbLib, USB4110-GF-A_GCT. Its embedded model was verified byte-for-byte against the referenced standalone STEP in the repository. The original source result above is historical. The manufacturer drawing was reviewed during the audit: land/drill differences due to mil conversion are within the drawing tolerance. The original archive is retained unchanged. Native Altium CAM was not run.

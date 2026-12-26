@@ -870,7 +870,7 @@ Options=FieldName=Транзисторы$.ChannelType|TableNameOnly=Транзисторы$|FieldNameO
 [FieldMap358]
 Options=FieldName=Транзисторы$.Comment|TableNameOnly=Транзисторы$|FieldNameOnly=Comment|FieldType=1|ParameterName=Comment|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap359]
-Options=FieldName=Транзисторы$.Description|TableNameOnly=Транзисторы$|FieldNameOnly=Description|FieldType=1|ParameterName=Description|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+Options=FieldName=Транзисторы$.Description|TableNameOnly=Транзисторы$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap360]
 Options=FieldName=Транзисторы$.Datasheet|TableNameOnly=Транзисторы$|FieldNameOnly=Datasheet|FieldType=1|ParameterName=Datasheet|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap361]
@@ -984,7 +984,7 @@ Options=FieldName=Кварцевые резонаторы$.Footprint Path|TableNameOnly=Кварцевые р
 [FieldMap412]
 Options=FieldName=Кварцевые резонаторы$.Comment|TableNameOnly=Кварцевые резонаторы$|FieldNameOnly=Comment|FieldType=1|ParameterName=Comment|VisibleOnAdd=True|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap413]
-Options=FieldName=Кварцевые резонаторы$.Description|TableNameOnly=Кварцевые резонаторы$|FieldNameOnly=Description|FieldType=1|ParameterName=Description|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+Options=FieldName=Кварцевые резонаторы$.Description|TableNameOnly=Кварцевые резонаторы$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap414]
 Options=FieldName=Кварцевые резонаторы$.Notes|TableNameOnly=Кварцевые резонаторы$|FieldNameOnly=Notes|FieldType=1|ParameterName=Notes|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap415]
@@ -1322,3 +1322,21 @@ Options=FieldName=Специальные символы$.Footprint Ref|TableNameOnly=Специальные с
 Options=FieldName=Специальные символы$.Footprint Path|TableNameOnly=Специальные символы$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap569]
 Options=FieldName=Специальные символы$.Notes|TableNameOnly=Специальные символы$|FieldNameOnly=Notes|FieldType=1|ParameterName=Notes|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap570]
+Options=FieldName=Разъёмы$.Notes_2|TableNameOnly=Разъёмы$|FieldNameOnly=Notes_2|FieldType=1|ParameterName=Notes_2|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap571]
+Options=FieldName=Ферриты$.Notes_2|TableNameOnly=Ферриты$|FieldNameOnly=Notes_2|FieldType=1|ParameterName=Notes_2|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap572]
+Options=FieldName=Транзисторы$.RdsOnMaxOhm5VTestVgsAbsV|TableNameOnly=Транзисторы$|FieldNameOnly=RdsOnMaxOhm5VTestVgsAbsV|FieldType=1|ParameterName=RdsOnMaxOhm5VTestVgsAbsV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap573]
+Options=FieldName=Диоды$.ReverseRepetitivePeakV|TableNameOnly=Диоды$|FieldNameOnly=ReverseRepetitivePeakV|FieldType=1|ParameterName=ReverseRepetitivePeakV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap574]
+Options=FieldName=Диоды$.ReverseDCVoltageMaxV|TableNameOnly=Диоды$|FieldNameOnly=ReverseDCVoltageMaxV|FieldType=1|ParameterName=ReverseDCVoltageMaxV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap575]
+Options=FieldName=Транзисторы$.CapacitanceRatingBasis|TableNameOnly=Транзисторы$|FieldNameOnly=CapacitanceRatingBasis|FieldType=1|ParameterName=CapacitanceRatingBasis|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap576]
+Options=FieldName=Резисторы$.DatasheetRevision|TableNameOnly=Резисторы$|FieldNameOnly=DatasheetRevision|FieldType=1|ParameterName=DatasheetRevision|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap577]
+Options=FieldName=Конденсаторы$.DatasheetRevision|TableNameOnly=Конденсаторы$|FieldNameOnly=DatasheetRevision|FieldType=1|ParameterName=DatasheetRevision|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap578]
+Options=FieldName=Резисторы$.RatedWorkingVoltageAt70CV|TableNameOnly=Резисторы$|FieldNameOnly=RatedWorkingVoltageAt70CV|FieldType=1|ParameterName=RatedWorkingVoltageAt70CV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0

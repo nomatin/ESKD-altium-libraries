@@ -732,6 +732,42 @@
           "width": 460
         }
       ]
+    },
+    {
+      "stem": "MY_LIB",
+      "sheet": "Специальные символы",
+      "columns": [
+        {
+          "name": "ID",
+          "width": 75
+        },
+        {
+          "name": "Comment",
+          "width": 130
+        },
+        {
+          "name": "Description",
+          "width": 460
+        }
+      ]
+    },
+    {
+      "stem": "MY_LIB_IEC",
+      "sheet": "IEC Special Symbols",
+      "columns": [
+        {
+          "name": "ID",
+          "width": 75
+        },
+        {
+          "name": "Comment",
+          "width": 130
+        },
+        {
+          "name": "Description",
+          "width": 460
+        }
+      ]
     }
   ]
 }

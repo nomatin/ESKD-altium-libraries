@@ -36,7 +36,7 @@ Sources:
 | LDK320 | ST DS11321 Rev 13, June 2025 | Tables 6 and 7; Figure 13 (VEN threshold); Figure 22 (SOA current limit) |
 
 File: `MY_LIB_LDK_REGULATORS_DS.ckt`, 247 lines.
-SHA-256: `6EF3A57C7429D8C5DBBB02FA0FD7DC3FA30F33EB8601BDAEFE12DEA3E103B32`.
+SHA-256: `6EF3A57C7429D8C5DBBB02FA0FD7DC3FA30F33EB8601BDAEFE12DEA3E1033B32`.
 
 ## Dialect
 
@@ -238,6 +238,15 @@ Tests and saved reports are published in this directory, next to the model:
   `Results/sifter_ldk*`. **7/7 tests PASS** with Altium Designer 24.4.1.13.
 - `Results/ldk_validation.json` — consolidated machine-readable summary,
   including model SHA-256, check counts, criteria basis and findings.
+  This is historical native-validation evidence. Its recorded specification hash
+  4f2939b42bac839804562521ae62b960ac747257a558673bb04727a2031d3d74
+  does not match the currently published JSON specification.
+  An independent recheck of all 32 variants using the current specification
+  9b8b935475931ff2a51736d02b9bd7dab8c283dd70b979d873285636e9743c45, the unchanged model, and the same acceptance
+  suite on Linux ngspice 44.2 CLI passed 369/369 checks. See
+  Results/ngspice_ldk_acceptance_recheck_2026-12-26.json and the associated log.
+  This does not imply a new MixedSim run; the original MixedSim and historical
+  reports remain unmodified.
 
 Known findings (documented, not silently fixed): in ngspice `.op`, LDK320 fixed
 subcircuits with an ideal current-sink load can fall back to a non-physical

@@ -850,7 +850,7 @@ Options=FieldName=IEC Transistors$.ChannelType|TableNameOnly=IEC Transistors$|Fi
 [FieldMap348]
 Options=FieldName=IEC Transistors$.Comment|TableNameOnly=IEC Transistors$|FieldNameOnly=Comment|FieldType=1|ParameterName=Comment|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap349]
-Options=FieldName=IEC Transistors$.Description|TableNameOnly=IEC Transistors$|FieldNameOnly=Description|FieldType=1|ParameterName=Description|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+Options=FieldName=IEC Transistors$.Description|TableNameOnly=IEC Transistors$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap350]
 Options=FieldName=IEC Transistors$.Datasheet|TableNameOnly=IEC Transistors$|FieldNameOnly=Datasheet|FieldType=1|ParameterName=Datasheet|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap351]
@@ -962,7 +962,7 @@ Options=FieldName=IEC Crystals$.Footprint Path|TableNameOnly=IEC Crystals$|Field
 [FieldMap401]
 Options=FieldName=IEC Crystals$.Comment|TableNameOnly=IEC Crystals$|FieldNameOnly=Comment|FieldType=1|ParameterName=Comment|VisibleOnAdd=True|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap402]
-Options=FieldName=IEC Crystals$.Description|TableNameOnly=IEC Crystals$|FieldNameOnly=Description|FieldType=1|ParameterName=Description|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+Options=FieldName=IEC Crystals$.Description|TableNameOnly=IEC Crystals$|FieldNameOnly=Description|FieldType=1|ParameterName=[Description]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap403]
 Options=FieldName=IEC Crystals$.Notes|TableNameOnly=IEC Crystals$|FieldNameOnly=Notes|FieldType=1|ParameterName=Notes|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap404]
@@ -1296,3 +1296,21 @@ Options=FieldName=IEC Special Symbols$.Footprint Ref|TableNameOnly=IEC Special S
 Options=FieldName=IEC Special Symbols$.Footprint Path|TableNameOnly=IEC Special Symbols$|FieldNameOnly=Footprint Path|FieldType=1|ParameterName=[Footprint Path]|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
 [FieldMap556]
 Options=FieldName=IEC Special Symbols$.Notes|TableNameOnly=IEC Special Symbols$|FieldNameOnly=Notes|FieldType=1|ParameterName=Notes|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap557]
+Options=FieldName=IEC Connectors$.Notes_2|TableNameOnly=IEC Connectors$|FieldNameOnly=Notes_2|FieldType=1|ParameterName=Notes_2|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap558]
+Options=FieldName=IEC Ferrite Beads$.Notes_2|TableNameOnly=IEC Ferrite Beads$|FieldNameOnly=Notes_2|FieldType=1|ParameterName=Notes_2|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap559]
+Options=FieldName=IEC Transistors$.RdsOnMaxOhm5VTestVgsAbsV|TableNameOnly=IEC Transistors$|FieldNameOnly=RdsOnMaxOhm5VTestVgsAbsV|FieldType=1|ParameterName=RdsOnMaxOhm5VTestVgsAbsV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap560]
+Options=FieldName=IEC Diodes$.ReverseRepetitivePeakV|TableNameOnly=IEC Diodes$|FieldNameOnly=ReverseRepetitivePeakV|FieldType=1|ParameterName=ReverseRepetitivePeakV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap561]
+Options=FieldName=IEC Diodes$.ReverseDCVoltageMaxV|TableNameOnly=IEC Diodes$|FieldNameOnly=ReverseDCVoltageMaxV|FieldType=1|ParameterName=ReverseDCVoltageMaxV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap562]
+Options=FieldName=IEC Transistors$.CapacitanceRatingBasis|TableNameOnly=IEC Transistors$|FieldNameOnly=CapacitanceRatingBasis|FieldType=1|ParameterName=CapacitanceRatingBasis|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap563]
+Options=FieldName=IEC Resistors$.DatasheetRevision|TableNameOnly=IEC Resistors$|FieldNameOnly=DatasheetRevision|FieldType=1|ParameterName=DatasheetRevision|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap564]
+Options=FieldName=IEC Capacitors$.DatasheetRevision|TableNameOnly=IEC Capacitors$|FieldNameOnly=DatasheetRevision|FieldType=1|ParameterName=DatasheetRevision|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0
+[FieldMap565]
+Options=FieldName=IEC Resistors$.RatedWorkingVoltageAt70CV|TableNameOnly=IEC Resistors$|FieldNameOnly=RatedWorkingVoltageAt70CV|FieldType=1|ParameterName=RatedWorkingVoltageAt70CV|VisibleOnAdd=False|AddMode=0|RemoveMode=0|UpdateMode=0

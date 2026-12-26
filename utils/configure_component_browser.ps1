@@ -129,11 +129,15 @@ function Restore-Settings($Base, [string]$Path) {
     if (-not [string]::Equals($snapshot.LibraryRoot, $libraryRoot, [StringComparison]::OrdinalIgnoreCase)) {
         throw 'This backup belongs to a different library location. Restore it from the original library folder.'
     }
+    if ($AltiumProfile -and $snapshot.RegistryKey -notlike ('*' + $AltiumProfile + '*')) { throw 'This backup belongs to a different Altium profile.' }
+    $names = @($snapshot.Values | ForEach-Object { $_.Name })
+    if (@($names | ForEach-Object { ([string]$_).ToLowerInvariant() } | Select-Object -Unique).Count -ne $names.Count) { throw 'Duplicate backup values.' }
     foreach ($row in @($snapshot.Values)) {
         Assert-TargetName $row.Name
-        if ($row.Kind -ne 'String' -or $row.Exists -isnot [bool]) { throw 'Invalid backup value.' }
+        if ($row.Kind -ne 'String' -or $row.Exists -isnot [bool] -or
+            ($row.Exists -and $row.Value -isnot [string])) { throw 'Invalid backup value.' }
     }
-    $key = $Base.OpenSubKey($snapshot.RegistryKey, $true)
+    $key = $Base.OpenSubKey($snapshot.RegistryKey, (-not $CheckOnly))
     if ($null -eq $key) { throw 'The Altium profile from this backup was not found.' }
     try {
         if ($CheckOnly) { Write-Host "Restore check passed: $(@($snapshot.Values).Count) category profiles."; return }
@@ -149,7 +153,7 @@ function Apply-Settings($Base) {
     $config = Read-JsonFile (Join-Path $libraryRoot 'Settings\component_browser.json')
     if ($config.version -ne 1 -or @($config.categories).Count -eq 0) { throw 'Unsupported or empty component browser configuration.' }
     $keyPath = Find-SettingsKey $Base
-    $key = $Base.OpenSubKey($keyPath, $true)
+    $key = $Base.OpenSubKey($keyPath, (-not $CheckOnly))
     try {
         $changes = @()
         foreach ($category in $config.categories) {
@@ -186,8 +190,8 @@ function Apply-Settings($Base) {
                 $changes += [pscustomobject]@{ Name = $name; Exists = $true; Kind = 'String'; Value = ($data | ConvertTo-Json -Depth 30 -Compress) }
             }
         }
-        $uniqueNames = @($changes | ForEach-Object { $_.Name } | Select-Object -Unique)
-        if ($uniqueNames.Count -ne $changes.Count) { throw 'Duplicate category profiles in configuration.' }
+        $uniqueNames = @($changes | ForEach-Object { $_.Name })
+        if (@($uniqueNames | ForEach-Object { ([string]$_).ToLowerInvariant() } | Select-Object -Unique).Count -ne $changes.Count) { throw 'Duplicate category profiles in configuration.' }
         if ($CheckOnly) { Write-Host "Check passed: $($config.categories.Count) categories, $($changes.Count) category profiles. No settings changed."; return }
         $backup = Save-Backup $key $keyPath $uniqueNames 'before-apply'
         try { Set-Snapshot $key ([pscustomobject]@{ Values = $changes }) }
@@ -205,9 +209,34 @@ try {
     $base = Open-UserRegistry
     if ($RestoreLatest) {
         $latest = @(Get-ChildItem -LiteralPath $backupRoot -Filter settings.json -File -Recurse -ErrorAction SilentlyContinue |
-            Where-Object { (Read-JsonFile $_.FullName).Operation -eq 'before-apply' } | Sort-Object LastWriteTimeUtc -Descending | Select-Object -First 1)
-        if ($latest.Count -eq 0) { throw 'No settings backup was found.' }
-        $Restore = $latest[0].FullName
+            Sort-Object LastWriteTimeUtc -Descending)
+        $valid = @()
+        foreach ($candidate in $latest) {
+            try {
+                $saved = Read-JsonFile $candidate.FullName
+                if ($saved.Version -ne 1 -or $saved.Operation -ne 'before-apply' -or
+                    @($saved.Values).Count -eq 0 -or
+                    -not [string]::Equals($saved.LibraryRoot, $libraryRoot, [StringComparison]::OrdinalIgnoreCase)) { continue }
+                if ($saved.RegistryKey -notmatch '^Software\\Altium\\Altium Designer \{[0-9A-Fa-f-]+\}\\DesignExplorer\\Preferences\\ComponentSearch\\SearchResult$') { continue }
+                if ($AltiumProfile -and $saved.RegistryKey -notlike ('*' + $AltiumProfile + '*')) { continue }
+                $names = @($saved.Values | ForEach-Object { $_.Name })
+                if (@($names | ForEach-Object { ([string]$_).ToLowerInvariant() } | Select-Object -Unique).Count -ne $names.Count) { throw 'Duplicate backup values.' }
+                foreach ($row in @($saved.Values)) {
+                    Assert-TargetName $row.Name
+                    if ($row.Kind -ne 'String' -or $row.Exists -isnot [bool] -or
+                        ($row.Exists -and $row.Value -isnot [string])) { throw 'Invalid backup value.' }
+                }
+                $candidateKey = $base.OpenSubKey($saved.RegistryKey)
+                if ($null -eq $candidateKey) { continue }
+                $candidateKey.Dispose()
+                $valid += [pscustomobject]@{ Path = $candidate.FullName; RegistryKey = $saved.RegistryKey }
+            }
+            catch { Write-Warning ('Skipping invalid backup: ' + $candidate.FullName) }
+        }
+        if ($valid.Count -eq 0) { throw 'No valid settings backup was found for this library/profile.' }
+        $profiles = @($valid | ForEach-Object { $_.RegistryKey } | Select-Object -Unique)
+        if ($profiles.Count -gt 1) { throw 'Several Altium backup profiles match. Specify -AltiumProfile or -Restore.' }
+        $Restore = $valid[0].Path
     }
     if ($Restore) { Restore-Settings $base ([IO.Path]::GetFullPath($Restore)) }
     else { Apply-Settings $base }
