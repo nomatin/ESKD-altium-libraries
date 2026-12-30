@@ -19,10 +19,13 @@ Python 3.10 or later is required for these QA tools. Install the dependencies in
 ```sh
 python -m pip install -r utils/requirements-qa.txt
 python utils/validate_catalog.py
+python utils/validate_pin_geometry.py .
 python -m unittest discover -s utils/tests -v
 ```
 
 The catalog validator checks cached fields/formulas, both databases' enabled tables and intrinsic mappings, physical paths and actual named OLE library records, SPICE subcircuit names/port order/macro values, paired ID/reference consistency and note reconstruction. The mutation tests verify that specific bad references, missing mappings, formula caches and netlist errors are rejected. This is a static preflight, not a native Altium or ACE placement test, electrical verification or DRC. Remote-only datasheets are reported explicitly.
+
+The read-only pin-coordinate gate reads the paired SchLib binary pin records (including supported PinWideText), matches part/display-mode and pin identity, and checks exact electrical endpoints, direction and flags. Run it from the library root after every symbol change. Graphic-side anchor/length differences with unchanged electrical endpoints are reported as information; they do not justify hiding a pin inside artwork. Unrecognized sub-unit PinFrac data is a blocker until decoded and verified. Existing ESKD-only reserves are listed, not treated as identical pairs. For those in the catalog, also run the catalog validator. Use `--json report.json` for evidence.
 
 On Bash or Windows Command Prompt (cmd.exe), `python -X utf8 utils/datasheet_manifest.py > manifest-review.csv` generates a candidate source inventory (pdfinfo optional). Review it before replacing `Datasheets/SOURCES.csv`. In Windows PowerShell 5.1, direct redirection uses a different encoding; use cmd.exe for this command instead. No external network or registry writes are performed by these scripts (dependency installation can access package repositories).
 
