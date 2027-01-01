@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "counts": {
+    "entries": 2003,
+    "cards": 454,
+    "source_symbols": 358,
+    "source_footprints": 444,
+    "symbols_with_views": 358,
+    "symbol_views": 493,
+    "footprints_with_svg": 444,
+    "footprint_layer_groups": 3868,
+    "model_ready": 437,
+    "model_previews": 444,
+    "model_no-model": 7,
+    "unique_step_diagnostic_receipts": 432,
+    "checked_distinct_asset_paths": 3315,
+    "checked_asset_bytes": 151117688
+  },
+  "errors": [],
+  "warnings": []
+}

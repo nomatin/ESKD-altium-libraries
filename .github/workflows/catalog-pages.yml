@@ -1,0 +1,101 @@
+name: Catalog Pages (dev)
+on:
+  workflow_dispatch:
+  push:
+    branches: [dev]
+permissions:
+  contents: read
+concurrency:
+  group: catalog-pages-dev
+  cancel-in-progress: true
+jobs:
+  build:
+    if: github.ref == 'refs/heads/dev'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: web-catalog/requirements-lock.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web-catalog/tools/viewer-deps/package-lock.json
+      - name: System renderer dependencies
+        run: |
+          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends kicad fontconfig fonts-osifont fonts-dejavu-core libcairo2 libgl1
+          /usr/bin/python3 -c 'import pcbnew; print(pcbnew.GetBuildVersion())'
+      - name: Pinned Python dependencies
+        run: |
+          python -m pip install -r web-catalog/requirements-lock.txt
+          python -m playwright install --with-deps chromium
+      - name: Prepare local viewer dependencies
+        run: |
+          npm ci --ignore-scripts --prefix web-catalog/tools/viewer-deps
+      - name: Restore content-addressed generated asset cache
+        uses: actions/cache@v4
+        with:
+          path: web-catalog/.cache
+          key: catalog-${{ runner.os }}-${{ hashFiles('web-catalog/requirements-lock.txt', 'web-catalog/tools/viewer-deps/package-lock.json') }}-${{ github.sha }}
+          restore-keys: |
+            catalog-${{ runner.os }}-${{ hashFiles('web-catalog/requirements-lock.txt', 'web-catalog/tools/viewer-deps/package-lock.json') }}-
+      - name: Source and generator regression tests
+        run: python -m unittest discover -s web-catalog/tests -p 'test_*.py'
+      - name: Verify identical source endpoint coordinates
+        run: python utils/validate_pin_geometry.py .
+      - name: Build full source-derived local catalog
+        env:
+          CATALOG_SOURCE_COMMIT: ${{ github.sha }}
+        run: python web-catalog/tools/build_site.py --repo . --out web-catalog/dist
+      - name: Validate every manifest and file
+        run: python web-catalog/tools/validate_site.py --repo . --out web-catalog/dist --report web-catalog/validation.json
+      - name: Independently decode all 3D preview receipts
+        run: python web-catalog/reviews/independent_preview_check.py --out web-catalog/dist
+      - name: Stage GitHub Pages subpath and separately addressable models
+        run: python web-catalog/tools/prepare_pages.py --source web-catalog/dist --out web-catalog/emulation
+      - name: Browser integration against separate model store
+        run: python web-catalog/tests/check_pages_emulation.py --root web-catalog/emulation --dynamic
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Stage production asset URLs and package public site
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          test -n "$PAGES_BASE_URL"
+          python web-catalog/tools/prepare_pages.py --source web-catalog/dist --out web-catalog/production --asset-base "${PAGES_BASE_URL%/}/catalog-assets"
+          mkdir -p web-catalog/dist-pages
+          cp -a web-catalog/production/ESKD-altium-libraries/. web-catalog/dist-pages/
+          cp -a web-catalog/production/catalog-assets web-catalog/dist-pages/catalog-assets
+          cp LICENSE THIRD_PARTY_NOTICES.md web-catalog/dist-pages/
+          python web-catalog/tools/verify_pages_release.py --root web-catalog/dist-pages --base-url "$PAGES_BASE_URL"
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web-catalog/dist-pages
+  deploy:
+    if: github.ref == 'refs/heads/dev'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

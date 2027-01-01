@@ -1,0 +1,34 @@
+{
+  "compared": 444,
+  "unchangedStepTriangleTotal": 1469670,
+  "minimumSilhouetteIoU": 1.0,
+  "medianRGBMAE_0_255": 1.312,
+  "maximumRGBMAE_0_255": 3.902,
+  "worst": [
+    {
+      "id": "f-417af13f6bb89943",
+      "silhouetteIoU": 1.0,
+      "rgbMAE": 3.902
+    },
+    {
+      "id": "f-ca5a9fa098367c68",
+      "silhouetteIoU": 1.0,
+      "rgbMAE": 3.882
+    },
+    {
+      "id": "f-b0d566b226495b94",
+      "silhouetteIoU": 1.0,
+      "rgbMAE": 3.691
+    },
+    {
+      "id": "f-fa593e41abb7e199",
+      "silhouetteIoU": 1.0,
+      "rgbMAE": 3.597
+    },
+    {
+      "id": "f-4e0e5133f8536ebe",
+      "silhouetteIoU": 1.0,
+      "rgbMAE": 3.502
+    }
+  ]
+}

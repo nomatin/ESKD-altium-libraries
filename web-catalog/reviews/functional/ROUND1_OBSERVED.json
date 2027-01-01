@@ -1,0 +1,290 @@
+{
+  "search": [
+    {
+      "q": "10k 0805",
+      "title": "Результаты поиска",
+      "count": "8 позиций · 1 геометрия",
+      "first": [
+        "Резисторы\nRC0805FR-0710KL\nYAGEO · 0805\nR0541\n10k"
+      ],
+      "variants": [
+        "8 позиций в выборке"
+      ]
+    },
+    {
+      "q": "10k/0805",
+      "title": "Результаты поиска",
+      "count": "0 позиций · 0 геометрий",
+      "first": [],
+      "variants": []
+    },
+    {
+      "q": "RC 10k 0805",
+      "title": "Результаты поиска",
+      "count": "8 позиций · 1 геометрия",
+      "first": [
+        "Резисторы\nRC0805FR-0710KL\nYAGEO · 0805\nR0541\n10k"
+      ],
+      "variants": [
+        "8 позиций в выборке"
+      ]
+    },
+    {
+      "q": "10 кОм 0805",
+      "title": "Результаты поиска",
+      "count": "10 позиций · 1 геометрия",
+      "first": [
+        "Резисторы\nRC0805FR-0710KL\nYAGEO · 0805\nR0541\n10k"
+      ],
+      "variants": [
+        "10 позиций в выборке"
+      ]
+    },
+    {
+      "q": "10 кОм 0805 1%",
+      "title": "Результаты поиска",
+      "count": "5 позиций · 1 геометрия",
+      "first": [
+        "Резисторы\nRC0805FR-0710KL\nYAGEO · 0805\nR0541\n10k"
+      ],
+      "variants": [
+        "5 позиций в выборке"
+      ]
+    },
+    {
+      "q": "10kΩ 0805",
+      "title": "Результаты поиска",
+      "count": "0 позиций · 0 геометрий",
+      "first": [],
+      "variants": []
+    },
+    {
+      "q": "10kOhm 0805",
+      "title": "Результаты поиска",
+      "count": "0 позиций · 0 геометрий",
+      "first": [],
+      "variants": []
+    },
+    {
+      "q": "10K 0805",
+      "title": "Результаты поиска",
+      "count": "8 позиций · 1 геометрия",
+      "first": [
+        "Резисторы\nRC0805FR-0710KL\nYAGEO · 0805\nR0541\n10k"
+      ],
+      "variants": [
+        "8 позиций в выборке"
+      ]
+    },
+    {
+      "q": "10000 0805",
+      "title": "Результаты поиска",
+      "count": "0 позиций · 0 геометрий",
+      "first": [],
+      "variants": []
+    },
+    {
+      "q": "USB 10.15",
+      "title": "Результаты поиска",
+      "count": "0 позиций · 0 геометрий",
+      "first": [],
+      "variants": []
+    },
+    {
+      "q": "USB 10,15",
+      "title": "Результаты поиска",
+      "count": "0 позиций · 0 геометрий",
+      "first": [],
+      "variants": []
+    },
+    {
+      "q": "USB4216",
+      "title": "Результаты поиска",
+      "count": "1 позиция · 1 геометрия",
+      "first": [
+        "Разъёмы\nUSB4216-03-A\nGCT · USB Type-C, SMT\nXS0110\nUSB Type-C"
+      ],
+      "variants": []
+    },
+    {
+      "q": "XS0110",
+      "title": "Результаты поиска",
+      "count": "1 позиция · 1 геометрия",
+      "first": [
+        "Разъёмы\nUSB4216-03-A\nGCT · USB Type-C, SMT\nXS0110\nUSB Type-C"
+      ],
+      "variants": []
+    },
+    {
+      "q": "USB4235 3.75",
+      "title": "Результаты поиска",
+      "count": "0 позиций · 0 геометрий",
+      "first": [],
+      "variants": []
+    },
+    {
+      "q": "USB Type-C 16",
+      "title": "Результаты поиска",
+      "count": "20 позиций · 20 геометрий",
+      "first": [
+        "Разъёмы\nUSB4085-GF-A\nGCT · USB Type-C, THT\nXS0102\nUSB Type-C",
+        "Разъёмы\nUSB4105-GF-A\nGCT · USB Type-C, SMT\nXS0103\nUSB Type-C",
+        "Разъёмы\nUSB4106-GF-A\nGCT · USB Type-C, SMT\nXS0104\nUSB Type-C"
+      ],
+      "variants": []
+    },
+    {
+      "q": "CONNFLY DS1021 2x06",
+      "title": "Результаты поиска",
+      "count": "1 позиция · 1 геометрия",
+      "first": [
+        "Разъёмы\nDS1021\nCONNFLY · 2x06, P2.54, THT, прямой\nXP0046\n2x06, 2.54 мм"
+      ],
+      "variants": []
+    }
+  ],
+  "R0541_props": {
+    "ЕСКД": {
+      "ID": "R0541",
+      "MPN": "RC0805FR-0710KL",
+      "Value": "10k",
+      "Power": "0,125 Вт",
+      "Voltage": "150 В (предел корпуса)",
+      "Comment": "10 кОм",
+      "Datasheet": "Datasheets/YAGEO_RC_L.pdf",
+      "Description": "Резистор 10 кОм ±1% 0,125 Вт 0805",
+      "ESKD_value": "10 кОм",
+      "Sim File": "Simulation/Resistors/MY_LIB_R_TCR.ckt"
+    },
+    "IEC": {
+      "ID": "R0541",
+      "MPN": "RC0805FR-0710KL",
+      "Value": "10k",
+      "Power": "0.125 W",
+      "Voltage": "150 V (case ceiling)",
+      "Comment": "10K",
+      "Datasheet": "Datasheets/YAGEO_RC_L.pdf",
+      "Description": "Resistor 10K ±1% 0.125 W 0805",
+      "ESKD_value": null,
+      "Sim File": "Simulation/Resistors/MY_LIB_R_TCR.ckt"
+    }
+  },
+  "XS0001_links": [
+    [
+      "Даташит",
+      "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Datasheets/GCT_USB4110/USB4110_drawing.pdf"
+    ],
+    [
+      "У производителя",
+      "https://gct.co/files/drawings/usb4110.pdf"
+    ],
+    [
+      "",
+      "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Symbols/MY_LIB_Connectors.SchLib"
+    ],
+    [
+      "",
+      "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Symbols/MY_LIB_Connectors_IEC.SchLib"
+    ],
+    [
+      "",
+      "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Footprints/MY_LIB_Connectors_GCT.PcbLib"
+    ]
+  ],
+  "XS0001_contacts": "Число контактов\n16",
+  "XS0001_fp": {
+    "dimension": "Габарит графики: 16,015 × 9,144 мм",
+    "layers": [
+      "Паста · верх",
+      "Шелкография · верх",
+      "Маска · верх",
+      "Маска · низ",
+      "Медь · верх",
+      "Медь · низ",
+      "Механика 13",
+      "Механика 15",
+      "Отверстия",
+      "Номера площадок"
+    ]
+  },
+  "RC_variants": {
+    "count": "8 позиций · 1 геометрия",
+    "rows": [
+      "RC0805FR-0710KL\nR0541\n\t10k\t0805\tYAGEO",
+      "RC0805FR-07110KL\nR0566\n\t110k\t0805\tYAGEO",
+      "RC0805FR-07510KL\nR0582\n\t510k\t0805\tYAGEO",
+      "RC0805FR-07910KL\nR0588\n\t910k\t0805\tYAGEO",
+      "RC0805JR-0710KL\nR0250\n\t10k\t0805\tYAGEO",
+      "RC0805JR-07110KL\nR0275\n\t110k\t0805\tYAGEO",
+      "RC0805JR-07510KL\nR0291\n\t510k\t0805\tYAGEO",
+      "RC0805JR-07910KL\nR0297\n\t910k\t0805\tYAGEO"
+    ]
+  },
+  "restricted_series": {
+    "target": "series-43e7a72efe064473",
+    "variant_ids": [
+      "U0027",
+      "U0028",
+      "U0029",
+      "U0030",
+      "U0031",
+      "U0032",
+      "U0033",
+      "U0034",
+      "U0035",
+      "U0036",
+      "U0037"
+    ],
+    "actual": [
+      "U0027",
+      "U0028",
+      "U0029",
+      "U0030",
+      "U0031",
+      "U0032",
+      "U0033",
+      "U0034",
+      "U0035",
+      "U0036",
+      "U0037"
+    ],
+    "rep": [
+      {
+        "text": "УГО\nPCB\nМикросхемы\nLDK320AM-R\nSTMicroelectronics · SOT-23-5 (SOT23-5L)\nU0025",
+        "href": "#/component/U0025"
+      },
+      {
+        "text": "УГО\nPCB\nМикросхемы\nLDK320M18R\nSTMicroelectronics · SOT-23-5 (SOT23-5L)\nU0027",
+        "href": "#/component/U0027"
+      },
+      {
+        "text": "УГО\nPCB\nМикросхемы\nLDK320AU33R\nSTMicroelectronics · SOT-89\nU0038",
+        "href": "#/component/U0038"
+      },
+      {
+        "text": "УГО\nPCB\nМикросхемы\nLDK320ADU30R\nSTMicroelectronics · SOT-89\nU0040",
+        "href": "#/component/U0040"
+      }
+    ],
+    "links": [
+      {
+        "text": "2 позиции в выборке",
+        "href": "#/geometry/card-ceca63d495cb737e?sid=series-43e7a72efe064473"
+      },
+      {
+        "text": "11 позиций в выборке",
+        "href": "#/geometry/card-c50bccec0ba5149e?sid=series-43e7a72efe064473"
+      },
+      {
+        "text": "2 позиции в выборке",
+        "href": "#/geometry/card-14d3970c661141a2?sid=series-43e7a72efe064473"
+      },
+      {
+        "text": "4 позиции с этой геометрией",
+        "href": "#/geometry/card-0716738e690f007b?sid=series-43e7a72efe064473"
+      }
+    ]
+  },
+  "TP0001_title": "D1.0mm",
+  "errors": []
+}

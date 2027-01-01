@@ -1,0 +1,24 @@
+{
+  "scope": "real two-footprint subset only; not a full cold/warm build claim",
+  "test": "local scratch cache only; copy deliberately truncated one STEP, board geometry and preview; changed one BRep receipt field without a matching checksum",
+  "renderedOnCold": 2,
+  "renderedOnWarm": 0,
+  "renderedAfterFaults": 1,
+  "recoveredAllFourCaches": true,
+  "records": [
+    {
+      "footprint": "NEXPERIA_SOT23",
+      "stepSha256": "95333f7dd31b6bb65ecbbca454003e71958542749104aa6eaf1cb5ec8029cf1b",
+      "brep": "valid",
+      "boardReceipt": true,
+      "previewReceipt": true
+    },
+    {
+      "footprint": "LQFP-48_ST_5B",
+      "stepSha256": "609a3793492657854b0d1d4165b74b8af0152dbe6b8ada15a6c81ed486342355",
+      "brep": "valid",
+      "boardReceipt": true,
+      "previewReceipt": true
+    }
+  ]
+}

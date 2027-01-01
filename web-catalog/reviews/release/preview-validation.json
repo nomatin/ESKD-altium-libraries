@@ -1,0 +1,17 @@
+{
+  "verification": "all final STEP/native/bare posters decoded, receipt SHA/byte size, dimensions, actual alpha silhouette and source-type verified",
+  "counts": {
+    "step": 437,
+    "webpChecked": 444,
+    "native-extrusion": 3,
+    "bare-footprint": 4
+  },
+  "distinctDecodedImages": 444,
+  "smallestNonTransparentAreaPct": 8.97,
+  "dimensions": [
+    592,
+    400
+  ],
+  "failures": [],
+  "limits": "A genuine but visually plausible CAD error still needs model/source and mechanical review; duplicate-looking parts may be legitimate."
+}

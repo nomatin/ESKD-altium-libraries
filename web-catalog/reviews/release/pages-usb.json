@@ -1,0 +1,9 @@
+{
+  "initialNoModelDownload": true,
+  "componentTested": "XS0110",
+  "separateStepRequests": 1,
+  "orbitMeanRgbDifference": 37.031,
+  "reopenCached": true,
+  "externalRequests": 0,
+  "errors": 0
+}

@@ -1,0 +1,22 @@
+{
+  "verification": "all production model addresses and source hashes; 2 actual Chromium STEP loads using isolated replay of immutable cross-origin responses",
+  "noPublishedStepFiles": true,
+  "uniquePayloads": {
+    "embedded-step": 401,
+    "repository-step": 31
+  },
+  "testedLiveUI": {
+    "embedded-step": {
+      "id": "XP0169",
+      "exactOriginalBytes": 674356,
+      "lazyFetches": 1
+    },
+    "repository-step": {
+      "id": "XS0114",
+      "exactOriginalBytes": 1402665,
+      "lazyFetches": 1
+    }
+  },
+  "externalInternetRequests": 0,
+  "limits": "Raw CORS endpoint itself was privately sampled separately. No production host, GitHub Pages deploy or CDN availability is claimed."
+}

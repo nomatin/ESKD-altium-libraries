@@ -1,0 +1,43 @@
+{
+  "scenariosPassed": [
+    "Initial Pages subpath, actual photos, no STEP/WASM eager load",
+    "Exact variant, forward and Back to search result",
+    "Find by both English IEC and native SchLib ref",
+    "All sections/series and cross-series geometry variant scope",
+    "Every actual ID and unique geometry is reachable from catalog pagination",
+    "Separate ESKD/IEC, inspected footprint layers, keyboard zoom/reset",
+    "Dual symbol native coordinates: linked pan/zoom, unlinked mode, refit",
+    "Browse next/previous series part and preserve footprint/3D preview tabs",
+    "Separate drill-only film, native clipped holes, pin-coordinate tooltips",
+    "Real per-standard properties and honest missing MPN/datasheet",
+    "Missing IDs, empty search and unknown series",
+    "390px layout, mobile Escape and footprint does not overflow",
+    "Actual STEP load, orbit changes screenshot, no duplicate payload on reopen",
+    "Bare coupon explicitly not presented as a missing-component STEP"
+  ],
+  "findings": [],
+  "measured": {
+    "firstViewNetworkRequests": 44,
+    "firstViewTransferBytes": 4011179,
+    "catalogNavigationCoverage": {
+      "table": {
+        "reachableItems": 2003,
+        "pagesTraversed": 58
+      },
+      "geometries": {
+        "reachableItems": 454,
+        "pagesTraversed": 26
+      }
+    },
+    "isolatedDrillShapesUSB4085": 20,
+    "padTooltipsUSB4085": 40,
+    "orbitImageMeanDifference": 29.531,
+    "canvasSize": [
+      809,
+      414
+    ],
+    "bareExample": "NT0001",
+    "httpOrJavascriptErrors": [],
+    "externalRequestsBlocked": []
+  }
+}

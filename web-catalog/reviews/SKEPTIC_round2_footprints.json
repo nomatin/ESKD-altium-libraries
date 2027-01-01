@@ -1,0 +1,15 @@
+{
+  "verification": "KiCad 10 Altium reader vs source-rendered SVG and native footprint metadata",
+  "revision": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "counts": {
+    "padCount": 9174,
+    "holeCount": 8362,
+    "npthCount": 42,
+    "slotCount": 82,
+    "conductivePadCount": 9132,
+    "comparedLabelCoordinates": 9110,
+    "footprints": 444
+  },
+  "centerCoordinateToleranceMm": 0.01,
+  "failures": []
+}

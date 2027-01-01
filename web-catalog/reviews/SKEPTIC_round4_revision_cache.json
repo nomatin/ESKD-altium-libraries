@@ -1,0 +1,19 @@
+{
+  "verification": "real Chromium HTTP cache keeps v1 SVG for 6000 seconds; next fresh document receives v2 manifests",
+  "displayedSourceGeneration": [
+    "QA REV 1",
+    "QA REV 2"
+  ],
+  "realArtworkRequests": [
+    {
+      "generationOnServer": 1,
+      "query": "v=1111111111111111111111111111111111111111.2485982ba73445371ae4af54813b3ba1ba35e9e8fa68366da5de230e59bf0158"
+    },
+    {
+      "generationOnServer": 2,
+      "query": "v=2222222222222222222222222222222222222222.9986bdbaae046565c6fd767a3f64fbc301fb74b34214a8ff2d66dea1f38c4053"
+    }
+  ],
+  "passed": true,
+  "limits": "Synthetic revision labels only in isolated loopback fixture; source drawing data never modified on disk."
+}

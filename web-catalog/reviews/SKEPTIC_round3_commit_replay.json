@@ -1,0 +1,29 @@
+{
+  "newGeometryLocalCommit": {
+    "activatedRealFootprint": "CP2102N-A02-GQFN24_DS15_JLC",
+    "entries": 2004,
+    "cards": 455,
+    "footprints": 445,
+    "freshNativeArtwork": {
+      "checkedFootprintRef": "CP2102N-A02-GQFN24_DS15_JLC",
+      "physicalPads": 27,
+      "standardSymbols": 2,
+      "stepBodies": 1,
+      "webGLTriangles": 2172,
+      "previewPx": [
+        592,
+        400
+      ],
+      "cacheReused": false
+    }
+  },
+  "verification": "local Git commit-to-index add/remove replay",
+  "baseEntries": 2003,
+  "addedEntries": 2004,
+  "removedEntries": 2003,
+  "baseCards": 454,
+  "addedCards": 454,
+  "stableExistingCardIds": 2003,
+  "inputs": "3 throwaway commits, no external request or push; real component source and artwork unchanged",
+  "pass": true
+}

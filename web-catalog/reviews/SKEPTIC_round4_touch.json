@@ -1,0 +1,14 @@
+{
+  "result": "pass",
+  "viewport": [
+    390,
+    844
+  ],
+  "touchMenu": true,
+  "touchLayerToggle": "copper",
+  "actualStep": "USB4216-03-A",
+  "oneFingerRotationRgbDelta": 31.099,
+  "twoFingerPinchRgbDelta": 86.575,
+  "externalOrJavascriptOrHttpErrors": [],
+  "limits": "Chromium mobile device emulation using real CDP touch events; not a physical phone."
+}

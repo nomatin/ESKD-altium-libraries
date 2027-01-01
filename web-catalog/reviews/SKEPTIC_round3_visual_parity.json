@@ -1,0 +1,21 @@
+{
+  "verification": "raw SVG vs actual interactive SVG renderer at 460x280; compare all 493 UGO source views and 444 layered footprints",
+  "checkedViews": 937,
+  "pixelDeltaIgnoreAtOrBelow": 4,
+  "counts": {
+    "exact": 937,
+    "onlySmallRGBChanges": 0,
+    "under0_01pct": 0
+  },
+  "maxObservedRGBDelta": 0,
+  "largestPixelCountChange": 0,
+  "worst": {
+    "id": "f-ffed3691507e1e63",
+    "name": "USB4505-03-0-A_GCT",
+    "diff": 0,
+    "mean": 0,
+    "ink": 12846,
+    "peak": 0
+  },
+  "failures": []
+}

@@ -1,0 +1,15 @@
+{
+  "verification": "independent source/bytes/transforms/board",
+  "counts": {
+    "stepInstances": 437,
+    "step": 437,
+    "checked3dDrills": 8362,
+    "native-extrusion": 3,
+    "bare-footprint": 4,
+    "nominalInstances": 4,
+    "uniqueStepPayloads": 432,
+    "matchedPinnedGitFiles": 31
+  },
+  "failures": [],
+  "limits": "Numeric transform convention and source byte identity tested, not dimensional manufacturer fit; manual browser projection review and BRep checks are separate."
+}

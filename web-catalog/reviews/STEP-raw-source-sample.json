@@ -1,0 +1,24 @@
+{
+  "method": "Read-only GET from pinned raw.githubusercontent.com, compared bytes against embedded native; no upload or strict full-corpus network claim.",
+  "commit": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "cases": [
+    {
+      "footprint": "USB4216-03-A_GCT",
+      "url": "https://raw.githubusercontent.com/nomatin/ESKD-altium-libraries/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/3D/GCT_USB4216/USB4216-03-A.step",
+      "bytes": 1098249,
+      "sha256": "bd4cae5a5a50028e1536322217cc793fe125a0dcaa093e396da8c9c85db12651",
+      "httpStatus": 200,
+      "sha256Verified": true,
+      "accessControlAllowOrigin": "*"
+    },
+    {
+      "footprint": "YAGEO_RC0805",
+      "url": "https://raw.githubusercontent.com/nomatin/ESKD-altium-libraries/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/3D/Parametric_Nominal/Yageo_RC0805_nominal_proxy.step",
+      "bytes": 93133,
+      "sha256": "4fcbd52d5a0acce40c50502905acf82506f1cd7788871cb2b3c315f9a59dab65",
+      "httpStatus": 200,
+      "sha256Verified": true,
+      "accessControlAllowOrigin": "*"
+    }
+  ]
+}

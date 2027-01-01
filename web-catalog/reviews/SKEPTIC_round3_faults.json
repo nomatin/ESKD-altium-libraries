@@ -1,0 +1,15 @@
+{
+  "scenarios": {
+    "Search continues while graphics hangs, focus and query survive": "pass",
+    "Mismatched geometry revision refuses only stale drawing, not other detail": "pass",
+    "Stale detail payload falls back to explicitly labeled index fields": "pass",
+    "Missing model manifest leaves other views available": "pass",
+    "Split Pages (no STEP content) loads the separate store and source link": "pass",
+    "Unavailable STEP is not rendered as success; user can retry": "pass",
+    "Corrupt short STEP rejected without compromising other views; retry works": "pass",
+    "WebGL2 absent retains the original download/fallback": "pass"
+  },
+  "embeddedOnlyTest": "C0003",
+  "pageErrors": [],
+  "failures": 0
+}

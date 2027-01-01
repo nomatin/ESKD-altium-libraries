@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "kicad": "10.0.8",
+  "totals": {
+    "sourceNativePadRecords": 9185,
+    "nativePhysicalPads": 9174,
+    "kicadPhysicalPads": 9174,
+    "footprints": 444,
+    "verifiedAnnotations": 9110,
+    "kicadDrills": 8362,
+    "kicadSlots": 82,
+    "kicadNPTH": 42
+  },
+  "maximumDifferenceNm": {
+    "padAnchorNm": 1.92,
+    "padSizeNm": 2.76,
+    "drillSizeNm": 1.26
+  },
+  "sizeNormalizationNotes": [],
+  "errors": []
+}

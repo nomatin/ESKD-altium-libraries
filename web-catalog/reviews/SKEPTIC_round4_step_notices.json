@@ -1,0 +1,44 @@
+{
+  "verification": "native STEPControl_Reader.ReadStream output for every unique shipped payload, independently of WebGL and transferred-shape BRepCheck",
+  "nativeSTEPRead": 432,
+  "failedRead": 0,
+  "filesWithImportNotices": 82,
+  "familiesWithNotices": {
+    "CONNFLY_DS1023": 78,
+    "ST_SOT23-5L": 1,
+    "RW-16": 1,
+    "SSOP-20_5.3x7.2_0.65": 1,
+    "SOT353-1": 1
+  },
+  "noticeTypes": {
+    "*** ERR StepReaderData : Unresolved Reference : Fails Count : 1 ***": 82
+  },
+  "publicOCCTSyntacticChecklistFailures": 5575,
+  "publicChecklistFilesWithDiagnostics": 21,
+  "topChecklistMessages": {
+    "Parameter nN.N (name) not a quoted String": {
+      "entityOccurrences": 5452,
+      "files": 18
+    },
+    "Set to empty string : Parameter nN.N (name) not a quoted String": {
+      "entityOccurrences": 120,
+      "files": 2
+    },
+    "Count of Parameters is not N for si_unit": {
+      "entityOccurrences": 2,
+      "files": 2
+    },
+    "Parameter nN.N (dimensions) not an Entity": {
+      "entityOccurrences": 1,
+      "files": 1
+    }
+  },
+  "noticeAndInvalidTransferredBRep": 0,
+  "sample": [
+    "CONNFLY_DS1023_1X27",
+    "CONNFLY_DS1023_1X22",
+    "CONNFLY_DS1023_2X09",
+    "CONNFLY_DS1023_2X08"
+  ],
+  "limits": "A console notice is not evidence that visible model detail is missing. A valid transferred BRep is not a clean source STEP-file certificate."
+}

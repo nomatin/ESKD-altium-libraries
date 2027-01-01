@@ -1,0 +1,14 @@
+{
+  "verification": "independent source-to-site",
+  "revision": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "inputs": {
+    "entries": 2003,
+    "categories": 14,
+    "symbols": 358,
+    "footprints": 444,
+    "cards": 454
+  },
+  "fieldComparisons": 143949,
+  "bookedDatasheets": 1999,
+  "failures": []
+}

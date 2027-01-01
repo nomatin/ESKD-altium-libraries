@@ -1,0 +1,130 @@
+{
+  "result": "PASS_WITH_STATED_LIMITS",
+  "applicationCommit": "24bba0fb3c52cb36e07bdad38a684f47ba0381b3",
+  "sourceLibrary": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "independentVerification": {
+    "warmBinaryEquivalenceToCold": {
+      "verification": "exact file set + complete binary SHA comparison, cold base vs post-fix warm candidate; CAD sources unchanged, UI and metadata changes intended",
+      "assetsByDirectory": {
+        "boards": 444,
+        "footprints": 888,
+        "models": 432,
+        "previews": 444,
+        "symbols": 851
+      },
+      "missingOrAdded": [],
+      "byteDifferences": [],
+      "pass": true
+    },
+    "staticValidation": {
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    "sourceFieldsCompared": 143949,
+    "rendererEqualPixels": {
+      "svgViews": 937,
+      "maximumRGBDifference": 0
+    },
+    "previewsFullCoverage": {
+      "step": 437,
+      "webpChecked": 444,
+      "native-extrusion": 3,
+      "bare-footprint": 4
+    },
+    "verifiedNativeReadAndTransfer": {
+      "verification": "all native console unresolved references, per-file public syntax + transfer counters and native root counts compared independently, with exact SHA identities",
+      "counts": {
+        "SHAchecked": 432,
+        "withLowLevelUnresolvedReference": 82,
+        "withPublicSyntaxFailures": 21,
+        "withTransferWarnings": 56,
+        "withPublicSyntaxWarnings": 2
+      },
+      "failures": [],
+      "limits": "Neither reader diagnostics nor their absence certify dimensioning or use in production."
+    },
+    "browsed": {
+      "table": {
+        "reachableItems": 2003,
+        "pagesTraversed": 58
+      },
+      "geometries": {
+        "reachableItems": 454,
+        "pagesTraversed": 26
+      }
+    },
+    "browserScenariosPassed": 16,
+    "browserFindings": [],
+    "testedSourceNotices": {
+      "reader": "U0006",
+      "syntax": "L0001",
+      "transfer": "L0013",
+      "readClear": "C0003"
+    },
+    "mobileEmulation": {
+      "result": "pass",
+      "viewport": [
+        390,
+        844
+      ],
+      "touchMenu": true,
+      "touchLayerToggle": "copper",
+      "actualStep": "USB4216-03-A",
+      "oneFingerRotationRgbDelta": 31.099,
+      "twoFingerPinchRgbDelta": 86.575,
+      "externalOrJavascriptOrHttpErrors": [],
+      "limits": "Chromium mobile device emulation using real CDP touch events; not a physical phone."
+    },
+    "exceptionScenarios": {
+      "passed": 8,
+      "total": 8
+    },
+    "revisionFixture": {
+      "sourceChangedNewArtwork": true,
+      "rendererChangedNewArtwork": true
+    },
+    "testedSourceRouting": {
+      "verification": "all production model addresses and source hashes; 2 actual Chromium STEP loads using isolated replay of immutable cross-origin responses",
+      "noPublishedStepFiles": true,
+      "uniquePayloads": {
+        "embedded-step": 401,
+        "repository-step": 31
+      },
+      "testedLiveUI": {
+        "embedded-step": {
+          "id": "XP0169",
+          "exactOriginalBytes": 674356,
+          "lazyFetches": 1
+        },
+        "repository-step": {
+          "id": "XS0114",
+          "exactOriginalBytes": 1402665,
+          "lazyFetches": 1
+        }
+      },
+      "externalInternetRequests": 0,
+      "limits": "Raw CORS endpoint itself was privately sampled separately. No production host, GitHub Pages deploy or CDN availability is claimed."
+    },
+    "hashRouteTiming": {
+      "actualViewTransitions": 24,
+      "firstProbeCounts": {
+        "0": 9,
+        "35": 15
+      },
+      "countsAfterRender": {
+        "35": 24
+      },
+      "maxWaitUntilTableMs": 273.5,
+      "medianWaitMs": 61.35,
+      "cpuEmulation": "4x slower",
+      "allEventually35": true
+    },
+    "launcherOnSplit": "pass"
+  },
+  "remainingLimits": [
+    "No GitHub push, public deployment or live hosted CI run. A local transport replay tested the production source URLs, rather than claiming that a model host exists.",
+    "Chromium/WebGL2 software rendering and touch emulation are not tests on physical phones, Windows UI, Safari/iOS, or the native Altium program.",
+    "OCCT reader diagnostics, transferred BRep validity and manufacturers’ mechanical/EDA qualification are different. No release-rights or DFM certification is implied."
+  ]
+}

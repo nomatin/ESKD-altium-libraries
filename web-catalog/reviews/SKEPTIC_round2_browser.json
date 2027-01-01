@@ -1,0 +1,27 @@
+{
+  "scenariosPassed": [
+    "Initial Pages subpath, actual photos, no STEP/WASM eager load",
+    "Exact variant, forward and Back to search result",
+    "Find by both English IEC and native SchLib ref",
+    "All sections/series and cross-series geometry variant scope",
+    "Separate ESKD/IEC, inspected footprint layers, keyboard zoom/reset",
+    "Real per-standard properties and honest missing MPN/datasheet",
+    "Missing IDs, empty search and unknown series",
+    "390px layout, mobile Escape and footprint does not overflow",
+    "Actual STEP load, orbit changes screenshot, no duplicate payload on reopen",
+    "Bare coupon explicitly not presented as a missing-component STEP"
+  ],
+  "findings": [],
+  "measured": {
+    "firstViewNetworkRequests": 43,
+    "firstViewTransferBytes": 3866809,
+    "orbitImageMeanDifference": 29.531,
+    "canvasSize": [
+      809,
+      414
+    ],
+    "bareExample": "NT0001",
+    "httpOrJavascriptErrors": [],
+    "externalRequestsBlocked": []
+  }
+}

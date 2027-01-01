@@ -1,0 +1,13 @@
+{
+  "verification": "compact native pin body and tip coordinates vs SVG line geometry in native drawing space",
+  "source": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "counts": {
+    "svg_views": 493,
+    "matching_visible_leads": 13234,
+    "intentionally_zero_length": 8,
+    "source_hidden": 4
+  },
+  "maxVertexDeviationMil": 0.004,
+  "failures": [],
+  "limits": "Checks actual lead coordinates and per-standard source views, not typography, ink overlap, model fit or physical manufactured geometry."
+}

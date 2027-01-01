@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "No STEP/wasm before explicit mount": true,
+    "Exact source parsed by worker and worker released": true,
+    "Keyboard rotates actual rendered pixels": true,
+    "Board toggle changes visible geometry": true,
+    "Dispose frees canvas and workers": true,
+    "Same immutable STEP not refetched": true,
+    "Wrong SHA refuses model, releases worker and canvas": true,
+    "Abort in-flight mount releases all resources": true,
+    "Fresh retry after abort passes": true,
+    "No external requests": true
+  },
+  "case": "LQFP-48_ST_5B",
+  "triangles": 7092
+}

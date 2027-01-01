@@ -1,0 +1,15 @@
+{
+  "result": "pass",
+  "pythonLauncher": "simulated incorrect local MIME for .js in an isolated Python process",
+  "bind": "IPv4 loopback only",
+  "actualPath": "/",
+  "types": {
+    "index.html": "text/html",
+    "app.js": "text/javascript",
+    "styles.css": "text/css",
+    "data/catalog.json": "application/json",
+    "mark.svg": "image/svg+xml"
+  },
+  "wasmGzipNoDoubleDecode": true,
+  "limits": "Actual Windows command-shell and registry not executed; no public network used."
+}

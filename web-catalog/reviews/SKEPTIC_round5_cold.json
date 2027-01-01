@@ -1,0 +1,46 @@
+{
+  "sourceLibrary": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "coldWebsite": "a21ccd5297efa7fa38d7664daa4cd71133df54f7",
+  "clean": {
+    "distInitiallyPresent": false,
+    "privateAssetCacheInitiallyPresent": false,
+    "nodeModulesInitiallyPresent": false,
+    "pythonLock": "pip check pass",
+    "npmInstallation": "npm ci --offline --ignore-scripts; lockfile",
+    "graphicsCachedLibraries": 0,
+    "graphicsLibrariesRendered": 32,
+    "elapsedSeconds": 533.95
+  },
+  "unitTestsDistinctPassed": 28,
+  "gates": {
+    "staticInterestingPaths": 3315,
+    "sourceFieldComparisons": 143949,
+    "nativeSymbolLeadMatches": 13234,
+    "native3dAndFootprints": {
+      "footprints": 444,
+      "holes": 8362,
+      "physicalPads": 9174,
+      "checkedSTEPS": 432
+    },
+    "posterReceipts": 444,
+    "uniqueDecodedPosters": 444,
+    "functionalBrowserScenarios": 15,
+    "faultScenarios": 8,
+    "separateStoreAndWasm": {
+      "initialNoModelDownload": true,
+      "componentTested": "R0316",
+      "separateStepRequests": 1,
+      "orbitMeanRgbDifference": 34.144,
+      "reopenCached": true,
+      "externalRequests": 0,
+      "errors": 0
+    },
+    "pixelParityExactSVG": 937,
+    "launcherMIME": "pass"
+  },
+  "releaseStatus": "Cold snapshot all gates pass; later browser cache and import diagnostic improvements are verified separately on warm candidate.",
+  "limitations": [
+    "No public CI run, GitHub Pages deployment, original Altium application or physical phone/hardware.",
+    "Transferred BRep validity is distinct from STEP reader/transfer diagnostics and manufacturability."
+  ]
+}

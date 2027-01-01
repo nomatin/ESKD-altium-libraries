@@ -1,0 +1,117 @@
+{
+  "observed": {
+    "CONNFLY_DS1023_1X27": [
+      "valid",
+      "reported",
+      "clear",
+      1,
+      0,
+      0
+    ],
+    "Murata_BLM21PG_2012_Reflow": [
+      "valid",
+      "reported",
+      "reported",
+      0,
+      5,
+      3
+    ],
+    "JST_XH_B6B-XH-AM": [
+      "valid",
+      "reported",
+      "reported",
+      0,
+      170,
+      2
+    ],
+    "USB4720-03-A_GCT": [
+      "invalid",
+      "clear",
+      "reported",
+      0,
+      0,
+      300
+    ],
+    "USB4216-03-A_GCT": [
+      "valid",
+      "clear",
+      "reported",
+      0,
+      0,
+      13
+    ],
+    "YAGEO_RC0805": [
+      "valid",
+      "clear",
+      "clear",
+      0,
+      0,
+      0
+    ],
+    "RW-16": [
+      "valid",
+      "reported",
+      "clear",
+      1,
+      0,
+      0
+    ],
+    "USB4145-03-0170-C_GCT": [
+      "invalid",
+      "clear",
+      "reported",
+      0,
+      0,
+      258
+    ],
+    "SSOP-20_5.3x7.2_0.65": [
+      "valid",
+      "reported",
+      "clear",
+      1,
+      0,
+      0
+    ],
+    "SOT353-1": [
+      "valid",
+      "reported",
+      "clear",
+      1,
+      0,
+      0
+    ],
+    "ST_SOT23-5L": [
+      "valid",
+      "reported",
+      "clear",
+      1,
+      0,
+      0
+    ]
+  },
+  "aggregates": {
+    "checker": "cadquery-ocp 7.8.1.1.post1 BRepCheck_Analyzer",
+    "counts": {
+      "valid": 9,
+      "invalid": 2,
+      "unreadable": 0
+    },
+    "sourceDiagnostics": {
+      "method": "STEPControl_Reader.ReadStream native stdout/stderr; WS().ModelCheckList(False); TransferRoots native stdout/stderr; TransferReader().LastCheckList()",
+      "filesWithReaderMessages": 5,
+      "filesWithUnresolvedReference": 5,
+      "filesWithSyntaxDiagnostics": 2,
+      "syntaxFailures": 175,
+      "syntaxWarnings": 0,
+      "filesWithSourceDiagnostics": 7,
+      "filesWithTransferDiagnostics": 5,
+      "transferFailures": 0,
+      "transferWarnings": 576,
+      "filesWithAnyDiagnostics": 10,
+      "unavailable": 0,
+      "limit": "No reported diagnostic is not whole-file semantic validation. Source/transfer diagnostics are distinct from BRepCheck validity."
+    }
+  },
+  "cacheIdempotent": true,
+  "invalidSyntheticReadReported": true
+}

@@ -1,0 +1,154 @@
+{
+  "pass": true,
+  "builds": [
+    {
+      "build": 1,
+      "librarySHA": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+      "assetDigest": "459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae",
+      "2DImageUrls": [
+        "http://127.0.0.1:46037/ESKD-altium-libraries/assets/symbols/s-2c8f1b17f173cff0-preview.webp?v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae",
+        "http://127.0.0.1:46037/ESKD-altium-libraries/assets/footprints/f-015fae97b9898911-preview.webp?v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae"
+      ],
+      "3DPosterUrl": "http://127.0.0.1:46037/ESKD-altium-libraries/assets/previews/f-015fae97b9898911.webp?v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae"
+    },
+    {
+      "build": 2,
+      "librarySHA": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "assetDigest": "ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf",
+      "2DImageUrls": [
+        "http://127.0.0.1:46037/ESKD-altium-libraries/assets/symbols/s-2c8f1b17f173cff0-preview.webp?v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf",
+        "http://127.0.0.1:46037/ESKD-altium-libraries/assets/footprints/f-015fae97b9898911-preview.webp?v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf"
+      ],
+      "3DPosterUrl": "http://127.0.0.1:46037/ESKD-altium-libraries/assets/previews/f-015fae97b9898911.webp?v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf"
+    },
+    {
+      "build": 3,
+      "librarySHA": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "assetDigest": "c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8",
+      "2DImageUrls": [
+        "http://127.0.0.1:46037/ESKD-altium-libraries/assets/symbols/s-2c8f1b17f173cff0-preview.webp?v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8",
+        "http://127.0.0.1:46037/ESKD-altium-libraries/assets/footprints/f-015fae97b9898911-preview.webp?v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8"
+      ],
+      "3DPosterUrl": "http://127.0.0.1:46037/ESKD-altium-libraries/assets/previews/f-015fae97b9898911.webp?v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8"
+    }
+  ],
+  "sameOriginOnly": true,
+  "assetRequests": [
+    {
+      "generation": 1,
+      "name": "assets/symbols/s-2c8f1b17f173cff0-preview.webp",
+      "query": "v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae",
+      "sha": "116f3c31dfd4911bbbf8f5c37cca751093b2ff0d474f89b385f7ca03f598fac4"
+    },
+    {
+      "generation": 1,
+      "name": "assets/footprints/f-015fae97b9898911-preview.webp",
+      "query": "v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae",
+      "sha": "656bd320d8acc3fecb9c8fefb68996fc28a11e330022be783a475252c468d73b"
+    },
+    {
+      "generation": 1,
+      "name": "assets/symbols/s-2c8f1b17f173cff0-p1-m1.svg",
+      "query": "v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae",
+      "sha": "b5484ec1798329b509f4b24091ab5731889fe79a50c0e483e63b9f4b86babf9b"
+    },
+    {
+      "generation": 1,
+      "name": "assets/footprints/f-015fae97b9898911.svg",
+      "query": "v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae",
+      "sha": "72c98caa16f8394942876d36f26139dd76361c85bea33dfbe8d71f52efa33954"
+    },
+    {
+      "generation": 1,
+      "name": "assets/previews/f-015fae97b9898911.webp",
+      "query": "v=c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2.459cdc6b379ef609a3434b3f0087d86473a5010f1a61d2ec5ab404a303e9c5ae",
+      "sha": "53e2e799fac29934112ac57e58a2a42bec71cec4323286438e92d7e17bb4c1af"
+    },
+    {
+      "generation": 1,
+      "name": "assets/boards/f-015fae97b9898911.json.gz",
+      "query": "v=fe1906e9fe892ea4fa36",
+      "sha": "f29174eb098ea416d9cb6bd1d15b9dec2d72b703954f703d46f649e03d1d05df"
+    },
+    {
+      "generation": 1,
+      "name": "assets/models/96cd88068abdd5dcdf8cc749e7205beeac4ee5ff38ba3d006c016e9180b39f9c.step.gz",
+      "query": "",
+      "sha": "4a3febf766b67d5ebe96e12028a19465a79168f4190268730f328348a0e814ef"
+    },
+    {
+      "generation": 2,
+      "name": "assets/footprints/f-015fae97b9898911-preview.webp",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf",
+      "sha": "f13ba228ec63188eb07d4dada13039013d792aba3a8cf3beec5c94ee9f97aa61"
+    },
+    {
+      "generation": 2,
+      "name": "assets/symbols/s-2c8f1b17f173cff0-preview.webp",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf",
+      "sha": "30c50067e18345b5889102d739ea9b91c05ac0d569327e8abf1baaa9b09421ef"
+    },
+    {
+      "generation": 2,
+      "name": "assets/symbols/s-2c8f1b17f173cff0-p1-m1.svg",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf",
+      "sha": "71466fff6300ec840a94acea21182a7b139ae96281b437126945a68098c63424"
+    },
+    {
+      "generation": 2,
+      "name": "assets/footprints/f-015fae97b9898911.svg",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf",
+      "sha": "b84e63cb54121f3b15992e2776a54ce0838dd94219c7c197d1e26a4f67a8dae5"
+    },
+    {
+      "generation": 2,
+      "name": "assets/previews/f-015fae97b9898911.webp",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.ede57b6253a5cd5de59d7567fa6c1b3cba946687f2a945440dafd3e8a4b7cacf",
+      "sha": "b0bbd1f5bf0ba97ce26a7f2ac8959cb4a4be02621f38395e12a3cc3dcfda3217"
+    },
+    {
+      "generation": 2,
+      "name": "assets/boards/f-015fae97b9898911.json.gz",
+      "query": "v=8fc0779e9818a0c7ceab",
+      "sha": "f9f872e9eaa247b116d2a66c30e1d8ebba300ec515f876372dde5dd8f15c2606"
+    },
+    {
+      "generation": 3,
+      "name": "assets/footprints/f-015fae97b9898911-preview.webp",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8",
+      "sha": "f13ba228ec63188eb07d4dada13039013d792aba3a8cf3beec5c94ee9f97aa61"
+    },
+    {
+      "generation": 3,
+      "name": "assets/symbols/s-2c8f1b17f173cff0-preview.webp",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8",
+      "sha": "30c50067e18345b5889102d739ea9b91c05ac0d569327e8abf1baaa9b09421ef"
+    },
+    {
+      "generation": 3,
+      "name": "assets/symbols/s-2c8f1b17f173cff0-p1-m1.svg",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8",
+      "sha": "b332899675e6eedf2d4ca558e32df520432f3b32ecf309519d0ff044415ad10c"
+    },
+    {
+      "generation": 3,
+      "name": "assets/footprints/f-015fae97b9898911.svg",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8",
+      "sha": "a05ea664627932b16a4ff2cb57f82bafb052bee3f83e71a6ba63b42ef119a6bc"
+    },
+    {
+      "generation": 3,
+      "name": "assets/previews/f-015fae97b9898911.webp",
+      "query": "v=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.c540bb78c58ed19cabf6056a18ab60fc1a694ad7e2a3f923b9f4fb4b7f7b0ec8",
+      "sha": "b0bbd1f5bf0ba97ce26a7f2ac8959cb4a4be02621f38395e12a3cc3dcfda3217"
+    },
+    {
+      "generation": 3,
+      "name": "assets/boards/f-015fae97b9898911.json.gz",
+      "query": "v=d8801b3c2f34a5bf1bc8",
+      "sha": "a2e80521e21ac3ec8da18f4ebbd0daa384a6c3af35966ae5dfa34d32b141a22d"
+    }
+  ],
+  "browser": "Chromium, real cache + 3D WebGL",
+  "note": "Test-only metadata/preview alternatives in in-memory HTTP fixture; source assets not edited."
+}

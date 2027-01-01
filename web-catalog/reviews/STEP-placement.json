@@ -1,0 +1,67 @@
+{
+  "result": "pass",
+  "reference": "KiCad PCB STEP exports, top surface datum vs exporter absolute Z",
+  "exportDatumMm": 1.595,
+  "cases": [
+    {
+      "footprint": "ST_SOT23-6L",
+      "deltaBoundsMm": [
+        0.0,
+        0.0,
+        1.595,
+        0.0,
+        0.0,
+        1.595
+      ],
+      "maxResidualMm": 0.0
+    },
+    {
+      "footprint": "CONNFLY_DS1021_1X03",
+      "deltaBoundsMm": [
+        0.0,
+        0.0,
+        1.595,
+        0.0,
+        0.0,
+        1.595
+      ],
+      "maxResidualMm": 0.0
+    },
+    {
+      "footprint": "USB4216-03-A_GCT",
+      "deltaBoundsMm": [
+        0.0,
+        0.0,
+        1.595,
+        0.0,
+        0.0,
+        1.595
+      ],
+      "maxResidualMm": 0.0
+    },
+    {
+      "footprint": "YAGEO_RC0805",
+      "deltaBoundsMm": [
+        0.0,
+        0.0,
+        1.595,
+        0.0,
+        0.0,
+        1.595
+      ],
+      "maxResidualMm": 0.0
+    },
+    {
+      "footprint": "JST_PH_B14B-PH-SM4-TB",
+      "deltaBoundsMm": [
+        0.0,
+        -0.0,
+        1.595,
+        0.0,
+        -0.0,
+        1.595
+      ],
+      "maxResidualMm": 0.0
+    }
+  ]
+}

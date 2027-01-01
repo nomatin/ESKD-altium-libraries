@@ -1,0 +1,388 @@
+{
+  "revision": "c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2",
+  "viewport": 1440,
+  "checks": [
+    {
+      "check": "search: 10k 0805",
+      "pass": true,
+      "actual": [
+        "R0250",
+        "R0541"
+      ],
+      "expected": [
+        "R0250",
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: RC 10k 0805",
+      "pass": true,
+      "actual": [
+        "R0250",
+        "R0541"
+      ],
+      "expected": [
+        "R0250",
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 10k/0805",
+      "pass": true,
+      "actual": [
+        "R0250",
+        "R0541"
+      ],
+      "expected": [
+        "R0250",
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 10 кОм 0805",
+      "pass": true,
+      "actual": [
+        "R0250",
+        "R0541"
+      ],
+      "expected": [
+        "R0250",
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 10kΩ 0805",
+      "pass": true,
+      "actual": [
+        "R0250",
+        "R0541"
+      ],
+      "expected": [
+        "R0250",
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 10kOhm 0805",
+      "pass": true,
+      "actual": [
+        "R0250",
+        "R0541"
+      ],
+      "expected": [
+        "R0250",
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 10 кОм 0805 1%",
+      "pass": true,
+      "actual": [
+        "R0541"
+      ],
+      "expected": [
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 100nF 0805",
+      "pass": true,
+      "actual": [
+        "C0040",
+        "C0094",
+        "C0132"
+      ],
+      "expected": [
+        "C0040",
+        "C0094",
+        "C0132"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 0,1мкФ 0805",
+      "pass": true,
+      "actual": [
+        "C0040",
+        "C0094",
+        "C0132"
+      ],
+      "expected": [
+        "C0040",
+        "C0094",
+        "C0132"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 100n 0805",
+      "pass": true,
+      "actual": [
+        "C0040",
+        "C0094",
+        "C0132"
+      ],
+      "expected": [
+        "C0040",
+        "C0094",
+        "C0132"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 1mΩ",
+      "pass": true,
+      "actual": [
+        "R0590"
+      ],
+      "expected": [
+        "R0590"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: USB4216",
+      "pass": true,
+      "actual": [
+        "XS0110"
+      ],
+      "expected": [
+        "XS0110"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: XS0110",
+      "pass": true,
+      "actual": [
+        "XS0110"
+      ],
+      "expected": [
+        "XS0110"
+      ],
+      "essential": true
+    },
+    {
+      "check": "search: 1m",
+      "pass": true,
+      "actual": [
+        "R0590"
+      ],
+      "expected": [
+        "R0590"
+      ],
+      "essential": false
+    },
+    {
+      "check": "search: CONNFLY DS1021 2x06",
+      "pass": true,
+      "actual": [
+        "XP0046"
+      ],
+      "expected": [
+        "XP0046"
+      ],
+      "essential": true
+    },
+    {
+      "check": "shared resistor geometry",
+      "pass": true,
+      "actual": 1,
+      "expected": 1,
+      "essential": true
+    },
+    {
+      "check": "variant IDs keep query",
+      "pass": true,
+      "actual": [
+        "R0541",
+        "R0250"
+      ],
+      "expected": [
+        "R0250",
+        "R0541"
+      ],
+      "essential": true
+    },
+    {
+      "check": "variant table compares tolerance",
+      "pass": true,
+      "actual": "RC0805FR-0710KL\nR0541\n\t10k\t0805\t±1%\t0,125 Вт\tYAGEO\n\nRC0805JR-0710KL\nR0250\n\t10k\t0805\t±5%\t0,125 Вт\tYAGEO",
+      "expected": "±1% and ±5% visible",
+      "essential": true
+    },
+    {
+      "check": "variant table compares power",
+      "pass": true,
+      "actual": "RC0805FR-0710KL\nR0541\n\t10k\t0805\t±1%\t0,125 Вт\tYAGEO\n\nRC0805JR-0710KL\nR0250\n\t10k\t0805\t±5%\t0,125 Вт\tYAGEO",
+      "expected": "0,125 Вт",
+      "essential": false
+    },
+    {
+      "check": "R0541 ЕСКД exact original properties",
+      "pass": true,
+      "actual": {
+        "ID": "R0541",
+        "MPN": "RC0805FR-0710KL",
+        "Value": "10k",
+        "Power": "0,125 Вт",
+        "Voltage": "150 В (предел корпуса)",
+        "Tolerance": "±1%",
+        "Description": "Резистор 10 кОм ±1% 0,125 Вт 0805",
+        "ESKD_value": "10 кОм",
+        "Comment": "10 кОм",
+        "Sim File": "Simulation/Resistors/MY_LIB_R_TCR.ckt"
+      },
+      "expected": {
+        "ID": "R0541",
+        "MPN": "RC0805FR-0710KL",
+        "Value": "10k",
+        "Power": "0,125 Вт",
+        "Voltage": "150 В (предел корпуса)",
+        "Tolerance": "±1%",
+        "Description": "Резистор 10 кОм ±1% 0,125 Вт 0805",
+        "ESKD_value": "10 кОм",
+        "Comment": "10 кОм",
+        "Sim File": "Simulation/Resistors/MY_LIB_R_TCR.ckt"
+      },
+      "essential": true
+    },
+    {
+      "check": "R0541 IEC exact original properties",
+      "pass": true,
+      "actual": {
+        "ID": "R0541",
+        "MPN": "RC0805FR-0710KL",
+        "Value": "10k",
+        "Power": "0.125 W",
+        "Voltage": "150 V (case ceiling)",
+        "Tolerance": "±1%",
+        "Description": "Resistor 10K ±1% 0.125 W 0805",
+        "ESKD_value": null,
+        "Comment": "10K",
+        "Sim File": "Simulation/Resistors/MY_LIB_R_TCR.ckt"
+      },
+      "expected": {
+        "ID": "R0541",
+        "MPN": "RC0805FR-0710KL",
+        "Value": "10k",
+        "Power": "0.125 W",
+        "Voltage": "150 V (case ceiling)",
+        "Tolerance": "±1%",
+        "Description": "Resistor 10K ±1% 0.125 W 0805",
+        "ESKD_value": null,
+        "Comment": "10K",
+        "Sim File": "Simulation/Resistors/MY_LIB_R_TCR.ckt"
+      },
+      "essential": true
+    },
+    {
+      "check": "XS0001 exact pinned source and datasheet links",
+      "pass": true,
+      "actual": [
+        "https://gct.co/files/drawings/usb4110.pdf",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Datasheets/GCT_USB4110/USB4110_drawing.pdf",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Symbols/MY_LIB_Connectors.SchLib",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Symbols/MY_LIB_Connectors_IEC.SchLib"
+      ],
+      "expected": [
+        "https://gct.co/files/drawings/usb4110.pdf",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Datasheets/GCT_USB4110/USB4110_drawing.pdf",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Footprints/MY_LIB_Connectors_GCT.PcbLib",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Symbols/MY_LIB_Connectors.SchLib",
+        "https://github.com/nomatin/ESKD-altium-libraries/blob/c2efeb59c35eb385a3fac0bb9eaf8794073a0cf2/Symbols/MY_LIB_Connectors_IEC.SchLib"
+      ],
+      "essential": true
+    },
+    {
+      "check": "XS0001 property search ContactCount",
+      "pass": true,
+      "actual": [
+        "16"
+      ],
+      "expected": [
+        "16"
+      ],
+      "essential": true
+    },
+    {
+      "check": "XS0001 relevant DFM visible next to geometry",
+      "pass": true,
+      "actual": "УГО\nФутпринт\n3D-модель\nUSB4110-GF-A_GCT\nГабарит графики: 16,015 × 9,144 мм\nA1/B12\nA12/B1\nA4/B9\nA9/B4\nB8\nA5\nB7\nA6\nA7\nB6\nA8\nB5\nSH\nSH\nSH\nSH\nВид сверху\n2 мм\n100%\nСлои\n3 / 10\nПаста · верх\nШелкография · верх\nМаска · верх\nМаска · низ\nМедь · верх\nМедь · низ\nМеханика 13\nМеханика 15\nОтверстия\nНомера площадок\nСлои по умолчанию\nПоказать все\n\nМаска и паста показаны как апертуры. Для площадок в режиме Rule без правил платы принят отступ 0.\n\nПримечания записи\n\nUSB 2.0; 12 сигнальных выводов + SH; 4 площадки корпуса SH DFM: зазор NPTH–медь ≈0,173 мм по чертежу; согласовать. Кромку платы задать по чертежу (2,85 мм перед SH).\n\nКАРТОЧКА ПОЗИЦИИ\nID библиотеки\nXS0001\nНоминал\nUSB Type-C\nКорпус\nUSB Type-C, SMT\nПроизводитель\nGCT\nЧисло контактов\n16\nДаташит\nВнешний даташит",
+      "expected": "board edge 2,85 мм and NPTH gap ≈0,173 мм from NotesFull",
+      "essential": true
+    },
+    {
+      "check": "ZQ0001 external mirror honesty",
+      "pass": true,
+      "actual": [
+        "Внешний даташит"
+      ],
+      "expected": "not labeled manufacturer",
+      "essential": true
+    },
+    {
+      "check": "LDK320 restrict shared cards to series",
+      "pass": true,
+      "actual": [
+        "U0027",
+        "U0028",
+        "U0029",
+        "U0030",
+        "U0031",
+        "U0032",
+        "U0033",
+        "U0034",
+        "U0035",
+        "U0036",
+        "U0037"
+      ],
+      "expected": [
+        "U0027",
+        "U0028",
+        "U0029",
+        "U0030",
+        "U0031",
+        "U0032",
+        "U0033",
+        "U0034",
+        "U0035",
+        "U0036",
+        "U0037"
+      ],
+      "essential": true
+    },
+    {
+      "check": "test point without MPN",
+      "pass": true,
+      "actual": "D1.0mm",
+      "expected": "D1.0mm",
+      "essential": true
+    },
+    {
+      "check": "no JS page errors",
+      "pass": true,
+      "actual": [],
+      "expected": [],
+      "essential": true
+    },
+    {
+      "check": "no external requests",
+      "pass": true,
+      "actual": [],
+      "expected": [],
+      "essential": true
+    }
+  ],
+  "passed": 29,
+  "failedEssential": 0,
+  "failedOptional": 0
+}
