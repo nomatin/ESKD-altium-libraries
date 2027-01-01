@@ -21,6 +21,12 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - name: Initialize quality reports
+        run: |
+          report_dir="$RUNNER_TEMP/library-checks"
+          mkdir -p "$report_dir"
+          git rev-parse HEAD > "$report_dir/source-commit.txt"
+          printf "QA_REPORT_DIR=%s\n" "$report_dir" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -51,22 +57,26 @@ jobs:
           key: catalog-${{ runner.os }}-${{ hashFiles('web-catalog/requirements-lock.txt', 'web-catalog/tools/viewer-deps/package-lock.json') }}-${{ github.sha }}
           restore-keys: |
             catalog-${{ runner.os }}-${{ hashFiles('web-catalog/requirements-lock.txt', 'web-catalog/tools/viewer-deps/package-lock.json') }}-
+      - name: Validate library database
+        run: python utils/validate_catalog.py --root . 2> "$QA_REPORT_DIR/catalog.stderr.log" | tee "$QA_REPORT_DIR/catalog.json"
+      - name: Library regression tests
+        run: python -m unittest discover -s utils/tests -v 2>&1 | tee "$QA_REPORT_DIR/library-tests.log"
       - name: Source and generator regression tests
-        run: python -m unittest discover -s web-catalog/tests -p 'test_*.py'
+        run: python -m unittest discover -s web-catalog/tests -p 'test_*.py' 2>&1 | tee "$QA_REPORT_DIR/web-tests.log"
       - name: Verify identical source endpoint coordinates
-        run: python utils/validate_pin_geometry.py .
+        run: python utils/validate_pin_geometry.py . --json "$QA_REPORT_DIR/pin-geometry.json" 2>&1 | tee "$QA_REPORT_DIR/pin-geometry.log"
       - name: Build full source-derived local catalog
         env:
           CATALOG_SOURCE_COMMIT: ${{ github.sha }}
-        run: python web-catalog/tools/build_site.py --repo . --out web-catalog/dist
+        run: python web-catalog/tools/build_site.py --repo . --out web-catalog/dist 2>&1 | tee "$QA_REPORT_DIR/site-build.log"
       - name: Validate every manifest and file
-        run: python web-catalog/tools/validate_site.py --repo . --out web-catalog/dist --report web-catalog/validation.json
+        run: python web-catalog/tools/validate_site.py --repo . --out web-catalog/dist --report "$QA_REPORT_DIR/site-validation.json" 2>&1 | tee "$QA_REPORT_DIR/site-validation.log"
       - name: Independently decode all 3D preview receipts
-        run: python web-catalog/reviews/independent_preview_check.py --out web-catalog/dist
+        run: python web-catalog/reviews/independent_preview_check.py --out web-catalog/dist 2>&1 | tee "$QA_REPORT_DIR/preview-check.log"
       - name: Stage GitHub Pages subpath and separately addressable models
         run: python web-catalog/tools/prepare_pages.py --source web-catalog/dist --out web-catalog/emulation
       - name: Browser integration against separate model store
-        run: python web-catalog/tests/check_pages_emulation.py --root web-catalog/emulation --dynamic
+        run: python web-catalog/tests/check_pages_emulation.py --root web-catalog/emulation --dynamic 2>&1 | tee "$QA_REPORT_DIR/browser-integration.log"
       - name: Configure Pages
         id: pages
         uses: actions/configure-pages@v5
@@ -80,11 +90,19 @@ jobs:
           cp -a web-catalog/production/ESKD-altium-libraries/. web-catalog/dist-pages/
           cp -a web-catalog/production/catalog-assets web-catalog/dist-pages/catalog-assets
           cp LICENSE THIRD_PARTY_NOTICES.md web-catalog/dist-pages/
-          python web-catalog/tools/verify_pages_release.py --root web-catalog/dist-pages --base-url "$PAGES_BASE_URL"
+          python web-catalog/tools/verify_pages_release.py --root web-catalog/dist-pages --base-url "$PAGES_BASE_URL" 2>&1 | tee "$QA_REPORT_DIR/pages-release.log"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: web-catalog/dist-pages
+      - name: Upload quality reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: library-checks-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/library-checks
+          retention-days: 30
+          if-no-files-found: warn
   deploy:
     if: github.ref == 'refs/heads/dev'
     needs: build

@@ -35,7 +35,7 @@ python Simulation/recheck_f0505xt.py --output "$out/f0505.json"
 | [F0505XT](f0505xt_cycle3.json) | 28 |
 | **Total** | **2164** |
 
-The linked JSON files are cycle 3 evidence; [cycle 4 acceptance](../../QA/2026-12-26/cycle4/ACCEPTANCE.md) and its [machine-readable ledger](../../QA/2026-12-26/cycle4/acceptance.json) record the repeat on the committed snapshot. The ES1 100 Ω historical fixture for VD0017 is deliberately excluded from PASS because its reverse voltage is beyond the device rating. Only six other historical 100 Ω cases are included. LED and ADuM use PSpice compatibility for external ngspice. Reports are behavioral numerical/source-criteria checks, not hardware measurements, native Altium/MixedSim qualification or a model of every datasheet feature.
+The linked JSON files are cycle 3 evidence; [cycle 4 acceptance](https://github.com/nomatin/ESKD-altium-libraries/blob/65794b7c65141cbf27a7f75518c55f1a78ab5a50/QA/2026-12-26/cycle4/ACCEPTANCE.md) and its [machine-readable ledger](https://github.com/nomatin/ESKD-altium-libraries/blob/65794b7c65141cbf27a7f75518c55f1a78ab5a50/QA/2026-12-26/cycle4/acceptance.json) record the repeat on the committed snapshot. The ES1 100 Ω historical fixture for VD0017 is deliberately excluded from PASS because its reverse voltage is beyond the device rating. Only six other historical 100 Ω cases are included. LED and ADuM use PSpice compatibility for external ngspice. Reports are behavioral numerical/source-criteria checks, not hardware measurements, native Altium/MixedSim qualification or a model of every datasheet feature.
 
 ## Other portable regressions
 
