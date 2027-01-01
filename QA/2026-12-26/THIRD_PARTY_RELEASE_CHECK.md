@@ -23,7 +23,7 @@
 | `Footprints/Ferrite_Beads/Original/ul_BLM21PG221SN1D.zip` | Murata BLM21PG221SN1D |
 | `Footprints/Ferrite_Beads/Original/ul_MPZ2012S300AT000.zip` | TDK MPZ2012S300AT000 |
 
-Проверять также извлечённые исходники и производные объекты (например, встроенные STEP ферритов, активные посадочные места). Наличие отдельной неизменённой архивной копии и отсутствие её ID в каталоге не решают вопрос о правах; см. [ARCHIVE_PROVENANCE.md](ARCHIVE_PROVENANCE.md).
+Проверять также извлечённые исходники и производные объекты (например, встроенные STEP ферритов, активные посадочные места). Наличие отдельной неизменённой архивной копии и отсутствие её ID в каталоге не решают вопрос о правах; см. [ARCHIVE_PROVENANCE.md](https://github.com/nomatin/ESKD-altium-libraries/blob/55294ae1f468070d52b9363a6dd1ee34d4b17281/QA/2026-12-26/ARCHIVE_PROVENANCE.md).
 
 ## Открытые вопросы перед релизом
 

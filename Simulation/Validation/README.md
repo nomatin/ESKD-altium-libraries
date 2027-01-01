@@ -1,6 +1,6 @@
 # External SPICE regression / Внешние проверки SPICE
 
-The published reports record execution on ngspice 44.2. These checks are independent of Altium; no MixedSim run is needed. The current model assumptions are indexed in [SIMULATION_ASSUMPTIONS.md](../../SIMULATION_ASSUMPTIONS.md).
+The published reports record execution on ngspice 44.2. These checks are independent of Altium; no MixedSim run is needed. The current model assumptions are indexed in [SIMULATION_ASSUMPTIONS.md](../README.md).
 
 ## Repeat the cycle 3/4 tests
 

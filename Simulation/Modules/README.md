@@ -17,6 +17,4 @@
 - [MORNSUN F_XT-1WR3(-TR), 2026.08.031-A/9, страницы 2–4](https://www.mornsun-power.com/public/uploads/pdf/F_XT-1WR3%28-TR%29.pdf)
 - [MORNSUN Fixed Input Voltage DC-DC Converter Application Guide, раздел i](https://www.mornsun-power.com/public/uploads/enfiles/mornsun_fixed_input_voltage_dc-dc_converter_application_guide_2021.pdf)
 
-## Независимая проверка текущего сценария
-
-Внешний ngspice 44.2: 28/28 проверок (27 комбинаций 4,5/5/5,5 В × 0/20/200 мА × смещение изолированной земли −2/0/+5 В, дополнительно измерены пульсации). Выходная характеристика не изменилась; при 5 В/200 мА КПД 82%, вход 237,805 мА, пульсации 30 мВpp/15 мАpp. [Тест](../recheck_f0505xt.py), [отчёт](../Validation/f0505xt_cycle3.json). Это не доказательство физического КПД при произвольной нагрузке, температуры, выбросов или изоляционной прочности; на новой версии не запускался MixedSim.
+[Подробные результаты и исходное описание](https://github.com/nomatin/ESKD-altium-libraries/blob/55294ae1f468070d52b9363a6dd1ee34d4b17281/Simulation/Modules/README.md). Сохранённые файлы испытаний не изменены.
